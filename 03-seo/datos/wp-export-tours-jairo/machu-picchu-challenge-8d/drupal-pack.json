@@ -1,0 +1,329 @@
+{
+  "slug": "machu-picchu-challenge-8d",
+  "master_version": "2026-09-02-v4",
+  "generated": "2026-09-03",
+  "sources": {
+    "wp_url": "https://www.perugrandtravel.com/tour/machu-picchu-challenge-8d/",
+    "wp_rest": "https://www.perugrandtravel.com/wp-json/wp/v2/tour?slug=machu-picchu-challenge-8d",
+    "csv_jairo": "03-seo/datos/tours-jairo-2026-08-25.csv",
+    "tabs_dir": "03-seo/datos/wp-export-tours-jairo/machu-picchu-challenge-8d/drupal-paste",
+    "catalogo": true,
+    "modelo_drive": true
+  },
+  "drupal_status": "pendiente",
+  "product_id": 76,
+  "content": {
+    "product_title": "Machu Picchu Challenge 8D/7N",
+    "description_file": "drupal-paste/00-description.html",
+    "tabs_raw_status": {
+      "description": {
+        "file": "00-description.html",
+        "bytes": 1483,
+        "ok": true,
+        "empty": false
+      },
+      "itinerary": {
+        "file": "01-tab-itinerary.html",
+        "bytes": 17160,
+        "ok": true,
+        "empty": false
+      },
+      "includes": {
+        "file": "02-tab-includes-all.html",
+        "bytes": 4786,
+        "ok": true,
+        "empty": false
+      },
+      "included_only": {
+        "file": "02a-included-only.html",
+        "bytes": 2415,
+        "ok": true,
+        "empty": false
+      },
+      "not_included": {
+        "file": "02b-not-included.html",
+        "bytes": 588,
+        "ok": true,
+        "empty": false
+      },
+      "what_to_bring": {
+        "file": "02c-what-to-bring.html",
+        "bytes": 1164,
+        "ok": true,
+        "empty": false
+      },
+      "pricing": {
+        "file": "03-tab-pricing.html",
+        "bytes": 43071,
+        "ok": true,
+        "empty": false
+      }
+    },
+    "tabs_master_order": [
+      "Overview",
+      "Itinerary",
+      "Included",
+      "Pricing",
+      "What to Bring"
+    ],
+    "itinerary_days_wp": [
+      "Day 1: Airport – Hotel in Cusco",
+      "Day 2: Cusco City Tour (The Cathedral, The Qoricancha, Sacsayhuaman, Qenqo, Puka Pukara and Tambomachay) – 5 hr tour",
+      "Day 3: The Sacred Valley of the Incas (Pisaq and Ollantaytambo) - connection to Aguas Calientes (8-hour tour)",
+      "Day 4: Machu Picchu – Cusco (2h30m  Tour) - private",
+      "Day 5: Humantay Lake – 10 hours round trip from Cusco",
+      "Day 6: Maras – Moray – Salineras (5 hrs Tour)",
+      "Day 7: Rainbow Mountain (13 hours of tour and travel) – in group",
+      "Day 8: Hotel – Airport Cusco"
+    ]
+  },
+  "commerce": {
+    "price_usd": "1009",
+    "price_source": "catalogo",
+    "price_verified": true,
+    "price_note": "",
+    "compare_at_usd": null,
+    "currency": "USD",
+    "sku": "machu-picchu-challenge-8d",
+    "price_display_note": "per person (double)",
+    "active": true
+  },
+  "classification": {
+    "taxonomies": [
+      "Peru",
+      "Machu Picchu"
+    ],
+    "trip_details": [
+      {
+        "detail": "Duration",
+        "value": "8 Days / 7 Nights"
+      },
+      {
+        "detail": "Difficulty",
+        "value": "Moderate"
+      },
+      {
+        "detail": "Tour type",
+        "value": "Shared Group"
+      },
+      {
+        "detail": "Best season",
+        "value": "Apr – Oct (dry season best)"
+      },
+      {
+        "detail": "Language",
+        "value": "English / Spanish"
+      }
+    ],
+    "duration_days": 8,
+    "wp_category": "Tours in Machu Picchu",
+    "wp_style": "Traditional",
+    "wp_tags": "Machu Picchu Tours, Popular Deals"
+  },
+  "media": {
+    "featured": {
+      "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/humantay-lagoon-8d.webp",
+      "filename": "humantay-lagoon-8d.webp",
+      "local_file": "assets/humantay-lagoon-8d.webp",
+      "bytes": 202624,
+      "alt": "Humantay Lagoon 8D — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+      "title": "Machu Picchu Challenge 8D/7N",
+      "role": "featured",
+      "relevance": 1000
+    },
+    "gallery": [
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/humantay-lagoon-8d.webp",
+        "filename": "humantay-lagoon-8d.webp",
+        "local_file": "assets/humantay-lagoon-8d.webp",
+        "bytes": 202624,
+        "alt": "Humantay Lagoon 8D — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "title": "Machu Picchu Challenge 8D/7N",
+        "role": "featured",
+        "relevance": 1000
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-challenge.webp",
+        "filename": "machu-picchu-challenge.webp",
+        "local_file": "assets/machu-picchu-challenge.webp",
+        "bytes": 78464,
+        "alt": "Machu Picchu Challenge — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "title": "Machu Picchu Challenge — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 190
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/economic-mapi-seven-machu-picchu-hotel-aguas-calientes.webp",
+        "filename": "economic-mapi-seven-machu-picchu-hotel-aguas-calientes.webp",
+        "local_file": "assets/economic-mapi-seven-machu-picchu-hotel-aguas-calientes.webp",
+        "bytes": 83828,
+        "alt": "Economic Mapi Seven Machu Picchu Hotel Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "title": "Economic Mapi Seven Machu Picchu Hotel Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/first-casa-andina-standard-machu-picchu-aguas-calientes.webp",
+        "filename": "first-casa-andina-standard-machu-picchu-aguas-calientes.webp",
+        "local_file": "assets/first-casa-andina-standard-machu-picchu-aguas-calientes.webp",
+        "bytes": 124096,
+        "alt": "First Casa Andina Standard Machu Picchu Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "title": "First Casa Andina Standard Machu Picchu Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/first-taypikala-boutique-machupicchu-aguas-calientes.webp",
+        "filename": "first-taypikala-boutique-machupicchu-aguas-calientes.webp",
+        "local_file": "assets/first-taypikala-boutique-machupicchu-aguas-calientes.webp",
+        "bytes": 106250,
+        "alt": "First Taypikala Boutique Machupicchu Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "title": "First Taypikala Boutique Machupicchu Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/first-tierra-viva-machu-picchu-aguas-calientes.webp",
+        "filename": "first-tierra-viva-machu-picchu-aguas-calientes.webp",
+        "local_file": "assets/first-tierra-viva-machu-picchu-aguas-calientes.webp",
+        "bytes": 102206,
+        "alt": "First Tierra Viva Machu Picchu Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "title": "First Tierra Viva Machu Picchu Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/luxur-inkaterra-machu-picchu-pueblo-hotel-aguas-calientes.webp",
+        "filename": "luxur-inkaterra-machu-picchu-pueblo-hotel-aguas-calientes.webp",
+        "local_file": "assets/luxur-inkaterra-machu-picchu-pueblo-hotel-aguas-calientes.webp",
+        "bytes": 230618,
+        "alt": "Luxur Inkaterra Machu Picchu Pueblo Hotel Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "title": "Luxur Inkaterra Machu Picchu Pueblo Hotel Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/luxury-machu-picchu-hotels-boutique-casa-del-sol-aguas-calientes.webp",
+        "filename": "luxury-machu-picchu-hotels-boutique-casa-del-sol-aguas-calientes.webp",
+        "local_file": "assets/luxury-machu-picchu-hotels-boutique-casa-del-sol-aguas-calientes.webp",
+        "bytes": 121622,
+        "alt": "Luxury Machu Picchu Hotels Boutique Casa Del Sol Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "title": "Luxury Machu Picchu Hotels Boutique Casa Del Sol Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/luxury-sumaq-machu-picchu-hotel-aguas-calientes.webp",
+        "filename": "luxury-sumaq-machu-picchu-hotel-aguas-calientes.webp",
+        "local_file": "assets/luxury-sumaq-machu-picchu-hotel-aguas-calientes.webp",
+        "bytes": 87906,
+        "alt": "Luxury Sumaq Machu Picchu Hotel Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "title": "Luxury Sumaq Machu Picchu Hotel Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/touristy-ferre-machu-picchu-aguas-calientes.webp",
+        "filename": "touristy-ferre-machu-picchu-aguas-calientes.webp",
+        "local_file": "assets/touristy-ferre-machu-picchu-aguas-calientes.webp",
+        "bytes": 46992,
+        "alt": "Touristy Ferre Machu Picchu Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "title": "Touristy Ferre Machu Picchu Aguas Calientes — Machu Picchu Challenge 8D/7N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      }
+    ],
+    "gallery_count": 10,
+    "local_count": 10
+  },
+  "meta": {
+    "basic": {
+      "title": "8-Day Machu Picchu Adventure Itinerary with Cusco",
+      "description": "Uncover Cusco, Andean trails, and Machu Picchu on an exciting 8-day adventure itinerary designed for active travelers.",
+      "abstract": "Uncover Cusco, Andean trails, and Machu Picchu on an exciting 8-day adventure itinerary designed for active travelers.",
+      "keywords": "machu picchu and rainbow mountain tour"
+    },
+    "advanced": {
+      "geo_region": "PE-CUS",
+      "geo_placename": "Cusco, Peru",
+      "geo_position": "-13.5319;-71.9675",
+      "icbm": "-13.5319, -71.9675",
+      "canonical": "[anymerce_product:url]",
+      "robots": {
+        "index": true,
+        "follow": true,
+        "noindex": false,
+        "nofollow": false,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      },
+      "max_snippet": -1,
+      "max_video_preview": -1,
+      "max_image_preview": "large"
+    }
+  },
+  "path": {
+    "alias": "/tour/machu-picchu-challenge-8d",
+    "pathauto": false
+  },
+  "authoring": {
+    "by": "Jairo Saul",
+    "uid": 6,
+    "on": "2026-09-03"
+  },
+  "modelo": {
+    "has_modelo": true,
+    "canonical_key": "8d-mp-desafio",
+    "folder_en": "8D Machu Picchu Challenge",
+    "langs": "en",
+    "web_price_from": "1009",
+    "on_web": "yes",
+    "price_categories": [
+      {
+        "category": "TURISTICO",
+        "single": "1044",
+        "double": "867",
+        "triple": "819"
+      },
+      {
+        "category": "ECONÓMICO",
+        "single": "1044",
+        "double": "867",
+        "triple": "819"
+      },
+      {
+        "category": "ECONÓMICO",
+        "single": "1044",
+        "double": "867",
+        "triple": "819"
+      },
+      {
+        "category": "PRIMERA",
+        "single": "1044",
+        "double": "867",
+        "triple": "819"
+      }
+    ],
+    "itinerary_titles": [
+      "Chegada em Cusco e Traslado",
+      "City Tour Arqeuologico   GRUPO",
+      "Cusco - Valle Sagrado - Aguas Calientes GRUPO",
+      "Tour Maras Moray e Salineiras | com Box Lunche GRUPO",
+      "Traslado do hotel – Aeroporto de Cusco | Serviço privado",
+      "Trilha Laguna Humantay em GRUPO",
+      "Trilha Montanha Colorida - GRUPO",
+      "Visita guiada em Machu Picchu | GUIADO PRIVADO"
+    ]
+  },
+  "gsc": {
+    "clics": "1",
+    "impresiones": "589",
+    "posicion": "10.13"
+  },
+  "readiness": {
+    "score": 100,
+    "gaps": []
+  }
+}

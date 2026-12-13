@@ -1,0 +1,429 @@
+{
+  "spectacular-cusco-7-days": {
+    "paq": 23.0,
+    "rows": 9,
+    "by_year": {
+      "2024": 4.0,
+      "2025": 17.0,
+      "2026": 2.0
+    },
+    "top_programas": [
+      [
+        "Cusco Espectacular 7D",
+        7.0
+      ],
+      [
+        "Cusco Espectacular 6D",
+        4.0
+      ],
+      [
+        "CUSCO ESPETACULAR 7D",
+        3.0
+      ],
+      [
+        "CUSCO ESPETACULAR 5D/4N",
+        3.0
+      ],
+      [
+        "Cusco Espectacular",
+        2.0
+      ],
+      [
+        "Cusco Espetacular (7D dias e 06 noites)",
+        2.0
+      ],
+      [
+        "CUSCO ESPETACULAR 8D/7N",
+        2.0
+      ]
+    ]
+  },
+  "machu-picchu-challenge-8d": {
+    "paq": 627.0,
+    "rows": 255,
+    "by_year": {
+      "2024": 176.0,
+      "2025": 246.0,
+      "2026": 205.0
+    },
+    "top_programas": [
+      [
+        "DESAFIO MACHUPICCHU 8D",
+        94.0
+      ],
+      [
+        "DESAFIO MACHU PICCHU 8D",
+        46.0
+      ],
+      [
+        "DESAFIO MACHUPICCHU",
+        43.0
+      ],
+      [
+        "DESAFIO MACHU PICCHU (08D  e 7D noites)",
+        33.0
+      ],
+      [
+        "DESAFIO MACHU PICCHU (7D dias e 06 noites)",
+        32.0
+      ],
+      [
+        "DESAFIO MACHU PICCHU 7D",
+        21.0
+      ],
+      [
+        "Lima Colonial e desafio nos Andes 9D/8N",
+        18.0
+      ],
+      [
+        "DESAFIO MACHU PICCHU (09D e 08 noites)",
+        12.0
+      ],
+      [
+        "DESAFIO MACHU PICCHU 8D/ 7N",
+        12.0
+      ],
+      [
+        "DESAFIO MACHUPICCHU 6 DIAS",
+        10.0
+      ]
+    ]
+  },
+  "humantay-lake-full-day": {
+    "paq": 109.0,
+    "rows": 51,
+    "by_year": {
+      "2024": 63.0,
+      "2025": 41.0,
+      "2026": 5.0
+    },
+    "top_programas": [
+      [
+        "Machu Picchu + Laguna Humantay 6d - 5N",
+        23.0
+      ],
+      [
+        "Machu Picchu + Laguna Humantay 6d",
+        16.0
+      ],
+      [
+        "Machu Picchu + Laguna Humantay",
+        12.0
+      ],
+      [
+        "Machu Picchu + Laguna Humantay (7D dias e 06 noites)",
+        12.0
+      ],
+      [
+        "LAGOA HUMANTAY (FULL DAY)",
+        5.0
+      ],
+      [
+        "Machu Picchu + Laguna Humantay 5d",
+        4.0
+      ],
+      [
+        "Machu Picchu + Laguna Humantay (8D  e 7 noites)",
+        3.0
+      ],
+      [
+        "Montanha Colorida, Humantay e Machu Picchu",
+        3.0
+      ],
+      [
+        "Trilha Inca Curta + Montanha Colorida e Laguna Humantay (04 dias e 01 noite)",
+        3.0
+      ],
+      [
+        "Machu Picchu + Laguna Humantay 7d",
+        3.0
+      ]
+    ]
+  },
+  "incredible-machu-picchu-2d": {
+    "paq": 37.0,
+    "rows": 16,
+    "by_year": {
+      "2024": 12.0,
+      "2025": 20.0,
+      "2026": 5.0
+    },
+    "top_programas": [
+      [
+        "INCRIVEL MACHUPICCHU 2 DIAS",
+        7.0
+      ],
+      [
+        "Incrível Machu Picchu (02 dias e 01 noite)",
+        6.0
+      ],
+      [
+        "Incrível Machu Picchu (04 dias)",
+        4.0
+      ],
+      [
+        "INCRIVEL MACHUPICCHU 3D /2N",
+        4.0
+      ],
+      [
+        "Incrível Machu Picchu (02 dia e 01 noite)",
+        2.0
+      ],
+      [
+        "INCRIVEL MACHUPICCHU",
+        2.0
+      ],
+      [
+        "INCRIVEL MACHUPICCHU 2D/1N",
+        2.0
+      ],
+      [
+        "2D Machu Picchu Incredible",
+        2.0
+      ],
+      [
+        "Incredible Machupicchu 3D/2N",
+        2.0
+      ],
+      [
+        "INCRIVEL MACHU PICCHU 2D",
+        2.0
+      ]
+    ]
+  },
+  "maras-moray-and-the-salineras-full-day": {
+    "paq": 13.0,
+    "rows": 2,
+    "by_year": {
+      "2024": 3.0,
+      "2025": 10.0
+    },
+    "top_programas": [
+      [
+        "MARAS MORAY",
+        10.0
+      ],
+      [
+        "Machu Picchu Classico e Maras Moray (06 dias e 05 noites)",
+        3.0
+      ]
+    ]
+  },
+  "machu-picchu-express-3d": {
+    "paq": 9.0,
+    "rows": 4,
+    "by_year": {
+      "2024": 1.0,
+      "2025": 8.0
+    },
+    "top_programas": [
+      [
+        "3D Machu Picchu Express",
+        6.0
+      ],
+      [
+        "MACHUPICCHU EXPRESS 3 DIAS",
+        2.0
+      ],
+      [
+        "Machu Picchu Express (03 dias e 02 noites)",
+        1.0
+      ]
+    ]
+  },
+  "machu-picchu-moderate-4d": {
+    "paq": 45.0,
+    "rows": 10,
+    "by_year": {
+      "2024": 4.0,
+      "2025": 37.0,
+      "2026": 4.0
+    },
+    "top_programas": [
+      [
+        "4D Machu Picchu Moderado",
+        28.0
+      ],
+      [
+        "Machu Picchu Moderado 4D/3N",
+        9.0
+      ],
+      [
+        "MACHUPICCHU MODERADO",
+        4.0
+      ],
+      [
+        "Machupicchu Moderado + City Tour Privado - 4D",
+        4.0
+      ]
+    ]
+  },
+  "wonder-of-peru-coast-andes-and-rainforest-13d": {
+    "paq": 21.0,
+    "rows": 10,
+    "by_year": {
+      "2024": 9.0,
+      "2025": 4.0,
+      "2026": 8.0
+    },
+    "top_programas": [
+      [
+        "PERU MARAVILHOSO (LIMA, AREQUIPA, TITICACA, MACHUPICCHU)",
+        4.0
+      ],
+      [
+        "Peru Maravilhoso - Lima, Cusco, Machu Picchu, Titicaca e Arequipa (12 dias e 11 noites)",
+        3.0
+      ],
+      [
+        "Peru Maravilhoso - Lima, Nazca, Cusco e Lago Titicaca (12 dias e 11 noites)",
+        2.0
+      ],
+      [
+        "Peru Maravilhoso- Lima, Cusco, Machu Picchu,Titicaca e Arequipa (12 dias e 11 noites)",
+        2.0
+      ],
+      [
+        "Peru Maravilhoso- Lima, Cusco, Machu Picchu,Titicaca e Arequipa (15 dias e 14 noites)",
+        2.0
+      ],
+      [
+        "14D Peru Maravilhoso",
+        2.0
+      ],
+      [
+        "13D Peru Maravilhoso Lima, Machu Picchu,Titicaca e Arequipa",
+        2.0
+      ],
+      [
+        "PERU MARAVILHOSO 13D - 12N",
+        2.0
+      ],
+      [
+        "PERU MARAVILHOSO 8D/7N",
+        2.0
+      ]
+    ]
+  },
+  "sacred-valley-short-inca-trail-3d": {
+    "paq": 22.0,
+    "rows": 10,
+    "by_year": {
+      "2024": 12.0,
+      "2025": 10.0
+    },
+    "top_programas": [
+      [
+        "Trilha Inca Curta + Montanha Colorida (06 dias e 05 noites)",
+        6.0
+      ],
+      [
+        "trilha inca curta e trilha inca clássica",
+        4.0
+      ],
+      [
+        "TRILHA INCA CURTA",
+        4.0
+      ],
+      [
+        "TRILHA INCA CURTA 2D/ 1N",
+        4.0
+      ],
+      [
+        "Trilha Inca Curta (02 dias e 01 noite)",
+        2.0
+      ],
+      [
+        "MACHUPICCHU EXTREME + SHORT INCA",
+        2.0
+      ]
+    ]
+  },
+  "the-classic-salkantay-trek-5d": {
+    "paq": 17.0,
+    "rows": 9,
+    "by_year": {
+      "2024": 6.0,
+      "2025": 6.0,
+      "2026": 5.0
+    },
+    "top_programas": [
+      [
+        "TRILHA SALKANTAY SKY",
+        5.0
+      ],
+      [
+        "CAMINTA SALKANTAY 10D DIAS",
+        3.0
+      ],
+      [
+        "2D Salkantay con Sky Camp",
+        2.0
+      ],
+      [
+        "DESAFIO MACHU PICCHU + LAGUNA HUMANTAY E SALKANTAY 9D",
+        2.0
+      ],
+      [
+        "13D Trilha Salkantay & Santa Cruz Llanganuco Huaraz",
+        2.0
+      ],
+      [
+        "Trilha Salkantay SKY e Montanha Colorid (08D  e 7D noites)",
+        1.0
+      ],
+      [
+        "DESAFIO MACHUPICCHU + SALKANTAY 12 DIAS",
+        1.0
+      ],
+      [
+        "TREK HUMANTAY LAKE & SALKANTAY PASS",
+        1.0
+      ]
+    ]
+  },
+  "tour-south-valley-cusco": {
+    "paq": 1.0,
+    "rows": 1,
+    "by_year": {
+      "2024": 1.0
+    },
+    "top_programas": [
+      [
+        "valle sur",
+        1.0
+      ]
+    ]
+  },
+  "grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days": {
+    "paq": 2.0,
+    "rows": 1,
+    "by_year": {
+      "2025": 2.0
+    },
+    "top_programas": [
+      [
+        "5D Deluxe Peru with Casa Andina Hotels",
+        2.0
+      ]
+    ]
+  },
+  "salkantay-trek-4-days": {
+    "paq": 3.0,
+    "rows": 2,
+    "by_year": {
+      "2025": 2.0,
+      "2026": 1.0
+    },
+    "top_programas": [
+      [
+        "TRILHA SALKANTAY SKY 4D",
+        2.0
+      ],
+      [
+        "SALKANTAY 4D",
+        1.0
+      ]
+    ]
+  }
+}

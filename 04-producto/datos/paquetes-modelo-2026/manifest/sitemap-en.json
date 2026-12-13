@@ -1,0 +1,26 @@
+[
+  {
+    "sitemap": "https://www.perugrandtravel.com/tour-sitemap.xml",
+    "count": 69,
+    "sample": [
+      "https://www.perugrandtravel.com/tour/tour-waqrapukara-cusco/",
+      "https://www.perugrandtravel.com/tour/cusco-planetarium/",
+      "https://www.perugrandtravel.com/tour/ballestas-huacachina-islands-full-day/",
+      "https://www.perugrandtravel.com/tour/sacred-valley-of-the-incas-tour/",
+      "https://www.perugrandtravel.com/tour/sacred-valley-machu-picchu-2d/",
+      "https://www.perugrandtravel.com/tour/city-tour-in-cusco/",
+      "https://www.perugrandtravel.com/tour/tour-south-valley-cusco/",
+      "https://www.perugrandtravel.com/tour/cusco-rafting-and-zipline/"
+    ]
+  },
+  {
+    "sitemap": "https://www.perugrandtravel.com/sitemap_index.xml",
+    "count": 4,
+    "sample": [
+      "https://www.perugrandtravel.com/page-sitemap.xml",
+      "https://www.perugrandtravel.com/tour-sitemap.xml",
+      "https://www.perugrandtravel.com/tour_category-sitemap.xml",
+      "https://www.perugrandtravel.com/travel-styles-sitemap.xml"
+    ]
+  }
+]

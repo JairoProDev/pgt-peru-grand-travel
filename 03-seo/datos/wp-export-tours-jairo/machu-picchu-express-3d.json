@@ -1,38 +1,31 @@
 {
   "slug": "machu-picchu-express-3d",
+  "product_id": null,
+  "seo_title": "3-Day Machu Picchu Express Tour from Cusco",
+  "meta_description": "Perfect for those on limited time, this 3-day Machu Picchu tour includes the main Cusco highlights, train travel and guided visits.",
+  "keyword": "machu picchu 3 days",
   "url_wp": "https://www.perugrandtravel.com/tour/machu-picchu-express-3d/",
   "drupal_alias": "/tour/machu-picchu-express-3d/",
   "title": "Machu Picchu Express 3D/2N",
   "h1": "Machu Picchu Express 3D/2N",
-  "seo_title": "3-Day Machu Picchu Express Tour from Cusco",
-  "meta_description": "Perfect for those on limited time, this 3-day Machu Picchu tour includes the main Cusco highlights, train travel and guided visits.",
-  "keyword": "machu picchu 3 days",
-  "price_from_usd": "1,083",
+  "price_from_usd": "598",
   "featured_image": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-3d.webp",
   "gallery_images": [
     "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-3d.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-32x32.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-192x192.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-180x180.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-270x270.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2025/01/br.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2025/01/es-1.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2026/01/it.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/peru-grand-travel-logo-colour.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/06/Machu-Picchu-and-Peru-Packages.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/09/Machu-Picchu.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/09/Inca-Trail-to-Machu-Picchu.webp"
+    "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-express.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-friends.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-full-day-700x500.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-2d-700x500.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-4d-700x500.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-5d-700x500.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-7d-700x500.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-8d-700x500.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2023/03/machu-picchu-packages-6d-700x500.webp"
   ],
   "itinerary_days": [
     "Day 1: Airport - Hotel Cusco (Schedule your flight to arrive in Cusco no longer than 10 am) - Cusco City Tour (Cathedral, Qoricancha, Sacsayhuaman, Qenqo, Puka Pukara and Tambomachay) - 05 hrs tour",
     "Day 2: Machu Picchu - Cusco 02:30h Tour",
     "Day 3: Hotel - Cusco Airport (Buy return flights at the time of your choice)"
   ],
-  "tour_category_ids": [
-    90
-  ],
-  "tour_tag_ids": [
-    45
-  ],
-  "note": "Tabs Overview/Included/Pricing/What to Bring: copiar desde wp-admin → Tour → Edit (Tourmaster no expone body en REST)."
+  "note": "Full pack: machu-picchu-express-3d/drupal-pack.json"
 }

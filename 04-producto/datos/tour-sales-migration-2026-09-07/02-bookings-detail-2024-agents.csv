@@ -1,0 +1,288 @@
+source_agent,pax_name,agente,fecha_venta,num_personas,fecha_inicio,fecha_fin,total_dias,precio_pp_usd,precio_total_usd,family,programa_raw
+Jhon,Caliel Brown,Jhon,07/02/2024,2,14/02/2024,18/02/2024,3,185.0,370.0,MP + Humantay,"Montanha Colorida, Humantay y Mapi"
+Jhon,Natalia Serenato,Jhon,16/02/2024,3,07/06/2024,09/06/2024,3,670.0,2010.0,MP + Humantay,"Montanha Colorida, Humantay e Machu Picchu"
+Jhon,Eduardo Kachimareck,Jhon,20/02/2024,2,26/02/2024,26/02/2024,1,40.0,80.0,MP Full Day / Guiado,Guiado en Machu Picchu
+Jhon,Raquel Rocha,Jhon,20/02/2024,2,02/04/2024,11/04/2024,10,980.0,1960.0,Lima Colonial + Tierra Sagrada,Lima Colonial e Terra Sagrada dos Incas
+Jhon,Jhonattan Brehm,Jhon,21/02/2024,2,03/08/2024,10/08/2024,8,963.0,1926.0,Other,Cusco Espectacular
+Jhon,Leticia Martini,Jhon,22/02/2024,2,15/05/2024,11/05/2024,7,925.0,1850.0,Desafío Machu Picchu,Desafio Machu Picchu
+Jhon,Ana Karina,Jhon,22/02/2024,1,15/04/2024,21/04/2024,7,1120.0,1120.0,Inca Trail,Trilha Inca Classica Combinada
+Jhon,Ellis Morais,Jhon,22/02/2024,2,15/07/2024,22/07/2024,8,925.0,1850.0,Desafío Machu Picchu,Desafio Machu Picchu
+Jhon,Luis Zanetta,Jhon,28/02/2024,2,17/03/2024,17/03/2024,2,100.0,200.0,Tesoros + Huaraz,Incríveis Passeios em Huaraz
+Jhon,Patty Alvarez,Jhon,28/02/2024,6,27/04/2024,04/05/2024,8,1035.0,6210.0,Lima Colonial + Tierra Sagrada,Lima Colonial y Tierra Sagrada de los Incas
+Jhon,Eduardo Gazda,Jhon,29/02/2024,2,28/05/2024,31/05/2024,3,435.0,870.0,Other,Incríveis Passeios em Cusco
+Jhon,Carla Assunção,Jhon,29/02/2024,2,07/03/2024,12/03/2024,5,310.0,620.0,Other,Machu Picchu Espetacular
+Jhon,Maria Cunha,Jhon,29/02/2024,2,16/05/2024,27/05/2024,12,1340.0,2680.0,Peru Espectacular,"Peru Espetacular, Lima, Cusco, Machu Picchu, Titicaca e Arequipa"
+Jhon,Maria Cunha,Jhon,29/02/2024,3,16/05/2024,27/05/2024,12,1260.0,3780.0,Peru Espectacular,"Peru Espetacular, Lima, Cusco, Machu Picchu, Titicaca e Arequipa"
+Jhon,Renan Dos Reis,Jhon,11/03/2024,2,03/04/2024,09/04/2024,7,745.0,1490.0,MP + Humantay,Machu Picchu + Laguna Humantay
+Jhon,Omayda Abigail Sánchez,Jhon,11/03/2024,3,29/04/2024,04/05/2024,6,725.0,2175.0,Other,Machu Picchu + Montaña de Colores
+Jhon,Mariana Montagna,Jhon,01/03/2024,2,19/03/2024,23/03/2024,5,610.0,1220.0,Desafío Machu Picchu,Desafio Machu Picchu (05 dias)
+Jhon,Maria Lucia Veiga,Jhon,06/03/2024,4,30/06/2024,01/07/2024,2,410.0,1640.0,Sacred Valley FD,Vale Sagrado e Machu Picchu
+Jhon,Maria Braune,Jhon,15/03/2024,2,14/04/2024,20/04/2024,3,230.0,460.0,MP + Humantay,Paracas e Huacachina + Laguna Humantay
+Jhon,Lydia Yamaguchi,Jhon,04/03/2024,1,17/04/2024,24/04/2024,8,1115.0,1115.0,Encontro dos Incas,Encontro dos Incas (08 dias e 07 noites)
+Jhon,Julia Prestes,Jhon,16/03/2024,2,30/05/2024,08/06/2024,10,1240.0,2480.0,Peru Espectacular,Peru Espetacular (10 dias e 09 noites)
+Jhon,João Alvarez,Jhon,11/03/2024,2,11/06/2024,17/06/2024,7,600.0,1200.0,Desafío Machu Picchu,Desafio Machu Picchu (07dias e 06 noites) - SEM HOTEL
+Jhon,Henrique Da Costa,Jhon,04/03/2024,2,10/06/2024,16/06/2024,7,1091.0,2182.0,Peru Espectacular,Peru Espetacular (07 dias e 06 noites)
+Jhon,Guilherme Almeida,Jhon,07/03/2024,2,13/05/2024,16/05/2024,3,530.0,1060.0,Desafío Machu Picchu,Desafio Machu Picchu (03 dias)
+Jhon,Carlos da Conceição,Jhon,07/03/2024,1,29/08/2024,09/09/2024,12,1430.0,1430.0,Peru Espectacular,"Peru Espetacular, Lima, Cusco, Machu Picchu e Titicaca"
+Jhon,Dandara de Carvalho Mariano,Jhon,11/03/2024,3,17/04/2024,17/04/2024,1,120.0,360.0,Ballestas / Huacachina FD,Ilhas Ballestas + Huacachina full day (1 dia)
+Jhon,Cynthia Mastrodomenico,Jhon,12/03/2024,2,24/04/2024,29/04/2024,6,795.0,1590.0,MP + Rainbow/Colorida,Machu Picchu + Montanha Colorida (06 dias e 05 noites)
+Jhon,Caio Teixeira,Jhon,06/03/2024,3,13/09/2024,19/09/2024,7,532.0,1596.0,Desafío Machu Picchu,Desafio Machu Picchu (07 dias e 6 noites - SEM HOTEL)
+Jhon,Agusta Pasiani,Jhon,18/03/2024,2,29/05/2024,03/06/2024,6,715.0,1430.0,MP + Rainbow/Colorida,Machu Picchu + Montanha Colorida (06 dias e 5 noites)
+Jhon,Alice Takinami,Jhon,19/03/2024,2,14/06/2024,20/06/2024,7,757.0,1514.0,Lima Colonial + Tierra Sagrada,Lima Colonial e Terra Sagrada dos Incas (07 dias e 06 noites)
+Jhon,Adriana Nagasawa,Jhon,19/03/2024,1,14/06/2024,20/06/2024,7,950.0,950.0,Lima Colonial + Tierra Sagrada,Lima Colonial e Terra Sagrada dos Incas (07 dias e 06 noites)
+Jhon,Aline Gonçalves,Jhon,19/03/2024,2,30/03/2024,06/04/2024,2,212.0,424.0,Other,Passeios imperdíveis em Cusco (05 dias)
+Jhon,Emerson Ribeiro,Jhon,21/03/2024,2,30/03/2024,06/04/2024,8,795.0,1590.0,Increíble experiencia MP,Incrível experiencia em Machu Picchu (08 dias e 07 noites)
+Jhon,Felipe Nogueira,Jhon,19/03/2024,2,03/06/2024,12/06/2024,10,1173.0,2346.0,Desafío Machu Picchu,Desafio Machu Picchu (10 dias e 09 noites)
+Jhon,Paola Bonelli,Jhon,20/03/2024,2,08/05/2024,18/05/2024,11,1290.0,2580.0,Peru Espectacular,Peru Espetacular (11 dias e 10 noites)
+Jhon,Maria Patricia de Luna,Jhon,18/03/2024,1,19/05/2024,28/05/2024,10,1615.0,1615.0,Peru Espectacular,Peru Espetacular (10 dias e 09 noites)
+Jhon,Aline Galvez,Jhon,13/03/2024,3,05/04/2024,11/04/2024,7,730.0,2190.0,Lima Colonial + Tierra Sagrada,Lima Colonial e Terra Sagrada dos Incas (07 dias e 06 noites)
+Jhon,Silvia Yokoo,Jhon,26/03/2024,2,25/04/2024,04/05/2024,10,1160.0,2320.0,Peru Espectacular,Peru Espetacular (10 dias e 09 noites)
+Jhon,Bibiana Ramos,Jhon,26/03/2024,3,01/06/2024,08/06/2024,8,1700.0,5100.0,Other,Machu Picchu Espetacular (08 dias e 07 noites)
+Jhon,Alessandra Rezende,Jhon,25/03/2024,2,08/05/2024,18/05/2024,11,1216.0,2432.0,Peru Espectacular,Peru Espetacular (11 dias e 10 noites)
+Jhon,Ronal Rodrigues,Jhon,26/03/2024,3,05/08/2024,09/08/2024,5,720.0,2160.0,Inca Trail,Trilha Inca Clássica Machu Picchu (05 dias e 04 noites)
+Jhon,Fernanda Weissmann,Jhon,30/03/2024,2,24/05/2024,29/05/2024,6,735.0,1470.0,MP + Humantay,Machu Picchu + Laguna Humantay (06 dias e 05 noites)
+Jhon,Wilian Stancke,Jhon,16/04/2024,1,24/06/2024,27/06/2024,4,570.0,570.0,MP Moderado,Machu Picchu Moderado (04 dias e 3 noites)
+Jhon,Raquel Coelho,Jhon,16/04/2024,2,04/07/2024,10/07/2024,7,960.0,1920.0,Desafío Machu Picchu,Desafio Machu Picchu (07 dias e 06 noites)
+Jhon,Marcos Gonzalez,Jhon,12/04/2024,1,05/06/2024,08/06/2024,4,560.0,560.0,MP Moderado,Machu Picchu Moderado (04 dias e 03 noites)
+Jhon,Heloisa Anzilago,Jhon,17/04/2024,1,19/09/2024,24/09/2024,6,951.0,951.0,MP + Rainbow/Colorida,Machu Picchu + Montanha Colorida (06 dias e 05 noites)
+Jhon,Helen Karam,Jhon,02/04/2024,2,18/07/2024,24/07/2024,7,745.0,1490.0,Lima Colonial + Tierra Sagrada,Lima Colonial e Terra Sagrada dos Incas (07 dias e 06 noites)
+Jhon,Glaucia Vidal,Jhon,03/04/2024,2,25/04/2024,01/05/2024,7,910.0,1820.0,Lima Colonial + Tierra Sagrada,Lima Colonial e Terra Sagrada dos Incas (07 dias e 06 noites)
+Jhon,Gabriela Rodrigues,Jhon,11/04/2024,1,28/07/2024,04/08/2024,8,855.0,855.0,Desafío Machu Picchu,Desafio Machu Picchu (08 dias e 07 noites)
+Jhon,Emanuela Camargo,Jhon,11/04/2024,1,28/07/2024,04/08/2024,8,855.0,855.0,Desafío Machu Picchu,Desafio Machu Picchu (08 dias e 07 noites)
+Jhon,Francisco de Souza,Jhon,09/04/2024,2,22/05/2024,27/05/2024,6,795.0,1590.0,MP + Humantay,Machu Picchu + Laguna Humantay (06 dias e 05 noites)
+Jhon,Eduardo Carnelossi,Jhon,09/04/2024,2,31/08/2024,05/09/2024,6,625.0,1250.0,MP Clásico 5D,Machu Picchu Clássico (06 dias e 05 noites)
+Jhon,Alda Braga,Jhon,03/04/2024,2,29/04/2024,03/05/2024,3,470.0,940.0,Desafío Machu Picchu,Desafio Machu Picchu (3 dias)
+Jhon,Amanda de Medeiros,Jhon,10/04/2024,3,23/07/2024,23/07/2024,1,350.0,1050.0,MP Full Day / Guiado,Machu Picchu Full Day (01 dia)
+Jhon,Ana Paula Lovo,Jhon,16/04/2024,2,26/05/2024,02/06/2024,8,1051.0,2102.0,Desafío Machu Picchu,Desafio Machu Picchu (08 dias e 07 noites)
+Jhon,Beatriz Puente,Jhon,11/04/2024,1,11/05/2024,17/05/2024,7,800.0,800.0,Lima Colonial + Tierra Sagrada,Lima Colonial e Terra Sagrada dos Incas (07 dias e 06 noites)
+Jhon,Caio Durães,Jhon,10/04/2024,2,10/07/2024,10/07/2024,1,120.0,240.0,Ballestas / Huacachina FD,Ilhas Ballestas e Huacachina Full Day (01 dia)
+Jhon,Caroline Cittatini,Jhon,13/04/2024,1,13/05/2024,22/05/2024,10,900.0,900.0,Peru Espectacular,Peru Espetacular (10 dias e 09 noites)
+Jhon,Cleber de Paris,Jhon,11/04/2024,2,21/04/2024,27/04/2024,7,786.0,1572.0,Increíble experiencia MP,Incrível experiencia em Machu Picchu (07 dias e 06 noites)
+Jhon,Daniele Padua,Jhon,05/04/2024,4,24/07/2024,30/07/2024,7,1050.0,4200.0,MP + Humantay,Machu Picchu + Laguna Humantay (07 dias e 06 noites)
+Jhon,Javier Perez,Jhon,15/04/2024,2,29/05/2024,09/06/2024,12,1402.0,2804.0,Peru Espectacular,Perú Espectacular (12 días y 11 noches)
+Jhon,Adriano Corrêa,Jhon,10/04/2024,1,06/06/2024,11/06/2024,6,955.0,955.0,MP + Rainbow/Colorida,"Machu Picchu + Montanha Colorida, (06 dias e 05 noites)"
+Jhon,Beatriz Ferreira,Jhon,18/04/2024,1,22/06/2024,01/07/2024,10,1350.0,1350.0,Desafío Machu Picchu,Desafio Machu Picchu (10 dias e 09 noites)
+Jhon,Camila Fontoura,Jhon,26/04/2024,2,30/05/2024,07/06/2024,9,1025.0,2050.0,Encontro dos Incas,"Encontro dos Incas + Montanha Colorida, (09 dias e 08 noites)"
+Jhon,Cassio da Silva,Jhon,24/04/2024,2,29/05/2024,09/06/2024,12,1260.0,2520.0,Orígenes de los Incas,"Origens dos Incas, (12 dias e 11 noites)"
+Jhon,Catarina Gibim,Jhon,24/04/2024,2,05/07/2024,11/07/2024,7,915.0,1830.0,Desafío Machu Picchu,Desafio Machupicchu (07 dias e 06 noites)
+Jhon,Giancarlo Ramacciotti,Jhon,20/04/2024,4,18/07/2024,23/07/2024,3,479.0,1916.0,Sacred Valley FD,Valle Sagrado + Machu Picchu (03 dias e 01 noite)
+Jhon,Poleane Marques,Jhon,26/04/2024,2,06/06/2024,07/06/2024,2,495.0,990.0,Sacred Valley FD,"VALLE SAGRADO + MACHU PICCHU, (2 dias)"
+Jhon,Rayssa Lopes,Jhon,13/04/2024,2,03/08/2024,10/08/2024,8,895.0,1790.0,Lima Colonial + Tierra Sagrada,Lima Colonial e Terra Sagrada dos Incas (08 dias e 07 noites)
+Jhon,Renata Sato,Jhon,25/04/2024,4,24/07/2024,30/07/2024,7,1050.0,4200.0,MP + Humantay,Machu Picchu + Laguna Humantay (07 dias e 06 noites)
+Jhon,Rodney Gaiola,Jhon,25/04/2024,1,07/08/2024,13/08/2024,7,930.0,930.0,Inca Trail,"Trilha Inca Clássica Machu Picchu, (07 dias e 06 noites)"
+Jhon,Tatiane Alves,Jhon,19/04/2024,2,08/06/2024,16/06/2024,8,1330.0,2660.0,Other,Incrível experiência em Machu Picchu com Lima (08 dias e 07 noites)
+Jhon,Zilda de Morais,Jhon,18/04/2024,3,14/05/2024,22/05/2024,9,910.0,2730.0,Lima Colonial + Tierra Sagrada,Lima Colonial e Terra Sagrada dos Incas (09 dias e 08 noites)
+Jhon,Grupo de Andreza Cunha,Jhon,26/04/2024,7,23/06/2024,28/06/2024,6,907.0,6349.0,MP + Rainbow/Colorida,"Machu Picchu + Montanha Colorida, (06 dias e 05 noites)"
+Jhon,Ana Beatriz Souza,Jhon,28/04/2024,4,03/07/2024,10/07/2024,8,1210.0,4839.0,Peru Espectacular,"Peru Espetacular, (08 dias e 07 noites)"
+Jhon,Carolina Giorni,Jhon,30/04/2024,4,17/06/2024,22/06/2024,6,831.0,3324.0,MP + Humantay,"Machu Picchu + Laguna Humantay, (06 dias e 05 noites)"
+Jhon,Fabiana Moreira,Jhon,28/04/2024,1,18/08/2024,22/08/2024,8,1160.0,1160.0,Inca Trail,"Trilha Inca Clássica Machu Picchu, (08 dias e 07 noites)"
+Jhon,Amana Navarro,Jhon,09/05/2024,3,14/07/2024,14/07/2024,1,120.0,360.0,Ballestas / Huacachina FD,Ilhas Ballestas e Huacachina Full Day (01 dia)
+Jhon,Beatriz Tomelli,Jhon,09/05/2024,3,08/07/2024,16/07/2024,9,985.0,2955.0,Desafío Machu Picchu,"Desafio Machu Picchu, (09 dias e 08 noites)"
+Jhon,Karoline Brunacio,Jhon,09/05/2024,2,07/07/2024,16/07/2024,10,1120.0,2240.0,Desafío Machu Picchu,"Desafio Machu Picchu, (10 dias e 09 noites)"
+Jhon,Bianca Menezes,Jhon,09/05/2024,3,11/07/2024,19/07/2024,9,969.0,2907.0,Lima Colonial + Tierra Sagrada,"Lima Colonial e Terra Sagrada dos Incas, (09 dias e 08 noites)"
+Jhon,Bruna Lopes,Jhon,14/05/2024,2,16/07/2024,20/07/2024,5,654.0,1308.0,MP Clásico 5D,"Machu Picchu Clássico, (05 dias e 04 noites)"
+Jhon,Eliza Takinami,Jhon,10/05/2024,2,26/06/2024,02/07/2024,7,892.0,1784.0,Lima Colonial + Tierra Sagrada,Lima Colonial e Terra Sagrada dos Incas (07 dias e 06 noites)
+Jhon,Felipe Leite,Jhon,15/05/2024,3,03/06/2024,07/06/2024,5,567.0,1701.0,MP Clásico 5D,"Machu Picchu Clássico, (05 dias e 4 noites)"
+Jhon,Gabrielle Morita,Jhon,14/05/2024,2,19/06/2024,26/06/2024,8,650.0,1300.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,Isabella Covre,Jhon,06/05/2024,2,06/06/2024,12/06/2024,7,690.0,1380.0,Other,"Passeios Imperdíveis em Lima e Cusco, (07 dias)"
+Jhon,Julio Rodrigues,Jhon,04/05/2024,2,07/05/2024,08/05/2024,2,200.0,400.0,Ballestas / Huacachina FD,Tour Pachacamac + Ilhas Ballestas e Huacachina Full Day (02 dias)
+Jhon,Luisa Maluli,Jhon,08/05/2024,3,29/05/2024,02/06/2024,5,660.0,1980.0,Desafío Machu Picchu,"Desafio Machu Picchu, (05 dias e 04 noites)"
+Jhon,Natalia Brandão,Jhon,09/05/2024,2,21/05/2024,29/05/2024,9,855.0,1710.0,Desafío Machu Picchu,"Desafio Machu Picchu, (09 dias e 08 noites)"
+Jhon,Nelson Mendes,Jhon,08/05/2024,2,19/06/2024,24/06/2024,6,674.0,1348.0,Other,"Machu Picchu Incrível, (06 dias e 05 noites)"
+Jhon,Patricia Muzel,Jhon,02/05/2024,3,28/08/2024,04/09/2024,8,890.0,2670.0,Desafío Machu Picchu,"Desafio Extremo Machu Picchu, (08 dias e 07 noites)"
+Jhon,Vinicius Miraldo,Jhon,06/05/2024,1,05/06/2024,10/06/2024,6,951.0,951.0,MP + Humantay,"Machu Picchu + Laguna Humantay, (06 dias e 05 noites)"
+Jhon,Viviane Stuque,Jhon,09/05/2024,2,09/09/2024,17/09/2024,9,1320.0,2640.0,Desafío Machu Picchu,"Desafio Machu Picchu e Huacachina, (09 dias e 08 noites)"
+Jhon,Yan Rocha,Jhon,28/05/2024,2,19/06/2024,04/07/2024,16,2205.0,4410.0,Tesoros + Huaraz,"Incríveis Tesouros Escondidos + Huaraz, (16 dias e 15 noites)"
+Jhon,Vanessa Fillagranna,Jhon,27/05/2024,2,29/05/2024,05/06/2024,8,825.0,1650.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,"Grupo Rai Camelo (R, L, Z, L)",Jhon,28/05/2024,4,15/09/2024,28/09/2024,14,1580.0,6320.0,Tesoros + Huaraz,"Lima Colonial com Cusco + Huaraz e Ilha Palomino, (14 dias e 13 noites)"
+Jhon,"Grupo Rai Camelo (A, F,)",Jhon,28/05/2024,2,15/09/2024,28/09/2024,14,1705.0,3410.0,Tesoros + Huaraz,"Lima Colonial com Cusco + Huaraz e Ilha Palomino, (14 dias e 13 noites)"
+Jhon,"Grupo Rai Camelo (G, Luiz)",Jhon,28/05/2024,2,15/09/2024,23/09/2024,9,1225.0,2450.0,Other,"Lima Colonial e Cusco, (09 dias e 08 noites)"
+Jhon,Pedro Lima,Jhon,21/05/2024,2,25/06/2024,25/06/2024,1,350.0,700.0,MP Full Day / Guiado,"Machu Picchu Full Day, (01 dia)"
+Jhon,Nicole Cantele,Jhon,02/05/2024,2,29/06/2024,08/07/2024,10,1050.0,2100.0,Desafío Machu Picchu,"Desafio Machu Picchu, (10 dias e 09 noites)"
+Jhon,Murilo Cardoso,Jhon,28/05/2024,2,12/07/2024,13/07/2024,2,449.0,898.0,Sacred Valley FD,"Vale Sagrado + Machupicchu, (02 dias e 01 noite)"
+Jhon,Maycon Santos.x2,Jhon,28/05/2024,2,27/08/2024,03/09/2024,8,875.0,1750.0,Other,"Incrível experiência em Machu Picchu, (08 dias e 07 noites)"
+Jhon,Maycon Santos.x1,Jhon,28/05/2024,1,27/08/2024,03/09/2024,8,1006.0,1006.0,Other,"Incrível experiência em Machu Picchu, (08 dias e 07 noites)"
+Jhon,Maria Valiante,Jhon,30/05/2024,2,15/07/2024,20/07/2024,6,710.0,1420.0,Other,"Machu Picchu + Dia livre, (06 dias e 05 noites)"
+Jhon,Lara Rodrigues,Jhon,18/05/2024,1,03/07/2024,15/07/2024,13,1850.0,1850.0,Desafío Machu Picchu,"Desafio Machupicchu+ Huaraz e Huacachina, (13 Dias e 12 noites)"
+Jhon,Isa Paim,Jhon,21/05/2024,2,25/08/2024,01/09/2024,8,925.0,1850.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,Giulia Rocha,Jhon,20/05/2024,2,12/07/2024,12/07/2024,1,350.0,700.0,MP Full Day / Guiado,"Machu Picchu Full Day, (01 dia)"
+Jhon,Giovanna de Souza,Jhon,28/05/2024,2,24/06/2024,29/06/2024,6,698.0,1396.0,MP + Humantay,"Machu Picchu + Laguna Humantay, (06 dias e 05 noites)"
+Jhon,Flavia Fagundes,Jhon,07/05/2024,2,16/09/2024,26/09/2024,11,1270.0,2540.0,Desafío Machu Picchu,"Desafio Extremo Machu Picchu, (12 dias e 11 noites)"
+Jhon,Fernanda Almeida,Jhon,17/05/2024,2,17/08/2024,29/08/2024,13,1350.0,2700.0,Other,"Lima + Huacachina, Cusco, Puno e Arequipa, (13 Dias e 12 noites)"
+Jhon,Eli Sartor,Jhon,13/05/2024,2,14/08/2024,02/09/2024,20,3120.0,6240.0,Tesoros + Huaraz,"Incríveis Tesouros Escondidos + Huaraz, (20 dias e 19 noites)"
+Jhon,Diego da Silva.X2,Jhon,30/05/2024,2,16/09/2024,23/09/2024,8,881.0,1762.0,MP + Rainbow/Colorida,"Machu Picchu Clássico e Montanha Colorida, (08 dias e 07 noites)"
+Jhon,Diego da Silva.X3,Jhon,30/05/2024,3,16/09/2024,23/09/2024,8,838.0,2514.0,MP + Rainbow/Colorida,"Machu Picchu Clássico e Montanha Colorida, (08 dias e 07 noites)"
+Jhon,Cláudia Fonseca.X4,Jhon,28/05/2024,4,30/06/2024,10/07/2024,11,1212.0,4848.0,Desafío Machu Picchu,"Desafio Machu Picchu e Puno, (11 dias e 10 noites)"
+Jhon,Cláudia Fonseca.X1,Jhon,28/05/2024,1,30/06/2024,10/07/2024,11,1600.0,1600.0,Desafío Machu Picchu,"Desafio Machu Picchu e Puno, (11 dias e 10 noites)"
+Jhon,Ana Luiza Arcanjo,Jhon,23/05/2024,1,22/06/2024,30/06/2024,9,1480.0,1480.0,Desafío Machu Picchu,"Desafio Machu Picchu, (09 dias e 08 noites)"
+Jhon,Ana Paula Cunha,Jhon,13/06/2024,2,21/07/2024,30/07/2024,10,1038.0,2076.0,Lima + Huacachina + Tierra Sagrada,"Lima Colonial + Huacachina e Terra Sagrada dos Incas, (10 dias e 09 noites)"
+Jhon,Antonio de Almeida,Jhon,14/06/2024,2,20/10/2024,30/10/2024,11,1235.0,2470.0,Lima + Huacachina + Tierra Sagrada,"Lima Colonial + Huacachina e Terra Sagrada dos Incas, (10 dias e 09 noites)"
+Jhon,Bruno Olivato,Jhon,06/06/2024,4,29/08/2024,29/08/2024,1,350.0,1400.0,MP Full Day / Guiado,"Machu Picchu Full Day, (01 dia)"
+Jhon,Caroline Bigaton.x4,Jhon,14/06/2024,4,22/07/2024,28/07/2024,7,790.0,3160.0,Lima Colonial + Tierra Sagrada,"Lima Colonial e Terra Sagrada dos Incas, (07 dias e 06 noites)"
+Jhon,Caroline Bigaton.x3,Jhon,14/06/2024,3,22/07/2024,28/07/2024,7,740.0,2220.0,Lima Colonial + Tierra Sagrada,"Lima Colonial e Terra Sagrada dos Incas, (07 dias e 06 noites)"
+Jhon,Caroline Nilson,Jhon,03/06/2024,2,24/07/2024,30/07/2024,7,1155.0,2310.0,MP + Humantay,Machu Picchu + Laguna Humantay (07 dias e 06 noites)
+Jhon,Cibele Susin,Jhon,01/06/2024,2,15/06/2024,15/06/2024,1,350.0,700.0,MP Full Day / Guiado,"Machu Picchu Full Day, (01 dia)"
+Jhon,Cristina Gavioli,Jhon,08/06/2024,3,12/10/2024,15/10/2024,4,760.0,2280.0,Inca Trail,"Trilha Inca Clássica, (04 dias e 03 noites)"
+Jhon,Diogo dos Santos,Jhon,04/06/2024,3,03/07/2024,03/07/2024,1,350.0,1050.0,MP Full Day / Guiado,"Machu Picchu Full Day, (01 dia)"
+Jhon,Edgar Vargas,Jhon,12/06/2024,4,12/07/2024,18/07/2024,7,1040.0,4160.0,Lima Colonial + Tierra Sagrada,"Lima Colonial y Tierra sagrada de los Incas, (07 días y 06 noches)"
+Jhon,Fernanda Beraldo,Jhon,14/06/2024,4,21/06/2024,28/06/2024,8,1130.0,4520.0,Lima + Huacachina + Tierra Sagrada,"Lima Colonial, Huacachina, e Terra Sagrada dos Incas, (08 dias e 07 noites)"
+Jhon,Fernanda Cunha,Jhon,13/06/2024,2,20/08/2024,28/08/2024,9,924.0,1848.0,Desafío Machu Picchu,"Desafio Machu Picchu, (09 dias e 08 noites)"
+Jhon,Filipe Neves,Jhon,07/06/2024,2,06/09/2024,13/09/2024,8,919.0,1838.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,Giovanna Pinheiro,Jhon,20/06/2024,2,19/07/2024,20/07/2024,2,381.0,762.0,Increíble Machu Picchu,"Incrível Machu Picchu, (02 dia e 01 noite)"
+Jhon,Giulia Quast.x2,Jhon,08/06/2024,2,17/09/2024,23/09/2024,7,695.0,1390.0,Desafío Machu Picchu,"Desafio Machu Picchu, (07 dias e 06 noites)"
+Jhon,Giulia Quast.x3,Jhon,08/06/2024,3,17/09/2024,23/09/2024,7,670.0,2010.0,Desafío Machu Picchu,"Desafio Machu Picchu, (07 dias e 06 noites)"
+Jhon,Guilherme Nascimento,Jhon,11/06/2024,3,28/07/2024,01/08/2024,3,490.0,1470.0,Other,"Passeios Imperdívels em Cusco, (03 dias)"
+Jhon,Heloisa Oliveira,Jhon,13/06/2024,2,09/09/2024,14/09/2024,6,680.0,1360.0,MP + Humantay,"Machu Picchu + Laguna Humantay, (06 dias e 05 noites)"
+Jhon,Humberto Marques,Jhon,20/06/2024,2,15/08/2024,22/08/2024,8,854.0,1708.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,Lais Quintans,Jhon,21/06/2024,2,29/09/2024,05/10/2024,7,880.0,1760.0,Desafío Machu Picchu,"Desafio Machu Picchu, (07 dias e 06 noites)"
+Jhon,Renata Salgado,Jhon,18/06/2024,2,26/08/2024,05/09/2024,11,1200.0,2400.0,Fascinante Andes,"Fascinante Aventura e desafio nos Andes, (11 dias e 10 noites)"
+Jhon,Renato Rodrigues,Jhon,04/06/2024,3,17/07/2024,24/07/2024,8,912.0,2736.0,Lima Colonial + Tierra Sagrada,"Lima Colonial e Terra Sagrada dos Incas, (08 dias e 07 noites)"
+Jhon,Roberto Dohan,Jhon,11/06/2024,2,04/07/2024,05/07/2024,2,485.0,970.0,Inca Trail,"Trilha Inca Curta, (02 dias e 01 noite)"
+Jhon,Diogo Damasio,Jhon,19/06/2024,2,29/08/2024,29/08/2024,1,350.0,700.0,MP Full Day / Guiado,"Machu Picchu Full Day, (01 dia)"
+Jhon,Claudia Rotta,Jhon,24/06/2024,2,27/07/2024,10/08/2024,15,1995.0,3990.0,Peru Maravilhoso / Wonder,"Peru Maravilhoso- Lima, Cusco, Machu Picchu,Titicaca e Arequipa, (15 dias e 14 noites)"
+Jhon,Marcella Soares,Jhon,26/06/2024,2,23/07/2024,25/07/2024,2,400.0,800.0,Other,"Passeios Avulsos em Cusco, (02 dias)"
+Jhon,Gustavo Joesting,Jhon,26/06/2024,3,15/07/2024,19/07/2024,5,740.0,2220.0,Desafío Machu Picchu,"Desafio Machu Picchu, (05 dias 04 noites)"
+Jhon,Danielle Duque,Jhon,26/06/2024,2,21/10/2024,22/10/2024,2,430.0,860.0,Sacred Valley FD,"Vale Sagrado + Machu Picchu, (02 dias e 01 noite)"
+Jhon,Bianca Vignoto.x4,Jhon,25/06/2024,4,16/01/2025,22/01/2025,7,910.0,3640.0,Lima Colonial + Tierra Sagrada,"Lima Colonial e Terra Sagrada dos Incas, (07 dias e 06 noites)"
+Jhon,Bianca Vignoto.x1,Jhon,25/06/2024,1,16/01/2025,22/01/2025,7,1190.0,1190.0,Lima Colonial + Tierra Sagrada,"Lima Colonial e Terra Sagrada dos Incas, (07 dias e 06 noites)"
+Jhon,Camila Vieira,Jhon,27/06/2024,2,15/08/2024,24/08/2024,10,950.0,1900.0,Desafío Machu Picchu,"Desafio Machu Picchu, (10 dias e 09 noites)"
+Jhon,Iara Lacerda,Jhon,28/06/2024,1,01/08/2024,05/08/2024,5,810.0,810.0,MP + Rainbow/Colorida,"Machu Picchu + Montanha Colorida, (05 dias e 04 noites)"
+Jhon,Livia Alves,Jhon,27/06/2024,1,14/07/2024,14/07/2024,1,120.0,120.0,Ballestas / Huacachina FD,Ilhas Ballestas e Huacachina Full Day (01 dia)
+Jhon,Stefani Favaretto,Jhon,29/06/2024,3,12/10/2024,17/10/2024,6,755.0,2265.0,Desafío Machu Picchu,"Desafio Machu Picchu, (06 dias e 05 noites)"
+Jhon,Aline Aparecida,Jhon,06/07/2024,2,26/07/2024,01/08/2024,7,762.0,1524.0,Lima Colonial + Tierra Sagrada,"Lima Colonial e Terra Sagrada dos Incas, (07 dias e 06 noites)"
+Jhon,Ana Carolina Ferreira,Jhon,03/07/2024,2,11/10/2024,17/10/2024,7,880.0,1760.0,Lima + Huacachina + Tierra Sagrada,"Ilhas Ballestas +  Huacachina, e Terra Sagrada dos Incas, (07 dias e 06 noites)"
+Jhon,Carolina Welter,Jhon,15/07/2024,4,20/09/2024,29/09/2024,10,1655.0,6620.0,Other,"Machu Picchu com Lima Colonial e Huacachin, (10 dias e 09 noites)"
+Jhon,Caroline Ferro,Jhon,11/07/2024,2,31/08/2024,31/08/2024,1,145.0,290.0,Ballestas / Huacachina FD,Ilhas Ballestas e Huacachina Full Day (01 dia)
+Jhon,Daiane Franco,Jhon,09/07/2024,4,07/10/2024,10/10/2024,4,466.0,2330.0,Increíble Machu Picchu,"Incrível Machu Picchu, (04 dias)"
+Jhon,Pedro Henrique,Jhon,09/07/2024,1,11/08/2024,14/08/2024,4,790.0,790.0,MP + Humantay,"Machu Picchu Full Day e Laguna Humantay, (04 dias e 03 noites)"
+Jhon,Noemia Vieira,Jhon,17/07/2024,3,17/08/2024,24/08/2024,8,752.0,2256.0,MP + Humantay,"Machu Picchu + Laguna Humantay, (08 dias e 7 noites)"
+Jhon,Helen Santos,Jhon,16/07/2024,1,10/04/2025,17/04/2025,8,1105.0,1105.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,Amanda Marcatti,Jhon,19/07/2024,2,12/10/2024,13/10/2024,2,440.0,880.0,Sacred Valley FD,"Vale Sagrado + Machu Picchu, (02 dia e 01 noite)"
+Jhon,Brena Pedrosa,Jhon,26/07/2024,3,03/10/2024,09/10/2024,7,825.0,2475.0,Desafío Machu Picchu,"Desafio Machu Picchu, (07 dias e 06 noites)"
+Jhon,Flávia Pinheiro,Jhon,26/07/2024,4,23/09/2024,03/10/2024,11,1650.0,6600.0,Encontro dos Incas,"Encontro dos Incas e Arequipa, (11 dias e 10 noites)"
+Jhon,Thyalla Estevam.x3,Jhon,25/07/2024,3,10/10/2024,16/10/2024,7,875.0,2575.0,Desafío Machu Picchu,"Desafio Machu Picchu, (07 dias e 06 noites)"
+Jhon,Thyalla Estevam.x2,Jhon,25/07/2024,2,10/10/2024,16/10/2024,7,960.0,1920.0,Desafío Machu Picchu,"Desafio Machu Picchu, (07 dias e 06 noites)"
+Jhon,Mark Snow,Jhon,23/07/2024,2,02/09/2024,09/09/2024,8,1540.0,3080.0,Lima Colonial + Tierra Sagrada,"Lima Colonial e Terra Sagrada dos Incas, (08 dias e 07 noites)"
+Jhon,Lucas Carneiro,Jhon,05/07/2024,1,06/07/2024,07/07/2024,2,176.0,176.0,MP + Humantay,Maras Moray y Laguna Humantay
+Jhon,Gabriel Oliveira,Jhon,30/07/2024,2,17/08/2024,23/08/2024,7,840.0,1680.0,Desafío Machu Picchu,"Desafio Machu Picchu, (07 dias e 06 noites)"
+Jhon,Saldanha Junior,Jhon,02/08/2024,2,28/12/2024,05/01/2025,9,920.0,1840.0,Desafío Machu Picchu,"Desafio Machu Picchu, (09 dias e 08 noites)"
+Jhon,Juliana Alves,Jhon,02/08/2024,2,20/10/2024,28/10/2024,9,1010.0,2020.0,Desafío Machu Picchu,"Desafio Machu Picchu, (09 dias e 08 noites)"
+Jhon,Ieso Banov,Jhon,05/08/2024,6,04/11/2024,10/11/2024,7,757.0,4542.0,Desafío Machu Picchu,"Desafio Machu Picchu, (07 dias e 06 noites)"
+Jhon,Amanda Brito,Jhon,05/08/2024,2,17/10/2024,29/10/2024,13,1445.0,2890.0,Lima + Huacachina + Tierra Sagrada,"Machu Picchu com Lima Colonial e Huacachina, (13 dias e 13 noites)"
+Jhon,Caetano Lucca,Jhon,08/08/2024,2,20/09/2024,26/09/2024,7,1200.0,2400.0,MP + Humantay,"Machu Picchu + Laguna Humantay, (07 dias e 06 noites)"
+Jhon,Fernanda Lenkulkul,Jhon,10/08/2024,2,20/05/2025,29/05/2025,10,1133.0,2266.0,Lima + Huacachina + Tierra Sagrada,"Lima Colonial, Huacachina, e Terra Sagrada dos Incas, (10 dias e 09 noites)"
+Jhon,Roberto Silva,Jhon,14/08/2024,2,24/09/2024,03/10/2024,10,1190.0,2380.0,Encontro dos Incas,"Encontro dos Incas, (10 dias e 09 noites)"
+Jhon,Leila Kato.x2 (Paula Chaebub - Agencia),Jhon,13/08/2024,2,07/10/2024,18/10/2024,12,2639.0,5278.0,Peru Maravilhoso / Wonder,"Peru Maravilhoso- Lima, Cusco, Machu Picchu,Titicaca e Arequipa, (12 dias e 11 noites)"
+Jhon,Andre Bauerle,Jhon,20/08/2024,1,14/09/2024,15/09/2024,2,521.0,521.0,Sacred Valley FD,"Machu Picchu + Vale Sagrado, (02 dias e 01 noite)"
+Jhon,Francis Alencar,Jhon,19/08/2024,2,16/10/2024,21/10/2024,6,779.0,1558.0,MP + Humantay,"Machu Picchu + Laguna Humantay, (06 dias e 05 noites)"
+Jhon,Gilberto y Ada,Jhon,20/08/2024,2,27/08/2024,05/09/2024,10,1480.0,2960.0,Peru Espectacular,"Peru Espectacular, (10 dias y 09 noches)"
+Jhon,Laura Fleury,Jhon,20/08/2024,2,08/11/2024,12/11/2024,2,430.0,860.0,MP + Rainbow/Colorida,"Machu Picchu full day + Montaña Colorida, (02 dias)"
+Jhon,Laura Resende,Jhon,17/08/2024,3,06/10/2024,08/10/2024,3,445.0,1335.0,Sacred Valley FD,"Machu Picchu + Vale Sagrado, (03 dias e 01 noite)"
+Jhon,Marcelo de Souza,Jhon,19/08/2024,1,19/10/2024,24/10/2024,6,922.0,922.0,MP + Rainbow/Colorida,"Trilha Inca Curta + Montanha Colorida, (06 dias e 05 noites)"
+Jhon,Marianna Coelho,Jhon,20/08/2024,2,05/10/2024,12/10/2024,8,854.0,1708.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,Neide Amorim,Jhon,19/08/2024,2,04/09/2024,11/09/2024,8,1016.0,2032.0,Encontro dos Incas,"Encontro dos Incas, (08 dias e 07 noites)"
+Jhon,Paula Lacerda,Jhon,19/08/2024,2,00/10/2024,00/10/2024,8,900.0,1800.0,Lima Colonial + Tierra Sagrada,"Lima Colonial e Terra Sagrada e Lagoa Humantay, (08 dias e 07 noites)"
+Jhon,Thais Montanari,Jhon,22/08/2024,1,14/10/2024,14/10/2024,1,415.0,415.0,MP Full Day / Guiado,"Machu Picchu Full Day, (01 dia)"
+Jhon,Sara Guglielmi,Jhon,26/08/2024,2,09/12/2024,18/12/2024,10,1096.0,2192.0,Lima + Huacachina + Tierra Sagrada,"Lima Colonial + Huacachina e Terra Sagrada dos Incas, (10 dias e 09 noites)"
+Jhon,Jose Maria Piva,Jhon,28/08/2024,3,30/11/2024,04/12/2024,5,648.0,1944.0,MP Clásico 5D,"Machu Picchu Clássico, (05 dias e 04 noites)"
+Jhon,Lais Pimentel,Jhon,04/09/2024,2,11/09/2024,11/09/2024,1,150.0,300.0,Ballestas / Huacachina FD,Ilhas Ballestas e Huacachina Full Day (01 dia)
+Jhon,Milton Okada,Jhon,05/09/2024,1,19/09/2024,02/10/2024,14,2595.0,2595.0,Peru Espectacular,"Peru Espetacular +Huacachina e Cusco, (14 dias e 13 noites)"
+Jhon,Beatriz Marques,Jhon,16/09/2024,1,01/03/2025,03/03/2025,3,440.0,440.0,MP Express,"Machu Picchu Express, (03 dias e 02 noites)"
+Jhon,Caroline Lisboa,Jhon,10/09/2024,2,27/10/2024,27/10/2024,1,350.0,700.0,MP Full Day / Guiado,"Machu Picchu Full Day, (01 dia)"
+Jhon,Edilane Seixas,Jhon,16/09/2024,2,13/10/2024,14/10/2024,2,525.0,1050.0,Sacred Valley FD,"Valle Sagrado + Machu Picchu, (02 dias e 01 noite)"
+Jhon,Edno Moreira,Jhon,10/09/2024,2,25/11/2024,05/12/2024,11,1640.0,3280.0,Other,"Lima Colonial e Machu Picchu Mágico, (11 dias e 10 noites)"
+Jhon,Eduardo Belisario,Jhon,15/09/2024,2,01/03/2025,09/03/2025,9,1270.0,2540.0,Desafío Machu Picchu,"Desafio Machu Picchu com Trilha Inca Curta, (09 dias e 08 noites)"
+Jhon,Leticia Araujo,Jhon,10/09/2024,2,26/10/2024,31/10/2024,6,710.0,1420.0,Desafío Machu Picchu,"Desafio Machu Picchu, (06 dias e 05 noites)"
+Jhon,Luciana Machado,Jhon,11/09/2024,2,28/09/2024,02/10/2024,5,798.0,1596.0,MP Clásico 5D,"Machu Picchu Clássico, (05 dias e 04 noites)"
+Jhon,Luíza Penha,Jhon,11/09/2024,3,09/10/2024,16/10/2024,8,855.0,2565.0,Desafío Machu Picchu,"Desafio Machu Picchu com Maras e Moray com Piquenique, (08 dias e 07 noites)"
+Jhon,Marcio Duarte,Jhon,10/09/2024,2,"19,21,22",27/12/2024,4,585.0,1170.0,Desafío Machu Picchu,"Desafio Machu Picchu, (04 dias e 03 noites)"
+Jhon,Marla Braescher,Jhon,06/09/2024,2,16/10/2024,27/10/2024,12,1480.0,2960.0,Peru Maravilhoso / Wonder,"Peru Maravilhoso - Lima, Cusco, Machu Picchu, Titicaca e Arequipa, (12 dias e 11 noites)"
+Jhon,Patricia Perrout,Jhon,07/09/2024,1,07/10/2024,16/10/2024,8,810.0,810.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,Pollyanna Alves,Jhon,07/09/2024,3,21/11/2024,28/11/2024,8,985.0,2955.0,Lima + Huacachina + Tierra Sagrada,"Lima Colonial, Huacachina e Terra Sagrada dos Incas, (08 dias e 07 noites)"
+Jhon,Sarah Mariani,Jhon,17/09/2024,2,04/11/2024,08/11/2024,5,765.0,1530.0,MP + Humantay,"Machu Picchu Classico + Lagoa Humantay, (05 dias e 04 noites)"
+Jhon,Wender Fonseca,Jhon,13/09/2024,2,28/10/2024,01/11/2024,5,650.0,1300.0,Desafío Machu Picchu,"Desafio Machu Picchu, (05 dias e 04 noites)"
+Jhon,Stella Acocella.x2,Jhon,19/09/2024,2,12/10/2024,18/10/2024,7,830.0,1660.0,Desafío Machu Picchu,"Desafio Machu Picchu, (07 dias e 06 noites)"
+Jhon,Ana Paula.x3 - Stella,Jhon,19/09/2024,3,12/10/2024,18/10/2024,7,770.0,2310.0,Desafío Machu Picchu,"Desafio Machu Picchu, (07 dias e 06 noites)"
+Jhon,Beatriz Costa,Jhon,24/09/2024,3,27/10/2024,05/11/2024,10,1280.0,3840.0,Lima + Huacachina + Tierra Sagrada,"Lima Colonial + Huacachina e Terra Sagrada dos Incas, (10 dias e 09 noites)"
+Jhon,Daihara Barbosa,Jhon,25/09/2024,4,15/10/2024,24/10/2024,10,1145.0,4580.0,Lima + Huacachina + Tierra Sagrada,"Lima Colonial + Huacachina e Terra Sagrada dos Incas, (10 dias e 09 noites)"
+Jhon,Felipe Ribeiro,Jhon,26/09/2024,4,17/11/2024,21/11/2024,5,662.0,2648.0,MP Clásico 5D,"Machu Picchu Classico, (05 dias e 04 noites)"
+Jhon,Alexandre Marinai,Jhon,02/10/2024,1,"1, 03/05/2025",10/05/2025,8,806.0,806.0,Salkantay,"Trilha Salkantay SKY e Montanha Colorid, (08 dias e 07 noites)"
+Jhon,Carla Ceschim,Jhon,10/10/2024,3,17/04/2025,22/04/2025,6,750.0,2250.0,MP Clásico 5D,"Machu Picchu Classico e Maras Moray, (06 dias e 05 noites)"
+Jhon,Claudionor Dall,Jhon,09/10/2024,2,18/11/2024,23/11/2024,6,779.0,1558.0,MP + Humantay,"Machu Picchu + Laguna Humantay, (06 dias e 05 noites)"
+Jhon,Maria Clara Cruz.x2,Jhon,11/10/2024,2,21/06/2025,28/06/2025,8,1158.0,2316.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,Maria Clara Cruz.x2 - Livie y esposo,Jhon,11/10/2024,2,21/06/2025,28/06/2025,8,1158.0,2316.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,Paulo Nigri,Jhon,12/10/2024,2,12/05/2025,18/05/2025,7,798.0,1596.0,Desafío Machu Picchu,"Desafio Machu Picchu, (07 dias e 06 noites)"
+Jhon,Petala Wagemaker,Jhon,03/10/2024,2,05/08/2025,16/08/2025,12,1430.0,2860.0,Desafío Machu Picchu,"Desafio Machu Picchu, (12 dias e 11 noites)"
+Jhon,Guilherme Souza,Jhon,14/10/2024,2,16/05/2025,25/05/2025,10,1184.0,2368.0,Lima + Huacachina + Tierra Sagrada,"Lima Colonial, Huacachina, e Terra Sagrada dos Incas, (10 dias e 09 noites)"
+Jhon,Júlia Mano,Jhon,17/10/2024,2,18/02/2025,25/02/2025,8,894.0,1788.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,Giovanna Monteiro,Jhon,14/10/2024,2,-,-,8,1273.0,2546.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,Marcos Marques,Jhon,23/10/2024,2,04/11/2024,04/11/2024,1,380.0,760.0,MP Full Day / Guiado,"Machu Picchu Full Day, (01 dia)"
+Jhon,Yslena Fazolim,Jhon,22/10/2024,2,04/01/2025,10/01/2025,7,910.0,1820.0,MP Clásico 5D,"Machu Picchu Classico e Lago Titicaca, (07 dias e 06 noites)"
+Jhon,João dos Anjos,Jhon,23/10/2024,2,26/12/2024,01/01/2025,7,640.0,1280.0,Lima + Huacachina + Tierra Sagrada,"Lima + Huacachina e Terra Sagrada dos Incas, (07 dias e 06 noites)"
+Jhon,Talel Khalil,Jhon,23/10/2024,2,01/11/2024,08/11/2024,8,990.0,1980.0,Inca Trail,"Trilha Inca Clássica +  Traslados, (08 dias e 07 noites)"
+Jhon,Jose Maria Piva,Jhon,09/09/2024,3,04/12/2024,05/12/2024,2,250.0,750.0,Other,Serviços adicioais em Lima e 01 diaria de hotel
+Jhon,Franco Solari,Jhon,29/10/2024,2,"07,09,10/11",13/11/2024,4,425.0,850.0,MP + Humantay,"Huacachina com Cusco e Laguna Humantay, (04 dias)"
+Jhon,Bruno Rodrigues,Jhon,30/10/2024,1,03/11/2024,14/11/2024,12,1870.0,1870.0,Peru Espectacular,"Peru Espetacular + Montanha Colorida, (12 dias e 11 noites)"
+Jhon,Maria Eduarda Surdine.X2,Jhon,05/11/2024,2,11/04/2025,15/04/2025,5,940.0,1880.0,MP + Rainbow/Colorida,"Trilha Inca Curta + Montanha Colorida, (06 dias e 05 noites)"
+Jhon,Maria Eduarda Surdine.X3,Jhon,05/11/2024,3,11/04/2025,16/04/2025,6,1050.0,3150.0,MP + Rainbow/Colorida,"Trilha Inca Curta + Montanha Colorida, (06 dias e 05 noites)"
+Jhon,Alessandra Correa,Jhon,15/11/2024,2,12/01/2025,19/01/2025,8,1148.0,2296.0,Desafío Machu Picchu,"Desafio Extremo Machu Picchu, (08 dias e 07 noites)"
+Jhon,Marisa Oliveira,Jhon,19/11/2024,2,08/03/2025,16/03/2025,9,1008.0,2016.0,Desafío Machu Picchu,"Desafio Machu Picchu com Lima, (09 dias e 08 noites)"
+Jhon,Amilton Schneider,Jhon,25/11/2024,2,26/07/2025,02/08/2025,8,1306.0,2612.0,Lima Colonial + Tierra Sagrada,"Lima Colonial e Terra Sagrada dos Incas, (08 dias e 07 noites)"
+Jhon,Bianca Bitencourt,Jhon,28/11/2024,2,-,-,2,910.0,1820.0,Desafío Machu Picchu,"Desafio Machu Picchu, (08 dias e 07 noites)"
+Jhon,Carmen Sartori,Jhon,28/11/2024,4,-,-,11,1567.0,6268.0,Peru Espectacular,"Peru Espectacular com Huacachina, (11 dias e 10 noites)"
+Jhon,Felipe Brito,Jhon,29/11/2024,2,22/12/2024,30/12/2024,9,1181.0,2362.0,Encontro dos Incas,"Encontro dos Incas, (09 dias e 08 noites)"
+Jhon,Mario Rios,Jhon,29/11/2024,3,08/09/2025,17/09/2025,10,2365.0,7095.0,Desafío Machu Picchu,"Desafio Machu Picchu com Vale Sul, (10 dias e 09 noites)"
+Jhon,Lívia Xavier,Jhon,13/12/2024,2,30/12/2024,03/01/2025,5,635.0,1270.0,Réveillon MP,"Reveillon em Machu Picchu, (05 dias)"
+Jhon,Gustavo Drumond,Jhon,20/12/2024,2,31/12/2024,03/01/2025,4,615.0,1230.0,MP Moderado,"Machu Picchu Moderado, (04 dias e 03 noites)"
+Jhon,Mônica Gerardi,Jhon,19/12/2024,1,08/01/2025,19/01/2025,12,1937.0,1937.0,Peru Maravilhoso / Wonder,"Peru Maravilhoso - Lima, Cusco, Machu Picchu, Titicaca e Arequipa, (12 dias e 11 noites)"
+Jhon,Cinthya Mendoça,Jhon,04/12/2024,2,27/02/2025,04/03/2025,6,1306.0,2612.0,Desafío Machu Picchu,"Desafio Machu Picchu, (06 dias e 5 noites)"
+Jhon,Thais Lazzaretti,Jhon,05/12/2024,2,08/04/2025,16/04/2025,9,1190.0,2380.0,Lima Colonial + Tierra Sagrada,"Lima Colonial com Terra Sagrada dos Incas e Montanha Colorida, (09 dias e 08 noites)"
+Jhon,Luciano Gianizeli,Jhon,03/12/2024,2,21/04/2025,27/04/2025,7,860.0,1720.0,Lima Colonial + Tierra Sagrada,"Lima Colonial e Terra Sagrada dos Incas, (07 dias e 06 noites)"
+Jhon,Joyce Rabelo,Jhon,10/12/2024,2,15/05/2025,26/05/2025,12,2151.0,4302.0,Peru Maravilhoso / Wonder,"Peru Maravilhoso - Lima, Nazca, Cusco e Lago Titicaca, (12 dias e 11 noites)"
+Jhon,Camila Souza,Jhon,16/12/2024,2,-,-,7,817.0,1634.0,Cusco Espectacular,"Cusco Espetacular, (07 dias e 06 noites)"
+Jhon,Angeles Salazar,Jhon,12/12/2024,2,03/06/2025,25/06/2025,23,3574.0,7148.0,Tesoros + Huaraz,"Increibles Tesoros Escondidos + Huaraz y Amazonas, (23 dias y 22 noches)"
+Jhon,Lilia Sampaio,Jhon,14/12/2024,3,29/06/2025,30/06/2025,2,373.0,1119.0,Increíble Machu Picchu,"Incrível Machu Picchu, (02 dias e 01 noite)"
+Jhon,Silvia Barros,Jhon,09/12/2024,4,29/06/2025,13/07/2025,15,1975.0,7900.0,Lima + Huacachina + Tierra Sagrada,"Lima Colonial + Huacachina e Terra Sagrada dos Incas, (15 dias e 14 noites)"
+Jhon,Maisa Freitas,Jhon,16/12/2024,4,05/07/2025,14/07/2025,10,1265.0,5060.0,Lima + Huacachina + Tierra Sagrada,"Lima Colonial + Huacachina e Terra Sagrada dos Incas, (10 dias e 09 noites)"
+Jhon,Kengo Sato,Jhon,19/12/2024,3,07/07/2025,12/07/2025,4,655.0,1965.0,MP + Humantay,"Trilha Inca Curta + Montanha Colorida e Laguna Humantay, (04 dias e 01 noite)"
+Jhon,Arthur Pacheco,Jhon,27/12/2024,1,-,-,11,1568.0,1568.0,Inca Trail,"Trilha Inca Clássica e Machu Picchu, (11 dias e 10 noites)"
+Jhon,Fernando Santos,Jhon,27/12/2024,2,20/04/2025,28/04/2025,9,1213.0,2426.0,Desafío Machu Picchu,"Desafio Machu Picchu e Trilha Inca Curta, (09 dias e 08 noites)"
+Jhon,Inayá Ananias.x1(Grupo Petala W.),Jhon,19/12/2024,1,05/08/2025,16/08/2025,12,1350.0,1350.0,Desafío Machu Picchu,"Desafio Machu Picchu, (12 dias e 11 noites)"
+Jhon,Alessandra Silveira.x2,Jhon,31/12/2024,2,06/04/2025,20/04/2025,15,2415.0,4830.0,Inca Trail,"Desafio Dos Incas com Trilha Inca Curta e Nazca, (15 dias e 14 noites)"
+Jhon,Aline Silveira.x1,Jhon,31/12/2024,1,06/04/2025,20/04/2025,15,2895.0,2895.0,Inca Trail,"Desafio Dos Incas com Trilha Inca Curta e Nazca, (15 dias e 14 noites)"
+Jhon,Uglaybe Fernandes,Jhon,31/12/2024,2,23/03/2025,31/03/2025,9,845.0,1690.0,Desafío Machu Picchu,"Desafio Machu Picchu e Vale Sul, (09 dias e 8 noites)"
+Jhon,Lilia Sampaio - PAX ADICIONAL,Jhon,14/12/2024,3,29/06/2025,30/06/2025,2,373.0,373.0,Increíble Machu Picchu,"Incrível Machu Picchu, (02 dias e 01 noite)"
+Clever,Erica Cimino,Clever,02/01/2024,2,04/01/2024,08/01/2024,5,653.0,1306.0,MP Clásico 5D,Machu Picchu  Clássico 5d
+Clever,Marcelo Palomo,Clever,03/01/2024,2,01/05/2024,08/05/2024,8,1002.0,2004.0,Desafío Machu Picchu,DESAFIO MACHU PICCHU 8d
+Clever,Diego Moreira,Clever,02/01/2024,2,10/07/2024,23/07/2024,14,777.0,1554.0,MP Inolvidable,MACHU PICCHU  INESQUECÍVEL 14d
+Clever,Thiago Farias,Clever,05/01/2025,2,14/07/2024,17/07/2024,4,700.0,1400.0,Inca Trail,camino inca 4d
+Clever,Dimitri Luiz,Clever,08/01/2024,1,06/03/2024,13/03/2024,1,720.0,720.0,Desafío Machu Picchu,desafio machu picchu 8d
+Clever,Mariano González,Clever,12/01/2024,2,30/05/2024,03/05/2024,2,815.0,1630.0,Inca Trail,camino inca 4d
+Clever,Thiago Tebet,Clever,11/01/2024,2,14/07/2024,17/07/2024,2,700.0,1400.0,Inca Trail,camino inca 4d
+Clever,Leonardo Peixoto,Clever,15/01/2024,1,01/01/2024,15/07/2024,1,1050.0,1050.0,Other,Peru espectarular 15d
+Clever,Cássia de Oliveira,Clever,17/01/2024,2,04/05/2024,11/05/2024,8,872.0,1744.0,Desafío Machu Picchu,desafio extremo machu picchu 8d
+Clever,André Toni,Clever,17/01/2024,1,18/09/2024,23/09/2024,6,863.0,863.0,MP + Humantay,Machu Picchu + Laguna Humantay 6d
+Clever,Maria Vitória,Clever,17/01/2024,2,09/05/2024,16/05/2024,8,770.0,1540.0,Desafío Machu Picchu,desafio Machu Picchu 8d
+Clever,Nancy Vertel,Clever,17/01/2024,1,02/02/2024,07/02/2024,6,656.0,656.0,MP + Rainbow/Colorida,machu picchu y montaña colorida 6d
+Clever,Andrés Sánchez,Clever,17/01/2024,1,02/01/2024,06/02/2024,5,566.0,566.0,Other,machu picchu 5d
+Clever,Adriano Teodoro,Clever,23/01/2024,3,29/05/2024,02/06/2024,5,575.0,1725.0,MP Clásico 5D,machu picchu classico 5d
+Clever,Gabriel Lopes,Clever,17/01/2024,1,agosto,agosto,6,1091.0,1091.0,Increíble experiencia MP,Incrível experiencia em Machu Picchu 6d
+Clever,Pedro Antonio Fargetti,Clever,25/01/2024,4,mayo y junio,,2 y 4,575.0,2300.0,Inca Trail,trilha inca curta e trilha inca clássica
+Clever,Juan Eglantino,Clever,25/01/2024,2,31/01/2024,10/02/2024,11,942.0,1884.0,Lima Colonial + Tierra Sagrada,Lima Colonial y Tierra Sagrada de los Incas 11d
+Clever,Mario Drummond,Clever,20/01/2024,1,19/06/2024,25/06/2024,6,830.0,830.0,Inca Trail,trilha inca clasica 6d
+Clever,Regina Harumi,Clever,31/01/2024,2,29/03/2024,02/04/2024,5,499.0,998.0,Desafío Machu Picchu,desafio Machu Picchu 5d
+Clever,Raphael Novaes,Clever,01/02/2024,2,23/08/2024,23/08/2024,1,350.0,700.0,MP Full Day / Guiado,machu picchu full day
+Clever,Guillermo Anaya,Clever,03/02/2024,2,02/04/2024,10/04/2024,10,1395.0,2790.0,Lima Colonial + Tierra Sagrada,Lima Colonial y Tierra  sagrada de los Incas 10d
+Clever,Edith Fraser,Clever,10/02/2024,2,10/06/2024,20/06/2024,11,1770.0,3540.0,Peru Espectacular,Spectacular Peru 11d
+Clever,Luana Campos,Clever,16/02/2024,4,17/03/2024,17/03/2024,1,333.0,1332.0,MP Full Day / Guiado,machu picchu full day
+Clever,Talita Bertolli,Clever,19/02/2024,3,15/04/2024,22/04/2024,8,746.0,2238.0,Desafío Machu Picchu,desafio machu picchu 8d
+Clever,Gabriel Santos de Lima,Clever,26/02/2024,2,28/03/2024,,1,50.0,100.0,MP + Rainbow/Colorida,montala colorida
+Clever,Jorge Couso,Clever,28/02/2024,1,02/03/2024,,1/2,20.0,20.0,Other,valle sur
+Clever,Dariusz Miedzwiedz,Clever,05/02/2024,2,06/05/2024,16/05/2024,11,1270.0,2540.0,Peru Espectacular,Spectacular Peru 11D
+Clever,Aline Bertozo,Clever,28/02/2024,4,22/03/2024,25/03/2024,2,475.0,1900.0,Ballestas / Huacachina FD,ilhas bailhestas + machu picchu
+Clever,Arieli Cardoso,Clever,28/02/2024,3,04/05/2024,11/05/2024,8,980.0,2940.0,Desafío Machu Picchu,desafio machu picchu 8d
+Clever,Jasmim Ferreira,Clever,28/02/2024,2,20/05/2024,07/06/2024,1,130.0,260.0,Other,laguna + ingresso machu picchu
+Clever,Dora de Oliveira,Clever,04/03/2024,1,08/06/2024,11/06/2024,4,695.0,695.0,Inca Trail,trilha inca classica
+Clever,Glenn Goldschmidt,Clever,04/03/2024,2,24/04/2024,05/05/2024,12,2327.0,4654.0,Other,spetacular peru12d
+Clever,Thaynara Paula Lima,Clever,05/03/2024,2,19/06/2024,23/06/2024,5,641.0,1282.0,MP + Humantay,Machu Picchu + Laguna Humantay 5d
+Clever,Sandro Benitez,OTAS,16/03/2024,2,"Apr 15, 2024",,1/2,17.0,34.0,City Tour day,Half day city tour

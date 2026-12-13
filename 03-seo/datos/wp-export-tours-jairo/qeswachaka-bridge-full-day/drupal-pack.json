@@ -1,0 +1,232 @@
+{
+  "slug": "qeswachaka-bridge-full-day",
+  "master_version": "2026-09-02-v4",
+  "generated": "2026-09-03",
+  "sources": {
+    "wp_url": "https://www.perugrandtravel.com/tour/qeswachaka-bridge-full-day/",
+    "wp_rest": "https://www.perugrandtravel.com/wp-json/wp/v2/tour?slug=qeswachaka-bridge-full-day",
+    "csv_jairo": "03-seo/datos/tours-jairo-2026-08-25.csv",
+    "tabs_dir": "03-seo/datos/wp-export-tours-jairo/qeswachaka-bridge-full-day/drupal-paste",
+    "catalogo": true,
+    "modelo_drive": false
+  },
+  "drupal_status": "pendiente",
+  "product_id": 59,
+  "content": {
+    "product_title": "Inca Bridge of Q&#8217;eswachaka Full Day",
+    "description_file": "drupal-paste/00-description.html",
+    "tabs_raw_status": {
+      "description": {
+        "file": "00-description.html",
+        "bytes": 529,
+        "ok": true,
+        "empty": false
+      },
+      "itinerary": {
+        "file": "01-tab-itinerary.html",
+        "bytes": 1606,
+        "ok": true,
+        "empty": false
+      },
+      "includes": {
+        "file": "02-tab-includes-all.html",
+        "bytes": 738,
+        "ok": true,
+        "empty": false
+      },
+      "included_only": {
+        "file": "02a-included-only.html",
+        "bytes": 347,
+        "ok": true,
+        "empty": false
+      },
+      "not_included": {
+        "file": "02b-not-included.html",
+        "bytes": 313,
+        "ok": true,
+        "empty": false
+      },
+      "what_to_bring": {
+        "file": "02c-what-to-bring.html",
+        "bytes": 0,
+        "ok": false,
+        "empty": true
+      },
+      "pricing": {
+        "file": "03-tab-pricing.html",
+        "bytes": 9639,
+        "ok": true,
+        "empty": false
+      }
+    },
+    "tabs_master_order": [
+      "Overview",
+      "Itinerary",
+      "Included",
+      "Pricing",
+      "What to Bring"
+    ],
+    "itinerary_days_wp": [
+      "Day 1: Inca Bridge of Q'eswachaka Full Day - Group Tour"
+    ]
+  },
+  "commerce": {
+    "price_usd": "90",
+    "price_source": "catalogo",
+    "price_verified": true,
+    "price_note": "",
+    "compare_at_usd": null,
+    "currency": "USD",
+    "sku": "qeswachaka-bridge-full-day",
+    "price_display_note": "per person",
+    "active": true
+  },
+  "classification": {
+    "taxonomies": [
+      "Peru",
+      "Cusco",
+      "Day Tours"
+    ],
+    "trip_details": [
+      {
+        "detail": "Duration",
+        "value": "Full Day"
+      },
+      {
+        "detail": "Difficulty",
+        "value": "Moderate"
+      },
+      {
+        "detail": "Tour type",
+        "value": "Shared Group"
+      },
+      {
+        "detail": "Best season",
+        "value": "Apr – Oct (dry season best)"
+      },
+      {
+        "detail": "Language",
+        "value": "English / Spanish"
+      }
+    ],
+    "duration_days": 1,
+    "wp_category": "Day Tours in Cusco",
+    "wp_style": "Culture",
+    "wp_tags": "Cusco"
+  },
+  "media": {
+    "featured": {
+      "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/qeswachaca-inca-bridge.webp",
+      "filename": "qeswachaca-inca-bridge.webp",
+      "local_file": "assets/qeswachaca-inca-bridge.webp",
+      "bytes": 430820,
+      "alt": "Qeswachaca Inca Bridge — Inca Bridge of Q&#8217;eswachaka Full Day | Peru Grand Travel",
+      "title": "Inca Bridge of Q&#8217;eswachaka Full Day",
+      "role": "featured",
+      "relevance": 1000
+    },
+    "gallery": [
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/qeswachaca-inca-bridge.webp",
+        "filename": "qeswachaca-inca-bridge.webp",
+        "local_file": "assets/qeswachaca-inca-bridge.webp",
+        "bytes": 430820,
+        "alt": "Qeswachaca Inca Bridge — Inca Bridge of Q&#8217;eswachaka Full Day | Peru Grand Travel",
+        "title": "Inca Bridge of Q&#8217;eswachaka Full Day",
+        "role": "featured",
+        "relevance": 1000
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/Qeswachaka-bridge-1-Day.webp",
+        "filename": "Qeswachaka-bridge-1-Day.webp",
+        "local_file": "assets/Qeswachaka-bridge-1-Day.webp",
+        "bytes": 107902,
+        "alt": "Qeswachaka Bridge 1 Day — Inca Bridge of Q&#8217;eswachaka Full Day | Peru Grand Travel",
+        "title": "Qeswachaka Bridge 1 Day — Inca Bridge of Q&#8217;eswachaka Full Day | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/Qeswachaka-bridge-Full-Day.webp",
+        "filename": "Qeswachaka-bridge-Full-Day.webp",
+        "local_file": "assets/Qeswachaka-bridge-Full-Day.webp",
+        "bytes": 96238,
+        "alt": "Qeswachaka Bridge Full Day — Inca Bridge of Q&#8217;eswachaka Full Day | Peru Grand Travel",
+        "title": "Qeswachaka Bridge Full Day — Inca Bridge of Q&#8217;eswachaka Full Day | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/Qeswachaka-inca-bridge-tour.webp",
+        "filename": "Qeswachaka-inca-bridge-tour.webp",
+        "local_file": "assets/Qeswachaka-inca-bridge-tour.webp",
+        "bytes": 103034,
+        "alt": "Qeswachaka Inca Bridge Tour — Inca Bridge of Q&#8217;eswachaka Full Day | Peru Grand Travel",
+        "title": "Qeswachaka Inca Bridge Tour — Inca Bridge of Q&#8217;eswachaka Full Day | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/Inca-Bridge-of-Qeswachaka-Full-Day.webp",
+        "filename": "Inca-Bridge-of-Qeswachaka-Full-Day.webp",
+        "local_file": "assets/Inca-Bridge-of-Qeswachaka-Full-Day.webp",
+        "bytes": 61870,
+        "alt": "Inca Bridge Of Qeswachaka Full Day — Inca Bridge of Q&#8217;eswachaka Full Day | Peru Grand Travel",
+        "title": "Inca Bridge Of Qeswachaka Full Day — Inca Bridge of Q&#8217;eswachaka Full Day | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 90
+      }
+    ],
+    "gallery_count": 5,
+    "local_count": 5
+  },
+  "meta": {
+    "basic": {
+      "title": "Q’eswachaka Bridge Full-Day Tour from Cusco",
+      "description": "Visit Peru’s last remaining Inca suspension bridge on a unique cultural day tour from Cusco and surrounding Sacred Valley area.",
+      "abstract": "Visit Peru’s last remaining Inca suspension bridge on a unique cultural day tour from Cusco and surrounding Sacred Valley area.",
+      "keywords": "q'eswachaka rope bridge tour"
+    },
+    "advanced": {
+      "geo_region": "PE-CUS",
+      "geo_placename": "Cusco, Peru",
+      "geo_position": "-13.5319;-71.9675",
+      "icbm": "-13.5319, -71.9675",
+      "canonical": "[anymerce_product:url]",
+      "robots": {
+        "index": true,
+        "follow": true,
+        "noindex": false,
+        "nofollow": false,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      },
+      "max_snippet": -1,
+      "max_video_preview": -1,
+      "max_image_preview": "large"
+    }
+  },
+  "path": {
+    "alias": "/tour/qeswachaka-bridge-full-day",
+    "pathauto": false
+  },
+  "authoring": {
+    "by": "Jairo Saul",
+    "uid": 6,
+    "on": "2026-09-03"
+  },
+  "modelo": {
+    "has_modelo": false
+  },
+  "gsc": {
+    "clics": "1",
+    "impresiones": "1,611",
+    "posicion": "30.18"
+  },
+  "readiness": {
+    "score": 100,
+    "gaps": []
+  }
+}

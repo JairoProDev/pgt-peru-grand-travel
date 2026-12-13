@@ -1,0 +1,30 @@
+{
+  "slug": "cusco-planetarium",
+  "source": "atendimento@ Drive — Single tours Cusco 2024 PPTX",
+  "source_file": "04-producto/datos/paquetes-modelo-2026/extracted/pptx/34911a01-single-tours-cusco-2024-pptx.json",
+  "included": [
+    "Transportation and guide"
+  ],
+  "not_included": [
+    "Hotel in Cusco",
+    "Meals and drinks",
+    "Transport outside Regocijo Square pick-up window",
+    "Travel insurance",
+    "Tips / gratuities"
+  ],
+  "what_to_bring": [
+    "Passport with at least 6 months validity",
+    "Light daypack",
+    "Refillable water bottle",
+    "Sunscreen and lip balm",
+    "Insect repellent",
+    "Sunglasses and sunhat",
+    "Layers for hot and cold weather",
+    "Rain gear or poncho",
+    "Comfortable walking shoes or boots",
+    "Camera with spare battery",
+    "Personal medications",
+    "Cash in soles (small bills)"
+  ],
+  "price_usd": ""
+}

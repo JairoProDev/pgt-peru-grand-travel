@@ -1,0 +1,27 @@
+[
+  {
+    "sitemap": "https://www.viaggiomachupicchu.it/tour-sitemap.xml",
+    "count": 33,
+    "sample": [
+      "https://www.viaggiomachupicchu.it/tour/machu-picchu-1-giorno/",
+      "https://www.viaggiomachupicchu.it/tour/laguna-humantay/",
+      "https://www.viaggiomachupicchu.it/tour/montagna-arcobaleno/",
+      "https://www.viaggiomachupicchu.it/tour/montagna-arcobaleno-in-atv/",
+      "https://www.viaggiomachupicchu.it/tour/bicicletta-di-maras-moray/",
+      "https://www.viaggiomachupicchu.it/tour/atv-di-maras-moray/",
+      "https://www.viaggiomachupicchu.it/tour/montagna-arcobaleno-palccoyo/",
+      "https://www.viaggiomachupicchu.it/tour/ponte-inca-qeswachaka/"
+    ]
+  },
+  {
+    "sitemap": "https://www.viaggiomachupicchu.it/sitemap_index.xml",
+    "count": 5,
+    "sample": [
+      "https://www.viaggiomachupicchu.it/post-sitemap.xml",
+      "https://www.viaggiomachupicchu.it/page-sitemap.xml",
+      "https://www.viaggiomachupicchu.it/tour-sitemap.xml",
+      "https://www.viaggiomachupicchu.it/category-sitemap.xml",
+      "https://www.viaggiomachupicchu.it/tour_category-sitemap.xml"
+    ]
+  }
+]

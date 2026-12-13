@@ -1,0 +1,325 @@
+{
+  "slug": "spectacular-cusco-7-days",
+  "master_version": "2026-09-02-v4",
+  "generated": "2026-09-03",
+  "sources": {
+    "wp_url": "https://www.perugrandtravel.com/tour/spectacular-cusco-7-days/",
+    "wp_rest": "https://www.perugrandtravel.com/wp-json/wp/v2/tour?slug=spectacular-cusco-7-days",
+    "csv_jairo": "03-seo/datos/tours-jairo-2026-08-25.csv",
+    "tabs_dir": "03-seo/datos/wp-export-tours-jairo/spectacular-cusco-7-days/drupal-paste",
+    "catalogo": true,
+    "modelo_drive": true
+  },
+  "drupal_status": "imported",
+  "product_id": 71,
+  "content": {
+    "product_title": "Spectacular Cusco 7 days",
+    "description_file": "drupal-paste/00-description.html",
+    "tabs_raw_status": {
+      "description": {
+        "file": "00-description.html",
+        "bytes": 680,
+        "ok": true,
+        "empty": false
+      },
+      "itinerary": {
+        "file": "01-tab-itinerary.html",
+        "bytes": 11961,
+        "ok": true,
+        "empty": false
+      },
+      "includes": {
+        "file": "02-tab-includes-all.html",
+        "bytes": 4129,
+        "ok": true,
+        "empty": false
+      },
+      "included_only": {
+        "file": "02a-included-only.html",
+        "bytes": 1620,
+        "ok": true,
+        "empty": false
+      },
+      "not_included": {
+        "file": "02b-not-included.html",
+        "bytes": 588,
+        "ok": true,
+        "empty": false
+      },
+      "what_to_bring": {
+        "file": "02c-what-to-bring.html",
+        "bytes": 1302,
+        "ok": true,
+        "empty": false
+      },
+      "pricing": {
+        "file": "03-tab-pricing.html",
+        "bytes": 40559,
+        "ok": true,
+        "empty": false
+      }
+    },
+    "tabs_master_order": [
+      "Overview",
+      "Itinerary",
+      "Included",
+      "Pricing",
+      "What to Bring"
+    ],
+    "itinerary_days_wp": [
+      "DAY 1: Arrival in Cusco - Hotel in Cusco - Walking tour 2hrs",
+      "DAY 2: Maras Moray and Salt Pans Tour - 7 hrs tour",
+      "DAY 3: Cusco - Sacred Valley of the Incas - Pisaq, Ollantaytambo and Chinchero - 10 hrs tour",
+      "DAY 4: Cusco - Aguas Calientes - 4 hrs drive",
+      "DAY 5: Machu Picchu - Cusco (2h30m tour)",
+      "DAY 6: To be chosen - Laguna Humantay",
+      "DAY 6: To be chosen - Palcoyo",
+      "DAY 6: To be chosen - Rainbow Mountain",
+      "DAY 7: Hotel - Airport"
+    ]
+  },
+  "commerce": {
+    "price_usd": "886",
+    "price_source": "catalogo",
+    "price_verified": true,
+    "price_note": "",
+    "compare_at_usd": null,
+    "currency": "USD",
+    "sku": "spectacular-cusco-7-days",
+    "price_display_note": "per person (double)",
+    "active": true
+  },
+  "classification": {
+    "taxonomies": [
+      "Peru",
+      "Cusco"
+    ],
+    "trip_details": [
+      {
+        "detail": "Duration",
+        "value": "7 Days / 6 Nights"
+      },
+      {
+        "detail": "Tour type",
+        "value": "Shared Group"
+      },
+      {
+        "detail": "Best season",
+        "value": "Apr – Oct (dry season best)"
+      },
+      {
+        "detail": "Language",
+        "value": "English / Spanish"
+      }
+    ],
+    "duration_days": 7,
+    "wp_category": "",
+    "wp_style": "Combined Travel, Traditional",
+    "wp_tags": "Offers"
+  },
+  "media": {
+    "featured": {
+      "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/moray-cusco-1.webp",
+      "filename": "moray-cusco-1.webp",
+      "local_file": "assets/moray-cusco-1.webp",
+      "bytes": 91466,
+      "alt": "Moray Cusco 1 — Spectacular Cusco 7 days | Peru Grand Travel",
+      "title": "Spectacular Cusco 7 days",
+      "role": "featured",
+      "relevance": 1000
+    },
+    "gallery": [
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/moray-cusco-1.webp",
+        "filename": "moray-cusco-1.webp",
+        "local_file": "assets/moray-cusco-1.webp",
+        "bytes": 91466,
+        "alt": "Moray Cusco 1 — Spectacular Cusco 7 days | Peru Grand Travel",
+        "title": "Spectacular Cusco 7 days",
+        "role": "featured",
+        "relevance": 1000
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/laguna-humantay-cusco.webp",
+        "filename": "laguna-humantay-cusco.webp",
+        "local_file": "assets/laguna-humantay-cusco.webp",
+        "bytes": 41384,
+        "alt": "Laguna Humantay Cusco — Spectacular Cusco 7 days | Peru Grand Travel",
+        "title": "Laguna Humantay Cusco — Spectacular Cusco 7 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 50
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/machu-picchu-cusco-1.webp",
+        "filename": "machu-picchu-cusco-1.webp",
+        "local_file": "assets/machu-picchu-cusco-1.webp",
+        "bytes": 115178,
+        "alt": "Machu Picchu Cusco 1 — Spectacular Cusco 7 days | Peru Grand Travel",
+        "title": "Machu Picchu Cusco 1 — Spectacular Cusco 7 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 50
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/salinas-de-maras-cusco-1.webp",
+        "filename": "salinas-de-maras-cusco-1.webp",
+        "local_file": "assets/salinas-de-maras-cusco-1.webp",
+        "bytes": 94966,
+        "alt": "Salinas De Maras Cusco 1 — Spectacular Cusco 7 days | Peru Grand Travel",
+        "title": "Salinas De Maras Cusco 1 — Spectacular Cusco 7 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 50
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/vale-sagrado-cusco.webp",
+        "filename": "vale-sagrado-cusco.webp",
+        "local_file": "assets/vale-sagrado-cusco.webp",
+        "bytes": 97346,
+        "alt": "Vale Sagrado Cusco — Spectacular Cusco 7 days | Peru Grand Travel",
+        "title": "Vale Sagrado Cusco — Spectacular Cusco 7 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 50
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/economic-hotel-inca-wasi-plaza-cusco.webp",
+        "filename": "economic-hotel-inca-wasi-plaza-cusco.webp",
+        "local_file": "assets/economic-hotel-inca-wasi-plaza-cusco.webp",
+        "bytes": 98768,
+        "alt": "Economic Hotel Inca Wasi Plaza Cusco — Spectacular Cusco 7 days | Peru Grand Travel",
+        "title": "Economic Hotel Inca Wasi Plaza Cusco — Spectacular Cusco 7 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 50
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/economic-sacha-centric-hotel-cusco-1.webp",
+        "filename": "economic-sacha-centric-hotel-cusco-1.webp",
+        "local_file": "assets/economic-sacha-centric-hotel-cusco-1.webp",
+        "bytes": 134912,
+        "alt": "Economic Sacha Centric Hotel Cusco 1 — Spectacular Cusco 7 days | Peru Grand Travel",
+        "title": "Economic Sacha Centric Hotel Cusco 1 — Spectacular Cusco 7 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 50
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/economic-suenos-del-inka-hotel-cusco.webp",
+        "filename": "economic-suenos-del-inka-hotel-cusco.webp",
+        "local_file": "assets/economic-suenos-del-inka-hotel-cusco.webp",
+        "bytes": 72362,
+        "alt": "Economic Suenos Del Inka Hotel Cusco — Spectacular Cusco 7 days | Peru Grand Travel",
+        "title": "Economic Suenos Del Inka Hotel Cusco — Spectacular Cusco 7 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 50
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/first-XIMA-cusco-hotel.webp",
+        "filename": "first-XIMA-cusco-hotel.webp",
+        "local_file": "assets/first-XIMA-cusco-hotel.webp",
+        "bytes": 107644,
+        "alt": "First Xima Cusco Hotel — Spectacular Cusco 7 days | Peru Grand Travel",
+        "title": "First Xima Cusco Hotel — Spectacular Cusco 7 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 50
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/first-casa-andina-standard-cusco-catedral.webp",
+        "filename": "first-casa-andina-standard-cusco-catedral.webp",
+        "local_file": "assets/first-casa-andina-standard-cusco-catedral.webp",
+        "bytes": 94004,
+        "alt": "First Casa Andina Standard Cusco Catedral — Spectacular Cusco 7 days | Peru Grand Travel",
+        "title": "First Casa Andina Standard Cusco Catedral — Spectacular Cusco 7 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 50
+      }
+    ],
+    "gallery_count": 10,
+    "local_count": 10
+  },
+  "meta": {
+    "basic": {
+      "title": "Cusco 7-Day Itinerary with Sacred Valley & Inca Heritage",
+      "description": "Experience Cusco in 7 days, the ancient capital of the Inca Empire, with visits to archaeological sites, cultural experiences, landscapes.",
+      "abstract": "Experience Cusco in 7 days, the ancient capital of the Inca Empire, with visits to archaeological sites, cultural experiences, landscapes.",
+      "keywords": "cusco tour"
+    },
+    "advanced": {
+      "geo_region": "PE-CUS",
+      "geo_placename": "Cusco, Peru",
+      "geo_position": "-13.5319;-71.9675",
+      "icbm": "-13.5319, -71.9675",
+      "canonical": "[anymerce_product:url]",
+      "robots": {
+        "index": true,
+        "follow": true,
+        "noindex": false,
+        "nofollow": false,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      },
+      "max_snippet": -1,
+      "max_video_preview": -1,
+      "max_image_preview": "large"
+    }
+  },
+  "path": {
+    "alias": "/tour/spectacular-cusco-7-days",
+    "pathauto": false
+  },
+  "authoring": {
+    "by": "Jairo Saul",
+    "uid": 6,
+    "on": "2026-09-03"
+  },
+  "modelo": {
+    "has_modelo": true,
+    "canonical_key": "7d-espectacular-cusco",
+    "folder_en": "7D Spectacular Cusco",
+    "langs": "en",
+    "web_price_from": "886",
+    "on_web": "yes",
+    "price_categories": [
+      {
+        "category": "TURÍSTICO",
+        "single": "1045",
+        "double": "852",
+        "triple": "810"
+      },
+      {
+        "category": "ECONÓMICO",
+        "single": "977",
+        "double": "831",
+        "triple": "774"
+      },
+      {
+        "category": "ECONÓMICO",
+        "single": "977",
+        "double": "831",
+        "triple": "774"
+      },
+      {
+        "category": "PRIMERA",
+        "single": "560",
+        "double": "529",
+        "triple": "518"
+      }
+    ],
+    "itinerary_titles": [
+      "Chegada em Cusco e Traslado",
+      "Cusco - Valle Sagrado",
+      "Cusco - Valle Sagrado - Aguas Calientes",
+      "Montanha C/ L. Humantay/ Palcoyo",
+      "Tour Maras Moray e Salineiras",
+      "Traslado do hotel – Aeroporto de Cusco | Serviço privado",
+      "Visita guiada em Machu Picchu | GUIADO PRIVADO"
+    ]
+  },
+  "gsc": {
+    "clics": "1",
+    "impresiones": "556",
+    "posicion": "24.91"
+  },
+  "readiness": {
+    "score": 100,
+    "gaps": []
+  }
+}

@@ -1,27 +1,18 @@
 {
   "slug": "wonder-of-peru-coast-andes-and-rainforest-13d",
+  "product_id": null,
+  "seo_title": "13-Day Peru Itinerary with Coast, Andes & Amazon Adventure",
+  "meta_description": "Discover Peru in 13 days from the coast to the Andes and the Amazon. Visit Lima, the Ballestas Islands, Huacachina dunes and Cusco.",
+  "keyword": "peru itinerary 13 days",
   "url_wp": "https://www.perugrandtravel.com/tour/wonder-of-peru-coast-andes-and-rainforest-13d/",
   "drupal_alias": "/tour/wonder-of-peru-coast-andes-and-rainforest-13d/",
   "title": "Wonder of Peru Coast, Andes and Rainforest 13D/12N",
   "h1": "Wonder of Peru Coast, Andes and Rainforest 13D/12N",
-  "seo_title": "13-Day Peru Itinerary with Coast, Andes & Amazon Adventure",
-  "meta_description": "Discover Peru in 13 days from the coast to the Andes and the Amazon. Visit Lima, the Ballestas Islands, Huacachina dunes and Cusco.",
-  "keyword": "peru itinerary 13 days",
-  "price_from_usd": "1,299",
+  "price_from_usd": "2159",
   "featured_image": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/tambopata.webp",
   "gallery_images": [
     "https://www.perugrandtravel.com/wp-content/uploads/2023/03/tambopata.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-32x32.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-192x192.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-180x180.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-270x270.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2025/01/br.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2025/01/es-1.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2026/01/it.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/peru-grand-travel-logo-colour.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/06/Machu-Picchu-and-Peru-Packages.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/09/Machu-Picchu.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/09/Inca-Trail-to-Machu-Picchu.webp"
+    "https://www.perugrandtravel.com/wp-content/uploads/2023/03/oasis-huacachina-ica-peru.webp"
   ],
   "itinerary_days": [
     "Day 1: Airport – Lima Hotel",
@@ -38,11 +29,5 @@
     "Day 12: Gamitana Farm, Botanical Garden",
     "Day 13: Transfer Hotel – Puerto Maldonado"
   ],
-  "tour_category_ids": [
-    89
-  ],
-  "tour_tag_ids": [
-    53
-  ],
-  "note": "Tabs Overview/Included/Pricing/What to Bring: copiar desde wp-admin → Tour → Edit (Tourmaster no expone body en REST)."
+  "note": "Full pack: wonder-of-peru-coast-andes-and-rainforest-13d/drupal-pack.json"
 }

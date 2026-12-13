@@ -1,0 +1,217 @@
+{
+  "slug": "cusco-planetarium",
+  "master_version": "2026-09-02-v4",
+  "generated": "2026-09-03",
+  "sources": {
+    "wp_url": "https://www.perugrandtravel.com/tour/cusco-planetarium/",
+    "wp_rest": "https://www.perugrandtravel.com/wp-json/wp/v2/tour?slug=cusco-planetarium",
+    "csv_jairo": "03-seo/datos/tours-jairo-2026-08-25.csv",
+    "tabs_dir": "03-seo/datos/wp-export-tours-jairo/cusco-planetarium/drupal-paste",
+    "catalogo": true,
+    "modelo_drive": false
+  },
+  "drupal_status": "imported",
+  "product_id": 60,
+  "content": {
+    "product_title": "Cusco Planetarium Experience",
+    "description_file": "drupal-paste/00-description.html",
+    "tabs_raw_status": {
+      "description": {
+        "file": "00-description.html",
+        "bytes": 580,
+        "ok": true,
+        "empty": false
+      },
+      "itinerary": {
+        "file": "01-tab-itinerary.html",
+        "bytes": 2083,
+        "ok": true,
+        "empty": false
+      },
+      "includes": {
+        "file": "02-tab-includes-all.html",
+        "bytes": 254,
+        "ok": true,
+        "empty": false
+      },
+      "included_only": {
+        "file": "02a-included-only.html",
+        "bytes": 206,
+        "ok": true,
+        "empty": false
+      },
+      "not_included": {
+        "file": "02b-not-included.html",
+        "bytes": 0,
+        "ok": false,
+        "empty": true
+      },
+      "what_to_bring": {
+        "file": "02c-what-to-bring.html",
+        "bytes": 0,
+        "ok": false,
+        "empty": true
+      },
+      "pricing": {
+        "file": "03-tab-pricing.html",
+        "bytes": 12259,
+        "ok": true,
+        "empty": false
+      }
+    },
+    "tabs_master_order": [
+      "Overview",
+      "Itinerary",
+      "Included",
+      "Pricing",
+      "What to Bring"
+    ],
+    "itinerary_days_wp": [
+      "Day 1: Cusco Planetarium Experience – in group – 2 hours experience"
+    ]
+  },
+  "commerce": {
+    "price_usd": "50",
+    "price_source": "catalogo",
+    "price_verified": true,
+    "price_note": "",
+    "compare_at_usd": null,
+    "currency": "USD",
+    "sku": "cusco-planetarium",
+    "price_display_note": "per person",
+    "active": true
+  },
+  "classification": {
+    "taxonomies": [
+      "Peru",
+      "Cusco"
+    ],
+    "trip_details": [
+      {
+        "detail": "Duration",
+        "value": "2D/1N"
+      },
+      {
+        "detail": "Tour type",
+        "value": "Shared Group"
+      },
+      {
+        "detail": "Best season",
+        "value": "Apr – Oct (dry season best)"
+      },
+      {
+        "detail": "Language",
+        "value": "English / Spanish"
+      }
+    ],
+    "duration_days": 0,
+    "wp_category": "",
+    "wp_style": "",
+    "wp_tags": ""
+  },
+  "media": {
+    "featured": {
+      "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/planetario-cusco-1d.webp",
+      "filename": "planetario-cusco-1d.webp",
+      "local_file": "assets/planetario-cusco-1d.webp",
+      "bytes": 42780,
+      "alt": "Planetario Cusco 1D — Cusco Planetarium Experience | Peru Grand Travel",
+      "title": "Cusco Planetarium Experience",
+      "role": "featured",
+      "relevance": 1000
+    },
+    "gallery": [
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/planetario-cusco-1d.webp",
+        "filename": "planetario-cusco-1d.webp",
+        "local_file": "assets/planetario-cusco-1d.webp",
+        "bytes": 42780,
+        "alt": "Planetario Cusco 1D — Cusco Planetarium Experience | Peru Grand Travel",
+        "title": "Cusco Planetarium Experience",
+        "role": "featured",
+        "relevance": 1000
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/planetario-cusco-1d-1.webp",
+        "filename": "planetario-cusco-1d-1.webp",
+        "local_file": "assets/planetario-cusco-1d-1.webp",
+        "bytes": 53300,
+        "alt": "Planetario Cusco 1D 1 — Cusco Planetarium Experience | Peru Grand Travel",
+        "title": "Planetario Cusco 1D 1 — Cusco Planetarium Experience | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 200
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/planetario-cusco-1d-2.webp",
+        "filename": "planetario-cusco-1d-2.webp",
+        "local_file": "assets/planetario-cusco-1d-2.webp",
+        "bytes": 28160,
+        "alt": "Planetario Cusco 1D 2 — Cusco Planetarium Experience | Peru Grand Travel",
+        "title": "Planetario Cusco 1D 2 — Cusco Planetarium Experience | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 200
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/planetario-cusco-1d-3.webp",
+        "filename": "planetario-cusco-1d-3.webp",
+        "local_file": "assets/planetario-cusco-1d-3.webp",
+        "bytes": 68844,
+        "alt": "Planetario Cusco 1D 3 — Cusco Planetarium Experience | Peru Grand Travel",
+        "title": "Planetario Cusco 1D 3 — Cusco Planetarium Experience | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 200
+      }
+    ],
+    "gallery_count": 4,
+    "local_count": 4
+  },
+  "meta": {
+    "basic": {
+      "title": "Cusco Planetarium Experience - Peru Grand Travel",
+      "description": "Book your excursion to the Cusco Planetarium. Learn more about Inca astronomy, how they used it for religion and agriculture.",
+      "abstract": "Book your excursion to the Cusco Planetarium. Learn more about Inca astronomy, how they used it for religion and agriculture.",
+      "keywords": "Cusco Planetarium"
+    },
+    "advanced": {
+      "geo_region": "PE-CUS",
+      "geo_placename": "Cusco, Peru",
+      "geo_position": "-13.5319;-71.9675",
+      "icbm": "-13.5319, -71.9675",
+      "canonical": "[anymerce_product:url]",
+      "robots": {
+        "index": true,
+        "follow": true,
+        "noindex": false,
+        "nofollow": false,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      },
+      "max_snippet": -1,
+      "max_video_preview": -1,
+      "max_image_preview": "large"
+    }
+  },
+  "path": {
+    "alias": "/tour/cusco-planetarium",
+    "pathauto": false
+  },
+  "authoring": {
+    "by": "Jairo Saul",
+    "uid": 6,
+    "on": "2026-09-03"
+  },
+  "modelo": {
+    "has_modelo": false
+  },
+  "gsc": {
+    "clics": "1",
+    "impresiones": "784",
+    "posicion": "20.62"
+  },
+  "readiness": {
+    "score": 100,
+    "gaps": []
+  }
+}

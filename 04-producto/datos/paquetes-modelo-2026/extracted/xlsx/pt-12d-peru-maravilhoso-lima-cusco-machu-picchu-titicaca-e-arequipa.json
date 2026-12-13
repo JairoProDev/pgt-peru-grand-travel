@@ -1,0 +1,4901 @@
+{
+  "source": "PROGRAMAS EN PORTUGES/12D Peru Maravilhoso - Lima, Cusco, Machu Picchu, Titicaca e Arequipa/12d Peru Maravilhoso - Lima, Cusco, Machu Picchu,  Titicaca e Arequipa.xlsx",
+  "lang": "pt",
+  "sheets": [
+    {
+      "name": "SUPER ECONÓMICO",
+      "days": [
+        {
+          "day": 1,
+          "title": "Aeropuerto-Hotel",
+          "row": 3
+        },
+        {
+          "day": 2,
+          "title": "City tour moderno y colonial",
+          "row": 7
+        },
+        {
+          "day": 3,
+          "title": "Lima-Cusco",
+          "row": 10
+        },
+        {
+          "day": 4,
+          "title": "Cusco-City arqueológico.",
+          "row": 15
+        },
+        {
+          "day": 5,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes",
+          "row": 21
+        },
+        {
+          "day": 6,
+          "title": "Machupicchu -  Cusco",
+          "row": 25
+        },
+        {
+          "day": 7,
+          "title": "Cusco-Puno.",
+          "row": 32
+        },
+        {
+          "day": 8,
+          "title": "Tour Lago Titicaca Full Day",
+          "row": 38
+        },
+        {
+          "day": 9,
+          "title": "Puno-Chivay",
+          "row": 42
+        },
+        {
+          "day": 10,
+          "title": "Chivay-Cruz del Condor-Arequipa",
+          "row": 46
+        },
+        {
+          "day": 11,
+          "title": "City Tour Arequipa",
+          "row": 50
+        },
+        {
+          "day": 12,
+          "title": "Arequipa",
+          "row": 53
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Lima",
+          "hotel": "san agustin riviera"
+        },
+        {
+          "day": 2,
+          "ciudad": "Lima",
+          "hotel": "san agustin riviera"
+        },
+        {
+          "day": 3,
+          "ciudad": "Cusco",
+          "hotel": "KORI KINTU"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "KORI KINTU"
+        },
+        {
+          "day": 5,
+          "ciudad": "Aguas Calientes",
+          "hotel": "ALEGRIA"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "KORI KINTU"
+        },
+        {
+          "day": 7,
+          "ciudad": "Puno",
+          "hotel": "SOL ANDINA IN"
+        },
+        {
+          "day": 8,
+          "ciudad": "Puno",
+          "hotel": "SOL ANDINA IN"
+        },
+        {
+          "day": 9,
+          "ciudad": "Chivay",
+          "hotel": "COLCA"
+        },
+        {
+          "day": 10,
+          "ciudad": "Arequipa",
+          "hotel": "CASA MARGOT"
+        },
+        {
+          "day": 11,
+          "ciudad": "Arequipa",
+          "hotel": "CASA MARGOT"
+        }
+      ],
+      "line_count": 42,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANS",
+          "detalle": "Traslado Apto-Hotel",
+          "ciudad": "Lima",
+          "proveedor": "NUNATRANS",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "ASIS",
+          "detalle": "Asistencia",
+          "ciudad": "Lima",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 10.0,
+          "double_pax": null,
+          "double_grp": 10.0,
+          "triple_pax": null,
+          "triple_grp": 10.0
+        },
+        {
+          "row": 6,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Htl",
+          "ciudad": "Lima",
+          "proveedor": "san agustin riviera",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "EXCURSION",
+          "detalle": "City tour moderno y colonial",
+          "ciudad": "Lima",
+          "proveedor": "LIMA TRAVEL",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Lima",
+          "proveedor": "san agustin riviera",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 11,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Lima",
+          "proveedor": "NUNATRANS",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 12,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "AUTO - RONY",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 13,
+          "day": 3,
+          "tipo": "TRANSFER",
+          "detalle": "Asistencia",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 5.0,
+          "double_pax": null,
+          "double_grp": 5.0,
+          "triple_pax": null,
+          "triple_grp": 5.0
+        },
+        {
+          "row": 14,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "KORI KINTU",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 16,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "Combinada",
+          "ciudad": "Cusco",
+          "proveedor": "VIVA",
+          "single_pax": 13.0,
+          "single_grp": null,
+          "double_pax": 13.0,
+          "double_grp": null,
+          "triple_pax": 13.0,
+          "triple_grp": null
+        },
+        {
+          "row": 17,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 18,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Qoricancha",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 6.0,
+          "single_grp": null,
+          "double_pax": 6.0,
+          "double_grp": null,
+          "triple_pax": 6.0,
+          "triple_grp": null
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Catedral",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 15.0,
+          "single_grp": null,
+          "double_pax": 15.0,
+          "double_grp": null,
+          "triple_pax": 15.0,
+          "triple_grp": null
+        },
+        {
+          "row": 20,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "KORI KINTU",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 22,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "VIVA",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 24,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "ALEGRIA",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Bus subida y bajada",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 27,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "GUIA MAPI",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 28,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - Wanchaq -BIMODAL",
+          "ciudad": "Cusco",
+          "proveedor": "EXPEDITION",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 29,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "wANCHAQ-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "AUTO - RONY",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 30,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 31,
+          "day": 6,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "KORI KINTU",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 33,
+          "day": 7,
+          "tipo": "TRANSP",
+          "detalle": "Htl-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "AUTO - RONY",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 34,
+          "day": 7,
+          "tipo": "TRANSFER",
+          "detalle": "Asistencia",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 5.0,
+          "double_pax": null,
+          "double_grp": 5.0,
+          "triple_pax": null,
+          "triple_grp": 5.0
+        },
+        {
+          "row": 35,
+          "day": 7,
+          "tipo": "TRANSP",
+          "detalle": "Cusco-Puno + entradas+almuerzo",
+          "ciudad": "Cusco",
+          "proveedor": "TURISMO MER",
+          "single_pax": 62.0,
+          "single_grp": null,
+          "double_pax": 62.0,
+          "double_grp": null,
+          "triple_pax": 62.0,
+          "triple_grp": null
+        },
+        {
+          "row": 36,
+          "day": 7,
+          "tipo": "TRANSPORTE",
+          "detalle": "Terminal-Hotel Puno",
+          "ciudad": "Puno",
+          "proveedor": "INKA EXPEDITION",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 37,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "SOL ANDINA IN",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 39,
+          "day": 8,
+          "tipo": "EXCURSION",
+          "detalle": "Full day Uros & Taquile+ALMUERZO",
+          "ciudad": "Puno",
+          "proveedor": "INKA EXPEDITION",
+          "single_pax": 59.0,
+          "single_grp": null,
+          "double_pax": 59.0,
+          "double_grp": null,
+          "triple_pax": 59.0,
+          "triple_grp": null
+        },
+        {
+          "row": 40,
+          "day": 8,
+          "tipo": "TRANSFER",
+          "detalle": "Asistencia",
+          "ciudad": "Puno",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 3.0,
+          "double_pax": null,
+          "double_grp": 3.0,
+          "triple_pax": null,
+          "triple_grp": 3.0
+        },
+        {
+          "row": 41,
+          "day": 8,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "SOL ANDINA IN",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 43,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Terminal",
+          "ciudad": "Puno",
+          "proveedor": "INKA EXPEDITION",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 44,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Puno-Chivay + entradas",
+          "ciudad": "Puno",
+          "proveedor": "COLONIAL",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 45,
+          "day": 9,
+          "tipo": "ALOJAM.",
+          "detalle": "Chivay",
+          "ciudad": "Chivay",
+          "proveedor": "COLCA",
+          "single_pax": null,
+          "single_grp": 45.0,
+          "double_pax": null,
+          "double_grp": 55.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 47,
+          "day": 10,
+          "tipo": "EXCURSION",
+          "detalle": "Chivay-cruz del condor-Colca+ entrada",
+          "ciudad": "Arequipa",
+          "proveedor": "COLONIAL",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 48,
+          "day": 10,
+          "tipo": "",
+          "detalle": "ENTRADAS",
+          "ciudad": "",
+          "proveedor": "COLONIAL",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 49,
+          "day": 10,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Arequipa",
+          "proveedor": "CASA MARGOT",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 51,
+          "day": 11,
+          "tipo": "EXCURSION",
+          "detalle": "city tour",
+          "ciudad": "Arequipa",
+          "proveedor": "CONRESA",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 52,
+          "day": 11,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Arequipa",
+          "proveedor": "CASA MARGOT",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 54,
+          "day": 12,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Arequipa",
+          "proveedor": "COLONIAL",
+          "single_pax": 10.0,
+          "single_grp": null,
+          "double_pax": 10.0,
+          "double_grp": null,
+          "triple_pax": 10.0,
+          "triple_grp": null
+        },
+        {
+          "row": 55,
+          "day": 12,
+          "tipo": "ASISTENCIA",
+          "detalle": "Asistencia",
+          "ciudad": "Arequipa",
+          "proveedor": "COLONIAL",
+          "single_pax": null,
+          "single_grp": 10.0,
+          "double_pax": null,
+          "double_grp": 10.0,
+          "triple_pax": null,
+          "triple_grp": 10.0
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 1337.0,
+        "double": 1410.0,
+        "triple": 1573.0
+      },
+      "precio_final_cached": {
+        "single": 1805.0,
+        "double": 1423.0,
+        "triple": 1337.0,
+        "source": "row 65"
+      },
+      "precio_recalc_25_8": {
+        "single": 1805,
+        "double": 1423,
+        "triple": 1337,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    },
+    {
+      "name": "ECONÓMICO",
+      "days": [
+        {
+          "day": 1,
+          "title": "Aeropuerto-Hotel",
+          "row": 3
+        },
+        {
+          "day": 2,
+          "title": "City tour moderno y colonial",
+          "row": 7
+        },
+        {
+          "day": 3,
+          "title": "Lima-Cusco",
+          "row": 10
+        },
+        {
+          "day": 4,
+          "title": "Cusco-City arqueológico.",
+          "row": 15
+        },
+        {
+          "day": 5,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes",
+          "row": 21
+        },
+        {
+          "day": 6,
+          "title": "Machupicchu - Cusco",
+          "row": 25
+        },
+        {
+          "day": 8,
+          "title": "Tour Lago Titicaca Full Day",
+          "row": 36
+        },
+        {
+          "day": 9,
+          "title": "Puno-Chivay",
+          "row": 39
+        },
+        {
+          "day": 10,
+          "title": "Chivay-Cruz del Condor-Arequipa",
+          "row": 43
+        },
+        {
+          "day": 11,
+          "title": "City Tour Arequipa",
+          "row": 47
+        },
+        {
+          "day": 12,
+          "title": "Arequipa",
+          "row": 50
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Lima",
+          "hotel": "BRITANIA MIRAFLORES"
+        },
+        {
+          "day": 2,
+          "ciudad": "Lima",
+          "hotel": "san agustin riviera"
+        },
+        {
+          "day": 3,
+          "ciudad": "Cusco",
+          "hotel": "KORI KINTU"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "KORI KINTU"
+        },
+        {
+          "day": 5,
+          "ciudad": "Aguas Calientes",
+          "hotel": "ALEGRIA"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "KORI KINTU"
+        },
+        {
+          "day": 6,
+          "ciudad": "Puno",
+          "hotel": "CONDE LEMOS"
+        },
+        {
+          "day": 8,
+          "ciudad": "Puno",
+          "hotel": "CONDE LEMOS"
+        },
+        {
+          "day": 9,
+          "ciudad": "Chivay",
+          "hotel": "POZO DE CIELO"
+        },
+        {
+          "day": 10,
+          "ciudad": "Arequipa",
+          "hotel": ""
+        },
+        {
+          "day": 10,
+          "ciudad": "Arequipa",
+          "hotel": "CONDE LEMOS"
+        },
+        {
+          "day": 11,
+          "ciudad": "Arequipa",
+          "hotel": "CONDE LEMOS"
+        }
+      ],
+      "line_count": 40,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANS",
+          "detalle": "Traslado Apto-Hotel",
+          "ciudad": "Lima",
+          "proveedor": "NUNATRANS",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "ASIS",
+          "detalle": "Asistencia",
+          "ciudad": "Lima",
+          "proveedor": "ASISTENCIA NUNA",
+          "single_pax": null,
+          "single_grp": 10.0,
+          "double_pax": null,
+          "double_grp": 10.0,
+          "triple_pax": null,
+          "triple_grp": 10.0
+        },
+        {
+          "row": 6,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Htl",
+          "ciudad": "Lima",
+          "proveedor": "BRITANIA MIRAFLORES",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "EXCURSION",
+          "detalle": "City tour moderno y colonial",
+          "ciudad": "Lima",
+          "proveedor": "LIMA TRAVEL",
+          "single_pax": 35.4,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Lima",
+          "proveedor": "san agustin riviera",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": 45.0,
+          "triple_pax": 60.0,
+          "triple_grp": null
+        },
+        {
+          "row": 11,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Lima",
+          "proveedor": "NUNATRANS",
+          "single_pax": null,
+          "single_grp": 28.5,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 12,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "AUTO - RONY",
+          "single_pax": null,
+          "single_grp": 8.0,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 13,
+          "day": 3,
+          "tipo": "TRANSFER",
+          "detalle": "Asistencia",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 4.0,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 14,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "KORI KINTU",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": 25.0,
+          "double_grp": 30.0,
+          "triple_pax": 42.0,
+          "triple_grp": null
+        },
+        {
+          "row": 16,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "Combinada",
+          "ciudad": "Cusco",
+          "proveedor": "VIVA",
+          "single_pax": 7.0,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 17,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 35.0,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 18,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Qoricancha",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 6.0,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Catedral",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 11.0,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 20,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "KORI KINTU",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": 25.0,
+          "double_grp": 30.0,
+          "triple_pax": 42.0,
+          "triple_grp": null
+        },
+        {
+          "row": 22,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "VIVA",
+          "single_pax": 25.0,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "TREN",
+          "detalle": "Tren Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 60.0,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 24,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "ALEGRIA",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": 19.0,
+          "double_grp": 25.0,
+          "triple_pax": 32.0,
+          "triple_grp": null
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Bus subida y bajada",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 27,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "GUIA MAPI",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 10.0,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 28,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Tren Mapi - Wanchaq -BIMODAL",
+          "ciudad": "Cusco",
+          "proveedor": "EXPEDITION",
+          "single_pax": 65.0,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 29,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "wANCHAQ-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "AUTO - RONY",
+          "single_pax": null,
+          "single_grp": 8.0,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 30,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 42.0,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 31,
+          "day": 6,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "KORI KINTU",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": 25.0,
+          "double_grp": 30.0,
+          "triple_pax": 42.0,
+          "triple_grp": null
+        },
+        {
+          "row": 32,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Htl-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 33,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Cusco-Puno + entradas+almuerzo",
+          "ciudad": "Cusco",
+          "proveedor": "TURISMO MER",
+          "single_pax": 62.0,
+          "single_grp": null,
+          "double_pax": 62.0,
+          "double_grp": null,
+          "triple_pax": 62.0,
+          "triple_grp": null
+        },
+        {
+          "row": 34,
+          "day": 6,
+          "tipo": "TRANSPORTE",
+          "detalle": "Terminal-Hotel Puno",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER + Asistencia",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 35,
+          "day": 6,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "CONDE LEMOS",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 37,
+          "day": 8,
+          "tipo": "EXCURSION",
+          "detalle": "Full day Uros & Taquile+cena",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": 59.0,
+          "single_grp": null,
+          "double_pax": 59.0,
+          "double_grp": null,
+          "triple_pax": 59.0,
+          "triple_grp": null
+        },
+        {
+          "row": 38,
+          "day": 8,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "CONDE LEMOS",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 40,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Terminal",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER + Asistencia",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 41,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Puno-Chivay- SPRINTER",
+          "ciudad": "Puno",
+          "proveedor": "ETNIKA",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 42,
+          "day": 9,
+          "tipo": "ALOJAM.",
+          "detalle": "Chivay",
+          "ciudad": "Chivay",
+          "proveedor": "POZO DE CIELO",
+          "single_pax": null,
+          "single_grp": 45.0,
+          "double_pax": null,
+          "double_grp": 55.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 44,
+          "day": 10,
+          "tipo": "EXCURSION",
+          "detalle": "Chivay-cruz del condor-Colca+ Entradas",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNIKA",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 45,
+          "day": 10,
+          "tipo": "ALOJAM.",
+          "detalle": "",
+          "ciudad": "Arequipa",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 46,
+          "day": 10,
+          "tipo": "",
+          "detalle": "HOTEL",
+          "ciudad": "Arequipa",
+          "proveedor": "CONDE LEMOS",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 48,
+          "day": 11,
+          "tipo": "EXCURSION",
+          "detalle": "city tour",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNICA",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 49,
+          "day": 11,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Arequipa",
+          "proveedor": "CONDE LEMOS",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 51,
+          "day": 12,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNICA +  ASISTENCIA",
+          "single_pax": 10.0,
+          "single_grp": null,
+          "double_pax": 10.0,
+          "double_grp": null,
+          "triple_pax": 10.0,
+          "triple_grp": null
+        },
+        {
+          "row": 52,
+          "day": 12,
+          "tipo": "ASISTENCIA",
+          "detalle": "",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 10.0,
+          "double_pax": null,
+          "double_grp": 10.0,
+          "triple_pax": null,
+          "triple_grp": 10.0
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 1027.9,
+        "double": 994.0,
+        "triple": 1002.0
+      },
+      "precio_final_cached": {
+        "single": 1388.0,
+        "double": 985.0,
+        "triple": 941.0,
+        "source": "row 62"
+      },
+      "precio_recalc_25_8": {
+        "single": 1388,
+        "double": 985,
+        "triple": 941,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    },
+    {
+      "name": "TURÍSTICO",
+      "days": [
+        {
+          "day": 1,
+          "title": "Aeropuerto-Hotel",
+          "row": 3
+        },
+        {
+          "day": 2,
+          "title": "City tour moderno y colonial",
+          "row": 7
+        },
+        {
+          "day": 3,
+          "title": "Lima-Cusco",
+          "row": 10
+        },
+        {
+          "day": 4,
+          "title": "Cusco-City arqueológico.",
+          "row": 14
+        },
+        {
+          "day": 5,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes",
+          "row": 20
+        },
+        {
+          "day": 6,
+          "title": "Machupicchu -  Cusco",
+          "row": 24
+        },
+        {
+          "day": 7,
+          "title": "Cusco-Puno.",
+          "row": 31
+        },
+        {
+          "day": 8,
+          "title": "Tour Lago Titicaca Full Day",
+          "row": 36
+        },
+        {
+          "day": 9,
+          "title": "Puno-Chivay",
+          "row": 39
+        },
+        {
+          "day": 10,
+          "title": "Chivay-Cruz del Condor-Arequipa",
+          "row": 43
+        },
+        {
+          "day": 11,
+          "title": "City Tour Arequipa",
+          "row": 47
+        },
+        {
+          "day": 12,
+          "title": "Arequipa",
+          "row": 50
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Lima",
+          "hotel": "IBIS MIRAFLORES"
+        },
+        {
+          "day": 2,
+          "ciudad": "Lima",
+          "hotel": "IBIS MIRAFLORES"
+        },
+        {
+          "day": 3,
+          "ciudad": "Cusco",
+          "hotel": "RUINAS"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "RUINAS"
+        },
+        {
+          "day": 5,
+          "ciudad": "Aguas Calientes",
+          "hotel": "FERRE  MAPI"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "RUINAS"
+        },
+        {
+          "day": 7,
+          "ciudad": "Puno",
+          "hotel": "CASONA PLAZA"
+        },
+        {
+          "day": 8,
+          "ciudad": "Puno",
+          "hotel": "CASONA PLAZA"
+        },
+        {
+          "day": 9,
+          "ciudad": "Chivay",
+          "hotel": "TERRA MISTICA"
+        },
+        {
+          "day": 10,
+          "ciudad": "Arequipa",
+          "hotel": "CABILDO"
+        },
+        {
+          "day": 11,
+          "ciudad": "Arequipa",
+          "hotel": "CABILDO"
+        }
+      ],
+      "line_count": 39,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANS",
+          "detalle": "Traslado Apto-Hotel",
+          "ciudad": "Lima",
+          "proveedor": "NUNATRANS",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "ASIS",
+          "detalle": "Asistencia",
+          "ciudad": "Lima",
+          "proveedor": "ASISTENCIA NUNA",
+          "single_pax": null,
+          "single_grp": 10.0,
+          "double_pax": null,
+          "double_grp": 10.0,
+          "triple_pax": null,
+          "triple_grp": 10.0
+        },
+        {
+          "row": 6,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Htl",
+          "ciudad": "Lima",
+          "proveedor": "IBIS MIRAFLORES",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "EXCURSION",
+          "detalle": "City tour moderno y colonial",
+          "ciudad": "Lima",
+          "proveedor": "PS",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Lima",
+          "proveedor": "IBIS MIRAFLORES",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 11,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Lima",
+          "proveedor": "NUNATRANS",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 12,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 13,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "RUINAS",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 15,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "Combinada",
+          "ciudad": "Cusco",
+          "proveedor": "PSC",
+          "single_pax": 13.0,
+          "single_grp": null,
+          "double_pax": 13.0,
+          "double_grp": null,
+          "triple_pax": 13.0,
+          "triple_grp": null
+        },
+        {
+          "row": 16,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 17,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Qoricancha",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 6.0,
+          "single_grp": null,
+          "double_pax": 6.0,
+          "double_grp": null,
+          "triple_pax": 6.0,
+          "triple_grp": null
+        },
+        {
+          "row": 18,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Catedral",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 15.0,
+          "single_grp": null,
+          "double_pax": 15.0,
+          "double_grp": null,
+          "triple_pax": 15.0,
+          "triple_grp": null
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "RUINAS",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 21,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "PSC",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 22,
+          "day": 5,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "FERRE  MAPI",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 25,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Bus subida y bajada",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "GUIA MAPI",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 27,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - Wanchaq -BIMODAL",
+          "ciudad": "Cusco",
+          "proveedor": "EXPEDITION",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 28,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "wANCHAQ-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 29,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 30,
+          "day": 6,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "RUINAS",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 32,
+          "day": 7,
+          "tipo": "TRANSP",
+          "detalle": "Htl-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 33,
+          "day": 7,
+          "tipo": "TRANSP",
+          "detalle": "Cusco-Puno + entradas+almuerzo",
+          "ciudad": "Cusco",
+          "proveedor": "TURISMO MER",
+          "single_pax": 62.0,
+          "single_grp": null,
+          "double_pax": 62.0,
+          "double_grp": null,
+          "triple_pax": 62.0,
+          "triple_grp": null
+        },
+        {
+          "row": 34,
+          "day": 7,
+          "tipo": "TRANSPORTE",
+          "detalle": "Terminal-Hotel Puno",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 35,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "CASONA PLAZA",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 37,
+          "day": 8,
+          "tipo": "EXCURSION",
+          "detalle": "Full day Uros & Taquile+cena",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": 59.0,
+          "single_grp": null,
+          "double_pax": 59.0,
+          "double_grp": null,
+          "triple_pax": 59.0,
+          "triple_grp": null
+        },
+        {
+          "row": 38,
+          "day": 8,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "CASONA PLAZA",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 40,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Terminal",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 41,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Puno-Chivay- SPRINTER",
+          "ciudad": "Puno",
+          "proveedor": "NATIVA",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 42,
+          "day": 9,
+          "tipo": "ALOJAM.",
+          "detalle": "Chivay",
+          "ciudad": "Chivay",
+          "proveedor": "TERRA MISTICA",
+          "single_pax": null,
+          "single_grp": 45.0,
+          "double_pax": null,
+          "double_grp": 55.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 44,
+          "day": 10,
+          "tipo": "EXCURSION",
+          "detalle": "Chivay-cruz del condor-Colca",
+          "ciudad": "Arequipa",
+          "proveedor": "NATIVA",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 45,
+          "day": 10,
+          "tipo": "ENTRADAS",
+          "detalle": "",
+          "ciudad": "Arequipa",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 46,
+          "day": 10,
+          "tipo": "ALOJAM.",
+          "detalle": "HOTEL",
+          "ciudad": "Arequipa",
+          "proveedor": "CABILDO",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 48,
+          "day": 11,
+          "tipo": "EXCURSION",
+          "detalle": "city tour",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNICA",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 49,
+          "day": 11,
+          "tipo": "ALOJAM.",
+          "detalle": "HOTEL",
+          "ciudad": "Arequipa",
+          "proveedor": "CABILDO",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 51,
+          "day": 12,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNICA +  ASISTENCIA",
+          "single_pax": 10.0,
+          "single_grp": null,
+          "double_pax": 10.0,
+          "double_grp": null,
+          "triple_pax": 10.0,
+          "triple_grp": null
+        },
+        {
+          "row": 52,
+          "day": 12,
+          "tipo": "ASISTENCIA",
+          "detalle": "",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 10.0,
+          "double_pax": null,
+          "double_grp": 10.0,
+          "triple_pax": null,
+          "triple_grp": 10.0
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 1324.0,
+        "double": 1397.0,
+        "triple": 1560.0
+      },
+      "precio_final_cached": {
+        "single": 1788.0,
+        "double": 1415.0,
+        "triple": 1331.0,
+        "source": "row 62"
+      },
+      "precio_recalc_25_8": {
+        "single": 1788,
+        "double": 1415,
+        "triple": 1331,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    },
+    {
+      "name": "PRIMEIRA",
+      "days": [
+        {
+          "day": 1,
+          "title": "Aeropuerto-Hotel",
+          "row": 3
+        },
+        {
+          "day": 2,
+          "title": "City tour moderno y colonial",
+          "row": 7
+        },
+        {
+          "day": 3,
+          "title": "Lima-Cusco",
+          "row": 10
+        },
+        {
+          "day": 4,
+          "title": "Cusco-City arqueológico.",
+          "row": 14
+        },
+        {
+          "day": 5,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes",
+          "row": 20
+        },
+        {
+          "day": 6,
+          "title": "Machupicchu -  Cusco",
+          "row": 24
+        },
+        {
+          "day": 7,
+          "title": "Cusco-Puno.",
+          "row": 31
+        },
+        {
+          "day": 8,
+          "title": "Tour Lago Titicaca Full Day",
+          "row": 36
+        },
+        {
+          "day": 9,
+          "title": "Puno-Chivay",
+          "row": 39
+        },
+        {
+          "day": 10,
+          "title": "Chivay-Cruz del Condor-Arequipa",
+          "row": 43
+        },
+        {
+          "day": 11,
+          "title": "City Tour Arequipa",
+          "row": 47
+        },
+        {
+          "day": 12,
+          "title": "Arequipa",
+          "row": 50
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Lima",
+          "hotel": "DAZZELER MIRAFLORES"
+        },
+        {
+          "day": 2,
+          "ciudad": "Lima",
+          "hotel": "DAZZELER MIRAFLORES"
+        },
+        {
+          "day": 3,
+          "ciudad": "Cusco",
+          "hotel": "JOSE ANTONIO"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "JOSE ANTONIO"
+        },
+        {
+          "day": 5,
+          "ciudad": "Aguas Calientes",
+          "hotel": "CASA A. MAPI"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "JOSE ANTONIO"
+        },
+        {
+          "day": 7,
+          "ciudad": "Puno",
+          "hotel": "HACIENDA PLAZA"
+        },
+        {
+          "day": 8,
+          "ciudad": "Puno",
+          "hotel": "HACIENDA PLAZA"
+        },
+        {
+          "day": 9,
+          "ciudad": "Chivay",
+          "hotel": "REFUGIO DE ELISE"
+        },
+        {
+          "day": 10,
+          "ciudad": "Arequipa",
+          "hotel": "CASA AD. AREQUIPA"
+        },
+        {
+          "day": 11,
+          "ciudad": "Arequipa",
+          "hotel": "CASA AD. AREQUIPA"
+        }
+      ],
+      "line_count": 38,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANS",
+          "detalle": "Traslado Apto-Hotel",
+          "ciudad": "Lima",
+          "proveedor": "NUNATRANS",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "ASIS",
+          "detalle": "Asistencia",
+          "ciudad": "Lima",
+          "proveedor": "ASISTENCIA NUNA",
+          "single_pax": null,
+          "single_grp": 10.0,
+          "double_pax": null,
+          "double_grp": 10.0,
+          "triple_pax": null,
+          "triple_grp": 10.0
+        },
+        {
+          "row": 6,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Htl",
+          "ciudad": "Lima",
+          "proveedor": "DAZZELER MIRAFLORES",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "EXCURSION",
+          "detalle": "City tour moderno y colonial",
+          "ciudad": "Lima",
+          "proveedor": "PS",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "ALOJAM.",
+          "detalle": "Htl",
+          "ciudad": "Lima",
+          "proveedor": "DAZZELER MIRAFLORES",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 11,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Lima",
+          "proveedor": "NUNATRANS",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 12,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 13,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "JOSE ANTONIO",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 15,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "Combinada",
+          "ciudad": "Cusco",
+          "proveedor": "PSC",
+          "single_pax": 13.0,
+          "single_grp": null,
+          "double_pax": 13.0,
+          "double_grp": null,
+          "triple_pax": 13.0,
+          "triple_grp": null
+        },
+        {
+          "row": 16,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 17,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Qoricancha",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 6.0,
+          "single_grp": null,
+          "double_pax": 6.0,
+          "double_grp": null,
+          "triple_pax": 6.0,
+          "triple_grp": null
+        },
+        {
+          "row": 18,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Catedral",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 15.0,
+          "single_grp": null,
+          "double_pax": 15.0,
+          "double_grp": null,
+          "triple_pax": 15.0,
+          "triple_grp": null
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "JOSE ANTONIO",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 21,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "PSC",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 22,
+          "day": 5,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "CASA A. MAPI",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 25,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Bus subida y bajada",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "GUIA MAPI",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 27,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - Wanchaq -BIMODAL",
+          "ciudad": "Cusco",
+          "proveedor": "VISTADOME",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 28,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "ollanta-cusco Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 29,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 30,
+          "day": 6,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "JOSE ANTONIO",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 32,
+          "day": 7,
+          "tipo": "TRANSP",
+          "detalle": "Htl-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 33,
+          "day": 7,
+          "tipo": "TRANSP",
+          "detalle": "Cusco-Puno + entradas+almuerzo",
+          "ciudad": "Cusco",
+          "proveedor": "TURISMO MER",
+          "single_pax": null,
+          "single_grp": 5.0,
+          "double_pax": null,
+          "double_grp": 5.0,
+          "triple_pax": null,
+          "triple_grp": 5.0
+        },
+        {
+          "row": 34,
+          "day": 7,
+          "tipo": "TRANSPORTE",
+          "detalle": "Terminal-Hotel Puno",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": 62.0,
+          "single_grp": null,
+          "double_pax": 62.0,
+          "double_grp": null,
+          "triple_pax": 62.0,
+          "triple_grp": null
+        },
+        {
+          "row": 35,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "HACIENDA PLAZA",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 37,
+          "day": 8,
+          "tipo": "EXCURSION",
+          "detalle": "Full day Uros & Taquile+cena",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 38,
+          "day": 8,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "HACIENDA PLAZA",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 40,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Terminal",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 41,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Puno-Chivay- SPRINTER",
+          "ciudad": "Puno",
+          "proveedor": "ETNIKA",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 42,
+          "day": 9,
+          "tipo": "ALOJAM.",
+          "detalle": "Chivay",
+          "ciudad": "Chivay",
+          "proveedor": "REFUGIO DE ELISE",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 44,
+          "day": 10,
+          "tipo": "EXCURSION",
+          "detalle": "Chivay-cruz del condor-Colca",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNIKA",
+          "single_pax": null,
+          "single_grp": 45.0,
+          "double_pax": null,
+          "double_grp": 55.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 46,
+          "day": 10,
+          "tipo": "ALOJAM.",
+          "detalle": "HOTEL",
+          "ciudad": "Arequipa",
+          "proveedor": "CASA AD. AREQUIPA",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 48,
+          "day": 11,
+          "tipo": "EXCURSION",
+          "detalle": "city tour",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNICA",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 49,
+          "day": 11,
+          "tipo": "ALOJAM.",
+          "detalle": "HOTEL",
+          "ciudad": "Arequipa",
+          "proveedor": "CASA AD. AREQUIPA",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 51,
+          "day": 12,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNICA +  ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 52,
+          "day": 12,
+          "tipo": "ASISTENCIA",
+          "detalle": "",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 1193.0,
+        "double": 1266.0,
+        "triple": 1429.0
+      },
+      "precio_final_cached": {
+        "single": 1880.0,
+        "double": 1511.0,
+        "triple": 1429.0,
+        "source": "row 64"
+      },
+      "precio_recalc_25_8": {
+        "single": 1611,
+        "double": 1249,
+        "triple": 1169,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    },
+    {
+      "name": "PREMIUM",
+      "days": [
+        {
+          "day": 1,
+          "title": "Aeropuerto-Hotel",
+          "row": 3
+        },
+        {
+          "day": 2,
+          "title": "City tour moderno y colonial",
+          "row": 7
+        },
+        {
+          "day": 3,
+          "title": "Lima-Cusco",
+          "row": 10
+        },
+        {
+          "day": 4,
+          "title": "Cusco-City arqueológico.",
+          "row": 14
+        },
+        {
+          "day": 5,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes",
+          "row": 20
+        },
+        {
+          "day": 6,
+          "title": "Machupicchu -  Cusco",
+          "row": 24
+        },
+        {
+          "day": 7,
+          "title": "Cusco-Puno.",
+          "row": 31
+        },
+        {
+          "day": 8,
+          "title": "Tour Lago Titicaca Full Day",
+          "row": 36
+        },
+        {
+          "day": 9,
+          "title": "Puno-Chivay",
+          "row": 39
+        },
+        {
+          "day": 10,
+          "title": "Chivay-Cruz del Condor-Arequipa",
+          "row": 44
+        },
+        {
+          "day": 11,
+          "title": "City Tour Arequipa",
+          "row": 48
+        },
+        {
+          "day": 12,
+          "title": "Arequipa",
+          "row": 51
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Lima",
+          "hotel": "JOSE ANTONIO DELUXE"
+        },
+        {
+          "day": 2,
+          "ciudad": "Lima",
+          "hotel": "JOSE ANTONIO DELUXE"
+        },
+        {
+          "day": 3,
+          "ciudad": "Cusco",
+          "hotel": "CASA A.PREMIUN"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "CASA A.PREMIUN"
+        },
+        {
+          "day": 5,
+          "ciudad": "Aguas Calientes",
+          "hotel": "EL MAPI BY INKATERRA"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "CASA A.PREMIUN"
+        },
+        {
+          "day": 7,
+          "ciudad": "Puno",
+          "hotel": "CASA AND. PUNO"
+        },
+        {
+          "day": 8,
+          "ciudad": "Puno",
+          "hotel": "CASA AND. PUNO"
+        },
+        {
+          "day": 9,
+          "ciudad": "Chivay",
+          "hotel": "ARANWA / XIMA"
+        },
+        {
+          "day": 10,
+          "ciudad": "Arequipa",
+          "hotel": "HAMPOM BY HILTON"
+        },
+        {
+          "day": 11,
+          "ciudad": "Arequipa",
+          "hotel": "HAMPOM BY HILTON"
+        }
+      ],
+      "line_count": 38,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANS",
+          "detalle": "Traslado Apto-Hotel",
+          "ciudad": "Lima",
+          "proveedor": "NUNATRANS",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "ASIS",
+          "detalle": "Asistencia",
+          "ciudad": "Lima",
+          "proveedor": "ASISTENCIA NUNA",
+          "single_pax": null,
+          "single_grp": 10.0,
+          "double_pax": null,
+          "double_grp": 10.0,
+          "triple_pax": null,
+          "triple_grp": 10.0
+        },
+        {
+          "row": 6,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Htl",
+          "ciudad": "Lima",
+          "proveedor": "JOSE ANTONIO DELUXE",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "EXCURSION",
+          "detalle": "City tour moderno y colonial",
+          "ciudad": "Lima",
+          "proveedor": "LIMA VIP",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "ALOJAM.",
+          "detalle": "Htl",
+          "ciudad": "Lima",
+          "proveedor": "JOSE ANTONIO DELUXE",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 11,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Lima",
+          "proveedor": "NUNATRANS",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 12,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 13,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "CASA A.PREMIUN",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 15,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "Combinada",
+          "ciudad": "Cusco",
+          "proveedor": "PSC",
+          "single_pax": 13.0,
+          "single_grp": null,
+          "double_pax": 13.0,
+          "double_grp": null,
+          "triple_pax": 13.0,
+          "triple_grp": null
+        },
+        {
+          "row": 16,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 17,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Qoricancha",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 6.0,
+          "single_grp": null,
+          "double_pax": 6.0,
+          "double_grp": null,
+          "triple_pax": 6.0,
+          "triple_grp": null
+        },
+        {
+          "row": 18,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Catedral",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 15.0,
+          "single_grp": null,
+          "double_pax": 15.0,
+          "double_grp": null,
+          "triple_pax": 15.0,
+          "triple_grp": null
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "CASA A.PREMIUN",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 21,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "PSC",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 22,
+          "day": 5,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "EL MAPI BY INKATERRA",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 25,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Bus subida y bajada",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "GUIA MAPI",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 27,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - Wanchaq -BIMODAL",
+          "ciudad": "Cusco",
+          "proveedor": "VISTADMO",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 28,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "wANCHAQ-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 29,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 30,
+          "day": 6,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "CASA A.PREMIUN",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 32,
+          "day": 7,
+          "tipo": "TRANSP",
+          "detalle": "Htl-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 33,
+          "day": 7,
+          "tipo": "TRANSP",
+          "detalle": "Cusco-Puno + entradas+almuerzo",
+          "ciudad": "Cusco",
+          "proveedor": "TURISMO MER",
+          "single_pax": 62.0,
+          "single_grp": null,
+          "double_pax": 62.0,
+          "double_grp": null,
+          "triple_pax": 62.0,
+          "triple_grp": null
+        },
+        {
+          "row": 34,
+          "day": 7,
+          "tipo": "TRANSPORTE",
+          "detalle": "Terminal-Hotel Puno",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 35,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "CASA AND. PUNO",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 37,
+          "day": 8,
+          "tipo": "EXCURSION",
+          "detalle": "Full day Uros & Taquile+cena",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": 59.0,
+          "single_grp": null,
+          "double_pax": 59.0,
+          "double_grp": null,
+          "triple_pax": 59.0,
+          "triple_grp": null
+        },
+        {
+          "row": 38,
+          "day": 8,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "CASA AND. PUNO",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 40,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Terminal",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 41,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Puno-Chivay- SPRINTER",
+          "ciudad": "Puno",
+          "proveedor": "ETNIKA",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 42,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Terminal - FUERA DE CITY",
+          "ciudad": "Puno",
+          "proveedor": "ETNIKA",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 43,
+          "day": 9,
+          "tipo": "ALOJAM.",
+          "detalle": "Chivay",
+          "ciudad": "Chivay",
+          "proveedor": "ARANWA / XIMA",
+          "single_pax": null,
+          "single_grp": 45.0,
+          "double_pax": null,
+          "double_grp": 55.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 45,
+          "day": 10,
+          "tipo": "EXCURSION",
+          "detalle": "Chivay-cruz del condor-Colca",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNIKA",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 47,
+          "day": 10,
+          "tipo": "ALOJAM.",
+          "detalle": "HOTEL",
+          "ciudad": "Arequipa",
+          "proveedor": "HAMPOM BY HILTON",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 49,
+          "day": 11,
+          "tipo": "EXCURSION",
+          "detalle": "city tour",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNICA",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 50,
+          "day": 11,
+          "tipo": "ALOJAM.",
+          "detalle": "HOTEL",
+          "ciudad": "Arequipa",
+          "proveedor": "HAMPOM BY HILTON",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 52,
+          "day": 12,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNICA +  ASISTENCIA",
+          "single_pax": 10.0,
+          "single_grp": null,
+          "double_pax": 10.0,
+          "double_grp": null,
+          "triple_pax": 10.0,
+          "triple_grp": null
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 1326.0,
+        "double": 1399.0,
+        "triple": 1562.0
+      },
+      "precio_final_cached": {
+        "single": 1791.0,
+        "double": 1416.0,
+        "triple": 1332.0,
+        "source": "row 62"
+      },
+      "precio_recalc_25_8": {
+        "single": 1791,
+        "double": 1416,
+        "triple": 1332,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    },
+    {
+      "name": "LUJO",
+      "days": [
+        {
+          "day": 1,
+          "title": "Aeropuerto-Hotel",
+          "row": 3
+        },
+        {
+          "day": 2,
+          "title": "City tour moderno y colonial",
+          "row": 7
+        },
+        {
+          "day": 3,
+          "title": "Lima-Cusco",
+          "row": 10
+        },
+        {
+          "day": 4,
+          "title": "Cusco-City arqueológico.",
+          "row": 14
+        },
+        {
+          "day": 5,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes",
+          "row": 20
+        },
+        {
+          "day": 6,
+          "title": "Machupicchu -  Cusco",
+          "row": 24
+        },
+        {
+          "day": 7,
+          "title": "Cusco-Puno.",
+          "row": 31
+        },
+        {
+          "day": 8,
+          "title": "Tour Lago Titicaca Full Day",
+          "row": 36
+        },
+        {
+          "day": 9,
+          "title": "Puno-Chivay",
+          "row": 41
+        },
+        {
+          "day": 10,
+          "title": "Chivay-Cruz del Condor-Arequipa",
+          "row": 46
+        },
+        {
+          "day": 11,
+          "title": "City Tour Arequipa",
+          "row": 50
+        },
+        {
+          "day": 12,
+          "title": "Arequipa",
+          "row": 53
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Lima",
+          "hotel": "THE WESTIN LIMA"
+        },
+        {
+          "day": 2,
+          "ciudad": "Lima",
+          "hotel": "THE WESTIN LIMA"
+        },
+        {
+          "day": 3,
+          "ciudad": "Cusco",
+          "hotel": "PALACIO DEL INKA"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "PALACIO DEL INKA"
+        },
+        {
+          "day": 5,
+          "ciudad": "Aguas Calientes",
+          "hotel": "INKATERRA PUEBLO"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "PALACIO DEL INKA"
+        },
+        {
+          "day": 7,
+          "ciudad": "Puno",
+          "hotel": "GHL LAGO TITICACA"
+        },
+        {
+          "day": 8,
+          "ciudad": "Puno",
+          "hotel": "GHL LAGO TITICACA"
+        },
+        {
+          "day": 9,
+          "ciudad": "Chivay",
+          "hotel": "COLCA LOGDE"
+        },
+        {
+          "day": 10,
+          "ciudad": "Arequipa",
+          "hotel": "COSTA DE SOL WYNDAM"
+        },
+        {
+          "day": 11,
+          "ciudad": "Arequipa",
+          "hotel": "COSTA DE SOL WYNDAM"
+        }
+      ],
+      "line_count": 40,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANS",
+          "detalle": "Traslado Apto-Hotel",
+          "ciudad": "Lima",
+          "proveedor": "NUNATRANS",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "ASIS",
+          "detalle": "Asistencia",
+          "ciudad": "Lima",
+          "proveedor": "ASISTENCIA NUNA",
+          "single_pax": null,
+          "single_grp": 10.0,
+          "double_pax": null,
+          "double_grp": 10.0,
+          "triple_pax": null,
+          "triple_grp": 10.0
+        },
+        {
+          "row": 6,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Htl",
+          "ciudad": "Lima",
+          "proveedor": "THE WESTIN LIMA",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "EXCURSION",
+          "detalle": "City tour moderno y colonial",
+          "ciudad": "Lima",
+          "proveedor": "PS",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "ALOJAM.",
+          "detalle": "Htl",
+          "ciudad": "Lima",
+          "proveedor": "THE WESTIN LIMA",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 11,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Lima",
+          "proveedor": "NUNATRANS",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 12,
+          "day": 3,
+          "tipo": "TRANSFER",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 5.0,
+          "double_pax": null,
+          "double_grp": 5.0,
+          "triple_pax": null,
+          "triple_grp": 5.0
+        },
+        {
+          "row": 13,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "PALACIO DEL INKA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 15,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "Combinada",
+          "ciudad": "Cusco",
+          "proveedor": "PSC",
+          "single_pax": 13.0,
+          "single_grp": null,
+          "double_pax": 13.0,
+          "double_grp": null,
+          "triple_pax": 13.0,
+          "triple_grp": null
+        },
+        {
+          "row": 16,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 17,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Qoricancha",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 6.0,
+          "single_grp": null,
+          "double_pax": 6.0,
+          "double_grp": null,
+          "triple_pax": 6.0,
+          "triple_grp": null
+        },
+        {
+          "row": 18,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Catedral",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 15.0,
+          "single_grp": null,
+          "double_pax": 15.0,
+          "double_grp": null,
+          "triple_pax": 15.0,
+          "triple_grp": null
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "PALACIO DEL INKA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 21,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "PSC",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 22,
+          "day": 5,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "INKATERRA PUEBLO",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 25,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Bus subida y bajada",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "GUIA MAPI",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 27,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - Wanchaq -BIMODAL",
+          "ciudad": "Cusco",
+          "proveedor": "VISTADOME",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 28,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "wANCHAQ-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 29,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 30,
+          "day": 6,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "PALACIO DEL INKA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 32,
+          "day": 7,
+          "tipo": "TRANSP",
+          "detalle": "Htl-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 33,
+          "day": 7,
+          "tipo": "TRANSP",
+          "detalle": "Cusco-Puno + entradas+almuerzo",
+          "ciudad": "Cusco",
+          "proveedor": "TURISMO MER",
+          "single_pax": 62.0,
+          "single_grp": null,
+          "double_pax": 62.0,
+          "double_grp": null,
+          "triple_pax": 62.0,
+          "triple_grp": null
+        },
+        {
+          "row": 34,
+          "day": 7,
+          "tipo": "TRANSPORTE",
+          "detalle": "Terminal-Hotel Puno",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 35,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "GHL LAGO TITICACA",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 37,
+          "day": 8,
+          "tipo": "TRANSFER",
+          "detalle": "Hotel Puno - puerto",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 38,
+          "day": 8,
+          "tipo": "EXCURSION",
+          "detalle": "Full day Uros & Taquile+cena",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": 59.0,
+          "single_grp": null,
+          "double_pax": 59.0,
+          "double_grp": null,
+          "triple_pax": 59.0,
+          "triple_grp": null
+        },
+        {
+          "row": 39,
+          "day": 8,
+          "tipo": "TRANSFER",
+          "detalle": "puerto - Hotel Puno",
+          "ciudad": "Puno",
+          "proveedor": "SURI EXPLORER",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 40,
+          "day": 8,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "GHL LAGO TITICACA",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 42,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Terminal",
+          "ciudad": "Puno",
+          "proveedor": "ETNIKA",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 43,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Puno-Chivay- SPRINTER",
+          "ciudad": "Puno",
+          "proveedor": "",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 44,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Terminal - FUERA DE CITY",
+          "ciudad": "Puno",
+          "proveedor": "ETNIKA",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 45,
+          "day": 9,
+          "tipo": "ALOJAM.",
+          "detalle": "Chivay",
+          "ciudad": "Chivay",
+          "proveedor": "COLCA LOGDE",
+          "single_pax": null,
+          "single_grp": 45.0,
+          "double_pax": null,
+          "double_grp": 55.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 47,
+          "day": 10,
+          "tipo": "EXCURSION",
+          "detalle": "Chivay-cruz del condor-Colca",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNIKA",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 49,
+          "day": 10,
+          "tipo": "ALOJAM.",
+          "detalle": "HOTEL",
+          "ciudad": "Arequipa",
+          "proveedor": "COSTA DE SOL WYNDAM",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 51,
+          "day": 11,
+          "tipo": "EXCURSION",
+          "detalle": "city tour",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNICA",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 52,
+          "day": 11,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Arequipa",
+          "proveedor": "COSTA DE SOL WYNDAM",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 54,
+          "day": 12,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Arequipa",
+          "proveedor": "ETNICA +  ASISTENCIA",
+          "single_pax": 10.0,
+          "single_grp": null,
+          "double_pax": 10.0,
+          "double_grp": null,
+          "triple_pax": 10.0,
+          "triple_grp": null
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 1341.0,
+        "double": 1414.0,
+        "triple": 1577.0
+      },
+      "precio_final_cached": {
+        "single": 1811.0,
+        "double": 1426.0,
+        "triple": 1338.0,
+        "source": "row 64"
+      },
+      "precio_recalc_25_8": {
+        "single": 1811,
+        "double": 1426,
+        "triple": 1338,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    },
+    {
+      "name": "SIN HOTELES",
+      "days": [
+        {
+          "day": 1,
+          "title": "Aeropuerto-Hotel",
+          "row": 3
+        },
+        {
+          "day": 2,
+          "title": "City tour moderno y colonial",
+          "row": 7
+        },
+        {
+          "day": 3,
+          "title": "Lima-Cusco",
+          "row": 10
+        },
+        {
+          "day": 4,
+          "title": "Cusco-City arqueológico.",
+          "row": 15
+        },
+        {
+          "day": 5,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes",
+          "row": 21
+        },
+        {
+          "day": 6,
+          "title": "Machupicchu -  Cusco",
+          "row": 25
+        },
+        {
+          "day": 7,
+          "title": "Cusco-Puno.",
+          "row": 32
+        },
+        {
+          "day": 8,
+          "title": "Tour Lago Titicaca Full Day",
+          "row": 38
+        },
+        {
+          "day": 9,
+          "title": "Puno-Chivay",
+          "row": 42
+        },
+        {
+          "day": 10,
+          "title": "Chivay-Cruz del Condor-Arequipa",
+          "row": 46
+        },
+        {
+          "day": 11,
+          "title": "City Tour Arequipa",
+          "row": 49
+        },
+        {
+          "day": 12,
+          "title": "Arequipa",
+          "row": 52
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Lima",
+          "hotel": "Htl"
+        },
+        {
+          "day": 2,
+          "ciudad": "Lima",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 3,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 5,
+          "ciudad": "Aguas Calientes",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 7,
+          "ciudad": "Puno",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 8,
+          "ciudad": "Puno",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 9,
+          "ciudad": "Chivay",
+          "hotel": "Chivay"
+        },
+        {
+          "day": 10,
+          "ciudad": "Arequipa",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 11,
+          "ciudad": "Arequipa",
+          "hotel": "Hotel"
+        }
+      ],
+      "line_count": 41,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANS",
+          "detalle": "Traslado Apto-Hotel",
+          "ciudad": "Lima",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "ASIS",
+          "detalle": "Asistencia",
+          "ciudad": "Lima",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 10.0,
+          "double_pax": null,
+          "double_grp": 10.0,
+          "triple_pax": null,
+          "triple_grp": 10.0
+        },
+        {
+          "row": 6,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Htl",
+          "ciudad": "Lima",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "EXCURSION",
+          "detalle": "City tour moderno y colonial",
+          "ciudad": "Lima",
+          "proveedor": "",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Lima",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 50.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 75.0
+        },
+        {
+          "row": 11,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Lima",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 12,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 13,
+          "day": 3,
+          "tipo": "TRANSFER",
+          "detalle": "Asistencia",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 5.0,
+          "double_pax": null,
+          "double_grp": 5.0,
+          "triple_pax": null,
+          "triple_grp": 5.0
+        },
+        {
+          "row": 14,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 16,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "Combinada",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 13.0,
+          "single_grp": null,
+          "double_pax": 13.0,
+          "double_grp": null,
+          "triple_pax": 13.0,
+          "triple_grp": null
+        },
+        {
+          "row": 17,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 18,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Qoricancha",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 6.0,
+          "single_grp": null,
+          "double_pax": 6.0,
+          "double_grp": null,
+          "triple_pax": 6.0,
+          "triple_grp": null
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Catedral",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 15.0,
+          "single_grp": null,
+          "double_pax": 15.0,
+          "double_grp": null,
+          "triple_pax": 15.0,
+          "triple_grp": null
+        },
+        {
+          "row": 20,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 22,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 24,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Bus subida y bajada",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 27,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "Mapi",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 28,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - Poroy",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 29,
+          "day": 6,
+          "tipo": "TRANSP",
+          "detalle": "Poroy-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 30,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 31,
+          "day": 6,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 33,
+          "day": 7,
+          "tipo": "TRANSP",
+          "detalle": "Htl-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 34,
+          "day": 7,
+          "tipo": "TRANSFER",
+          "detalle": "Asistencia",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 5.0,
+          "double_pax": null,
+          "double_grp": 5.0,
+          "triple_pax": null,
+          "triple_grp": 5.0
+        },
+        {
+          "row": 35,
+          "day": 7,
+          "tipo": "TRANSP",
+          "detalle": "Cusco-Puno + entradas+almuerzo",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 62.0,
+          "single_grp": null,
+          "double_pax": 62.0,
+          "double_grp": null,
+          "triple_pax": 62.0,
+          "triple_grp": null
+        },
+        {
+          "row": 36,
+          "day": 7,
+          "tipo": "TRANSPORTE",
+          "detalle": "Terminal-Hotel Puno",
+          "ciudad": "Puno",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 37,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 39,
+          "day": 8,
+          "tipo": "EXCURSION",
+          "detalle": "Full day Uros & Taquile+cena",
+          "ciudad": "Puno",
+          "proveedor": "",
+          "single_pax": 59.0,
+          "single_grp": null,
+          "double_pax": 59.0,
+          "double_grp": null,
+          "triple_pax": 59.0,
+          "triple_grp": null
+        },
+        {
+          "row": 40,
+          "day": 8,
+          "tipo": "TRANSFER",
+          "detalle": "Asistencia",
+          "ciudad": "Puno",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 3.0,
+          "double_pax": null,
+          "double_grp": 3.0,
+          "triple_pax": null,
+          "triple_grp": 3.0
+        },
+        {
+          "row": 41,
+          "day": 8,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Puno",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 35.0,
+          "double_pax": null,
+          "double_grp": 43.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 43,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Terminal",
+          "ciudad": "Puno",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 12.0,
+          "double_pax": null,
+          "double_grp": 12.0,
+          "triple_pax": null,
+          "triple_grp": 12.0
+        },
+        {
+          "row": 44,
+          "day": 9,
+          "tipo": "TRANSP",
+          "detalle": "Puno-Chivay + entradas",
+          "ciudad": "Puno",
+          "proveedor": "",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 45,
+          "day": 9,
+          "tipo": "ALOJAM.",
+          "detalle": "Chivay",
+          "ciudad": "Chivay",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 45.0,
+          "double_pax": null,
+          "double_grp": 55.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 47,
+          "day": 10,
+          "tipo": "EXCURSION",
+          "detalle": "Chivay-cruz del condor-Colca",
+          "ciudad": "Arequipa",
+          "proveedor": "",
+          "single_pax": 75.0,
+          "single_grp": null,
+          "double_pax": 75.0,
+          "double_grp": null,
+          "triple_pax": 75.0,
+          "triple_grp": null
+        },
+        {
+          "row": 48,
+          "day": 10,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Arequipa",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 50,
+          "day": 11,
+          "tipo": "EXCURSION",
+          "detalle": "city tour",
+          "ciudad": "Arequipa",
+          "proveedor": "Misti tours",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 51,
+          "day": 11,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Arequipa",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 45.0,
+          "triple_pax": null,
+          "triple_grp": 55.0
+        },
+        {
+          "row": 53,
+          "day": 12,
+          "tipo": "TRANSP",
+          "detalle": "Hotel-Apto",
+          "ciudad": "Arequipa",
+          "proveedor": "",
+          "single_pax": 10.0,
+          "single_grp": null,
+          "double_pax": 10.0,
+          "double_grp": null,
+          "triple_pax": 10.0,
+          "triple_grp": null
+        },
+        {
+          "row": 54,
+          "day": 12,
+          "tipo": "ASISTENCIA",
+          "detalle": "Asistencia",
+          "ciudad": "Arequipa",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 10.0,
+          "double_pax": null,
+          "double_grp": 10.0,
+          "triple_pax": null,
+          "triple_grp": 10.0
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 1337.0,
+        "double": 1410.0,
+        "triple": 1573.0
+      },
+      "precio_final_cached": {
+        "single": 1805.0,
+        "double": 1423.0,
+        "triple": 1337.0,
+        "source": "row 64"
+      },
+      "precio_recalc_25_8": {
+        "single": 1805,
+        "double": 1423,
+        "triple": 1337,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    }
+  ],
+  "sheet_names": [
+    "SUPER ECONÓMICO",
+    "ECONÓMICO",
+    "TURÍSTICO",
+    "PRIMEIRA",
+    "PREMIUM",
+    "LUJO",
+    "SIN HOTELES"
+  ]
+}

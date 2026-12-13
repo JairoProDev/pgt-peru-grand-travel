@@ -1,0 +1,80 @@
+{
+  "slug": "cusco-planetarium",
+  "title": "Cusco Planetarium Experience",
+  "place": "Cusco, Peru",
+  "generated": "2026-09-03",
+  "target": 6,
+  "count": 4,
+  "featured": {
+    "role": "featured",
+    "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/cusco-planetarium/assets/ready/cusco-planetarium-hero-planetario-cusco-1d.jpg",
+    "relative": "assets/ready/cusco-planetarium-hero-planetario-cusco-1d.jpg",
+    "filename": "cusco-planetarium-hero-planetario-cusco-1d.jpg",
+    "name": "Cusco Planetarium Experience — hero",
+    "alt": "Cusco Planetarium Experience — scenic view in Cusco, Peru | Peru Grand Travel",
+    "title": "Cusco Planetarium Experience",
+    "bytes": 75164,
+    "width": 1550,
+    "height": 700
+  },
+  "gallery": [
+    {
+      "role": "featured",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/cusco-planetarium/assets/ready/cusco-planetarium-hero-planetario-cusco-1d.jpg",
+      "relative": "assets/ready/cusco-planetarium-hero-planetario-cusco-1d.jpg",
+      "filename": "cusco-planetarium-hero-planetario-cusco-1d.jpg",
+      "name": "Cusco Planetarium Experience — hero",
+      "alt": "Cusco Planetarium Experience — scenic view in Cusco, Peru | Peru Grand Travel",
+      "title": "Cusco Planetarium Experience",
+      "bytes": 75164,
+      "width": 1550,
+      "height": 700
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/cusco-planetarium/assets/ready/cusco-planetarium-gallery-1-planetario-cusco-1d-1.jpg",
+      "relative": "assets/ready/cusco-planetarium-gallery-1-planetario-cusco-1d-1.jpg",
+      "filename": "cusco-planetarium-gallery-1-planetario-cusco-1d-1.jpg",
+      "name": "Cusco Planetarium Experience — planetario-cusco-1d-1",
+      "alt": "planetario cusco 1d 1 on the Cusco Planetarium Experience experience in Cusco, Peru",
+      "title": "Cusco Planetarium Experience — photo 1",
+      "bytes": 59304,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/cusco-planetarium/assets/ready/cusco-planetarium-gallery-2-planetario-cusco-1d-2.jpg",
+      "relative": "assets/ready/cusco-planetarium-gallery-2-planetario-cusco-1d-2.jpg",
+      "filename": "cusco-planetarium-gallery-2-planetario-cusco-1d-2.jpg",
+      "name": "Cusco Planetarium Experience — planetario-cusco-1d-2",
+      "alt": "planetario cusco 1d 2 on the Cusco Planetarium Experience experience in Cusco, Peru",
+      "title": "Cusco Planetarium Experience — photo 2",
+      "bytes": 35995,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/cusco-planetarium/assets/ready/cusco-planetarium-gallery-3-planetario-cusco-1d-3.jpg",
+      "relative": "assets/ready/cusco-planetarium-gallery-3-planetario-cusco-1d-3.jpg",
+      "filename": "cusco-planetarium-gallery-3-planetario-cusco-1d-3.jpg",
+      "name": "Cusco Planetarium Experience — planetario-cusco-1d-3",
+      "alt": "planetario cusco 1d 3 on the Cusco Planetarium Experience experience in Cusco, Peru",
+      "title": "Cusco Planetarium Experience — photo 3",
+      "bytes": 84817,
+      "width": 700,
+      "height": 500
+    }
+  ],
+  "drupal_fields": {
+    "featured": "field_anymerce_media",
+    "slider": "field_prod_slid_med",
+    "brochure": "field_prod_broch_med",
+    "media_entity": [
+      "name",
+      "alt",
+      "title"
+    ]
+  }
+}

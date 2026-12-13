@@ -1,0 +1,120 @@
+{
+  "slug": "salkantay-trek-4-days",
+  "product_id": 62,
+  "title": "Salkantay SKY Trek 4 days",
+  "seo_title": "4-Day Salkantay Sky Camp Trek to Machu Picchu",
+  "meta_description": "Experience the Salkantay Trek to Machu Picchu in 4 days with Sky Camp lodging and spectacular mountain landscapes.",
+  "keyword": "Salkantay Trek 4 days",
+  "alias": "/tour/salkantay-trek-4-days",
+  "price_usd": "699",
+  "sku": "salkantay-trek-4-days",
+  "description_file": "00-description.html",
+  "tabs": [
+    {
+      "label": "Overview",
+      "file": "01-tab-overview.ck.html"
+    },
+    {
+      "label": "Itinerary",
+      "file": "02-tab-itinerary.ck.html"
+    },
+    {
+      "label": "Included",
+      "file": "03-tab-included.ck.html"
+    },
+    {
+      "label": "Pricing",
+      "file": "04-tab-pricing.ck.html"
+    },
+    {
+      "label": "What to Bring",
+      "file": "05-tab-what-to-bring.ck.html"
+    }
+  ],
+  "tabs_styled": [
+    {
+      "label": "Overview",
+      "file": "01-tab-overview.html"
+    },
+    {
+      "label": "Itinerary",
+      "file": "02-tab-itinerary.html"
+    },
+    {
+      "label": "Included",
+      "file": "03-tab-included.html"
+    },
+    {
+      "label": "Pricing",
+      "file": "04-tab-pricing.html"
+    },
+    {
+      "label": "What to Bring",
+      "file": "05-tab-what-to-bring.html"
+    }
+  ],
+  "taxonomies": [
+    "Peru",
+    "Cusco",
+    "Trek",
+    "Salkantay",
+    "Adventure"
+  ],
+  "trip_details": [
+    {
+      "detail": "Duration",
+      "value": "4 Days / 3 Nights"
+    },
+    {
+      "detail": "Difficulty",
+      "value": "Moderate"
+    },
+    {
+      "detail": "Max altitude",
+      "value": "~4,200 m / 13,780 ft"
+    },
+    {
+      "detail": "Tour type",
+      "value": "Shared Group Trek"
+    },
+    {
+      "detail": "Best season",
+      "value": "Apr – Oct (dry season best)"
+    },
+    {
+      "detail": "Language",
+      "value": "English / Spanish"
+    }
+  ],
+  "meta_advanced": {
+    "geo_region": "PE-CUS",
+    "geo_placename": "Cusco, Peru",
+    "geo_position": "-13.5319;-71.9675",
+    "icbm": "-13.5319, -71.9675",
+    "canonical": "[anymerce_product:url]",
+    "robots": {
+      "index": true,
+      "follow": true,
+      "noindex": false,
+      "nofollow": false,
+      "noarchive": false,
+      "nosnippet": false,
+      "noimageindex": false,
+      "notranslate": false
+    },
+    "max_snippet": -1,
+    "max_video_preview": -1,
+    "max_image_preview": "large"
+  },
+  "gallery": [
+    "assets/salkantay-trail-4d.webp",
+    "assets/salkantay-trek-4d.webp",
+    "assets/salkantay-trekking-4d.webp",
+    "assets/salkantay-soraypampa-5d-trek-700x500.webp",
+    "assets/salkantay-hike-4d.webp",
+    "assets/salkantay-hikes-4d.webp"
+  ],
+  "master_version": "2026-09-03-v7-badges-ul",
+  "modelo_supplement": null,
+  "paste_mode": "ckeditor_native"
+}

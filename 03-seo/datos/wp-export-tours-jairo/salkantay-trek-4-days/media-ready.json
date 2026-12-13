@@ -1,0 +1,92 @@
+{
+  "slug": "salkantay-trek-4-days",
+  "title": "Salkantay SKY Trek 4 days",
+  "place": "Cusco, Peru",
+  "generated": "2026-09-03",
+  "target": 6,
+  "count": 5,
+  "featured": {
+    "role": "featured",
+    "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/salkantay-trek-4-days/assets/ready/salkantay-trek-4-days-hero-salkantay-trail-4d.jpg",
+    "relative": "assets/ready/salkantay-trek-4-days-hero-salkantay-trail-4d.jpg",
+    "filename": "salkantay-trek-4-days-hero-salkantay-trail-4d.jpg",
+    "name": "Salkantay SKY Trek 4 days — hero",
+    "alt": "Salkantay SKY Trek 4 days — scenic view in Cusco, Peru | Peru Grand Travel",
+    "title": "Salkantay SKY Trek 4 days",
+    "bytes": 303434,
+    "width": 1550,
+    "height": 700
+  },
+  "gallery": [
+    {
+      "role": "featured",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/salkantay-trek-4-days/assets/ready/salkantay-trek-4-days-hero-salkantay-trail-4d.jpg",
+      "relative": "assets/ready/salkantay-trek-4-days-hero-salkantay-trail-4d.jpg",
+      "filename": "salkantay-trek-4-days-hero-salkantay-trail-4d.jpg",
+      "name": "Salkantay SKY Trek 4 days — hero",
+      "alt": "Salkantay SKY Trek 4 days — scenic view in Cusco, Peru | Peru Grand Travel",
+      "title": "Salkantay SKY Trek 4 days",
+      "bytes": 303434,
+      "width": 1550,
+      "height": 700
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/salkantay-trek-4-days/assets/ready/salkantay-trek-4-days-gallery-1-salkantay-trek-4d.jpg",
+      "relative": "assets/ready/salkantay-trek-4-days-gallery-1-salkantay-trek-4d.jpg",
+      "filename": "salkantay-trek-4-days-gallery-1-salkantay-trek-4d.jpg",
+      "name": "Salkantay SKY Trek 4 days — salkantay-trek-4d",
+      "alt": "salkantay trek 4d on the Salkantay SKY Trek 4 days experience in Cusco, Peru",
+      "title": "Salkantay SKY Trek 4 days — photo 1",
+      "bytes": 95064,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/salkantay-trek-4-days/assets/ready/salkantay-trek-4-days-gallery-2-salkantay-trekking-4d.jpg",
+      "relative": "assets/ready/salkantay-trek-4-days-gallery-2-salkantay-trekking-4d.jpg",
+      "filename": "salkantay-trek-4-days-gallery-2-salkantay-trekking-4d.jpg",
+      "name": "Salkantay SKY Trek 4 days — salkantay-trekking-4d",
+      "alt": "salkantay trekking 4d on the Salkantay SKY Trek 4 days experience in Cusco, Peru",
+      "title": "Salkantay SKY Trek 4 days — photo 2",
+      "bytes": 76674,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/salkantay-trek-4-days/assets/ready/salkantay-trek-4-days-gallery-3-salkantay-hike-4d.jpg",
+      "relative": "assets/ready/salkantay-trek-4-days-gallery-3-salkantay-hike-4d.jpg",
+      "filename": "salkantay-trek-4-days-gallery-3-salkantay-hike-4d.jpg",
+      "name": "Salkantay SKY Trek 4 days — salkantay-hike-4d",
+      "alt": "salkantay hike 4d on the Salkantay SKY Trek 4 days experience in Cusco, Peru",
+      "title": "Salkantay SKY Trek 4 days — photo 3",
+      "bytes": 86030,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/salkantay-trek-4-days/assets/ready/salkantay-trek-4-days-gallery-4-salkantay-hikes-4d.jpg",
+      "relative": "assets/ready/salkantay-trek-4-days-gallery-4-salkantay-hikes-4d.jpg",
+      "filename": "salkantay-trek-4-days-gallery-4-salkantay-hikes-4d.jpg",
+      "name": "Salkantay SKY Trek 4 days — salkantay-hikes-4d",
+      "alt": "salkantay hikes 4d on the Salkantay SKY Trek 4 days experience in Cusco, Peru",
+      "title": "Salkantay SKY Trek 4 days — photo 4",
+      "bytes": 88382,
+      "width": 700,
+      "height": 500
+    }
+  ],
+  "drupal_fields": {
+    "featured": "field_anymerce_media",
+    "slider": "field_prod_slid_med",
+    "brochure": "field_prod_broch_med",
+    "media_entity": [
+      "name",
+      "alt",
+      "title"
+    ]
+  }
+}

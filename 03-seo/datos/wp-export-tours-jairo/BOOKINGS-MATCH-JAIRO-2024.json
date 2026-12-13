@@ -1,0 +1,581 @@
+{
+  "by_slug": {
+    "humantay-lake-full-day": {
+      "n": 25,
+      "pax": 55.0,
+      "rev": 42159.0,
+      "n_variants": 17,
+      "top_programs": [
+        [
+          "Machu Picchu + Laguna Humantay, (06 dias e 05 noites)",
+          6
+        ],
+        [
+          "Machu Picchu + Laguna Humantay (07 dias e 06 noites)",
+          3
+        ],
+        [
+          "Machu Picchu + Laguna Humantay (06 dias e 05 noites)",
+          2
+        ],
+        [
+          "Montanha Colorida, Humantay y Mapi",
+          1
+        ],
+        [
+          "Montanha Colorida, Humantay e Machu Picchu",
+          1
+        ],
+        [
+          "Machu Picchu + Laguna Humantay",
+          1
+        ],
+        [
+          "Paracas e Huacachina + Laguna Humantay",
+          1
+        ],
+        [
+          "Machu Picchu Full Day e Laguna Humantay, (04 dias e 03 noites)",
+          1
+        ]
+      ],
+      "days": [
+        [
+          "6",
+          9
+        ],
+        [
+          "7",
+          5
+        ],
+        [
+          "3",
+          3
+        ],
+        [
+          "4",
+          3
+        ],
+        [
+          "8",
+          2
+        ],
+        [
+          "5",
+          2
+        ],
+        [
+          "2",
+          1
+        ]
+      ],
+      "months": [
+        [
+          "2024-02",
+          1
+        ],
+        [
+          "2024-04",
+          2
+        ],
+        [
+          "2024-05",
+          2
+        ],
+        [
+          "2024-06",
+          5
+        ],
+        [
+          "2024-07",
+          4
+        ],
+        [
+          "2024-08",
+          2
+        ],
+        [
+          "2024-09",
+          3
+        ],
+        [
+          "2024-10",
+          1
+        ],
+        [
+          "2024-11",
+          2
+        ],
+        [
+          "2025-07",
+          1
+        ]
+      ]
+    },
+    "spectacular-cusco-7-days": {
+      "n": 2,
+      "pax": 4.0,
+      "rev": 3560.0,
+      "n_variants": 2,
+      "top_programs": [
+        [
+          "Cusco Espectacular",
+          1
+        ],
+        [
+          "Cusco Espetacular, (07 dias e 06 noites)",
+          1
+        ]
+      ],
+      "days": [
+        [
+          "8",
+          1
+        ],
+        [
+          "7",
+          1
+        ]
+      ],
+      "months": [
+        [
+          "2024-08",
+          1
+        ]
+      ]
+    },
+    "machu-picchu-challenge-8d": {
+      "n": 76,
+      "pax": 162.0,
+      "rev": 151877.0,
+      "n_variants": 36,
+      "top_programs": [
+        [
+          "Desafio Machu Picchu, (08 dias e 07 noites)",
+          13
+        ],
+        [
+          "Desafio Machu Picchu, (07 dias e 06 noites)",
+          11
+        ],
+        [
+          "Desafio Machu Picchu, (09 dias e 08 noites)",
+          6
+        ],
+        [
+          "Desafio Machu Picchu (08 dias e 07 noites)",
+          3
+        ],
+        [
+          "Desafio Machu Picchu, (10 dias e 09 noites)",
+          3
+        ],
+        [
+          "desafio machu picchu 8d",
+          3
+        ],
+        [
+          "Desafio Machu Picchu",
+          2
+        ],
+        [
+          "Desafio Machu Picchu (10 dias e 09 noites)",
+          2
+        ]
+      ],
+      "days": [
+        [
+          "8",
+          24
+        ],
+        [
+          "7",
+          16
+        ],
+        [
+          "9",
+          11
+        ],
+        [
+          "10",
+          6
+        ],
+        [
+          "5",
+          5
+        ],
+        [
+          "11",
+          3
+        ],
+        [
+          "6",
+          3
+        ],
+        [
+          "3",
+          2
+        ]
+      ],
+      "months": [
+        [
+          "2024-03",
+          3
+        ],
+        [
+          "2024-04",
+          2
+        ],
+        [
+          "2024-05",
+          10
+        ],
+        [
+          "2024-06",
+          8
+        ],
+        [
+          "2024-07",
+          9
+        ],
+        [
+          "2024-08",
+          6
+        ],
+        [
+          "2024-09",
+          7
+        ],
+        [
+          "2024-10",
+          12
+        ],
+        [
+          "2024-11",
+          1
+        ],
+        [
+          "2024-12",
+          1
+        ],
+        [
+          "2025-01",
+          1
+        ],
+        [
+          "2025-02",
+          2
+        ],
+        [
+          "2025-03",
+          3
+        ],
+        [
+          "2025-04",
+          2
+        ],
+        [
+          "2025-05",
+          1
+        ],
+        [
+          "2025-06",
+          2
+        ],
+        [
+          "2025-08",
+          2
+        ],
+        [
+          "2025-09",
+          1
+        ]
+      ]
+    },
+    "machu-picchu-moderate-4d": {
+      "n": 3,
+      "pax": 4.0,
+      "rev": 2360.0,
+      "n_variants": 3,
+      "top_programs": [
+        [
+          "Machu Picchu Moderado (04 dias e 3 noites)",
+          1
+        ],
+        [
+          "Machu Picchu Moderado (04 dias e 03 noites)",
+          1
+        ],
+        [
+          "Machu Picchu Moderado, (04 dias e 03 noites)",
+          1
+        ]
+      ],
+      "days": [
+        [
+          "4",
+          3
+        ]
+      ],
+      "months": [
+        [
+          "2024-06",
+          2
+        ],
+        [
+          "2024-12",
+          1
+        ]
+      ]
+    },
+    "incredible-machu-picchu-2d": {
+      "n": 4,
+      "pax": 12.0,
+      "rev": 4584.0,
+      "n_variants": 3,
+      "top_programs": [
+        [
+          "Incrível Machu Picchu, (02 dias e 01 noite)",
+          2
+        ],
+        [
+          "Incrível Machu Picchu, (02 dia e 01 noite)",
+          1
+        ],
+        [
+          "Incrível Machu Picchu, (04 dias)",
+          1
+        ]
+      ],
+      "days": [
+        [
+          "2",
+          3
+        ],
+        [
+          "4",
+          1
+        ]
+      ],
+      "months": [
+        [
+          "2024-07",
+          1
+        ],
+        [
+          "2024-10",
+          1
+        ],
+        [
+          "2025-06",
+          2
+        ]
+      ]
+    },
+    "sacred-valley-short-inca-trail-3d": {
+      "n": 7,
+      "pax": 15.0,
+      "rev": 16947.0,
+      "n_variants": 4,
+      "top_programs": [
+        [
+          "Trilha Inca Curta + Montanha Colorida, (06 dias e 05 noites)",
+          3
+        ],
+        [
+          "Desafio Dos Incas com Trilha Inca Curta e Nazca, (15 dias e 14 noites)",
+          2
+        ],
+        [
+          "Trilha Inca Curta, (02 dias e 01 noite)",
+          1
+        ],
+        [
+          "trilha inca curta e trilha inca clássica",
+          1
+        ]
+      ],
+      "days": [
+        [
+          "6",
+          2
+        ],
+        [
+          "15",
+          2
+        ],
+        [
+          "2",
+          1
+        ],
+        [
+          "5",
+          1
+        ],
+        [
+          "2 y 4",
+          1
+        ]
+      ],
+      "months": [
+        [
+          "2024-07",
+          1
+        ],
+        [
+          "2024-10",
+          1
+        ],
+        [
+          "2025-04",
+          4
+        ]
+      ]
+    },
+    "wonder-of-peru-coast-andes-and-rainforest-13d": {
+      "n": 5,
+      "pax": 9.0,
+      "rev": 18467.0,
+      "n_variants": 4,
+      "top_programs": [
+        [
+          "Peru Maravilhoso - Lima, Cusco, Machu Picchu, Titicaca e Arequipa, (12 dias e 11 noites)",
+          2
+        ],
+        [
+          "Peru Maravilhoso- Lima, Cusco, Machu Picchu,Titicaca e Arequipa, (15 dias e 14 noites)",
+          1
+        ],
+        [
+          "Peru Maravilhoso- Lima, Cusco, Machu Picchu,Titicaca e Arequipa, (12 dias e 11 noites)",
+          1
+        ],
+        [
+          "Peru Maravilhoso - Lima, Nazca, Cusco e Lago Titicaca, (12 dias e 11 noites)",
+          1
+        ]
+      ],
+      "days": [
+        [
+          "12",
+          4
+        ],
+        [
+          "15",
+          1
+        ]
+      ],
+      "months": [
+        [
+          "2024-07",
+          1
+        ],
+        [
+          "2024-10",
+          2
+        ],
+        [
+          "2025-01",
+          1
+        ],
+        [
+          "2025-05",
+          1
+        ]
+      ]
+    },
+    "machu-picchu-express-3d": {
+      "n": 1,
+      "pax": 1.0,
+      "rev": 440.0,
+      "n_variants": 1,
+      "top_programs": [
+        [
+          "Machu Picchu Express, (03 dias e 02 noites)",
+          1
+        ]
+      ],
+      "days": [
+        [
+          "3",
+          1
+        ]
+      ],
+      "months": [
+        [
+          "2025-03",
+          1
+        ]
+      ]
+    },
+    "the-classic-salkantay-trek-5d": {
+      "n": 1,
+      "pax": 1.0,
+      "rev": 806.0,
+      "n_variants": 1,
+      "top_programs": [
+        [
+          "Trilha Salkantay SKY e Montanha Colorid, (08 dias e 07 noites)",
+          1
+        ]
+      ],
+      "days": [
+        [
+          "8",
+          1
+        ]
+      ],
+      "months": []
+    },
+    "maras-moray-and-the-salineras-full-day": {
+      "n": 1,
+      "pax": 3.0,
+      "rev": 2250.0,
+      "n_variants": 1,
+      "top_programs": [
+        [
+          "Machu Picchu Classico e Maras Moray, (06 dias e 05 noites)",
+          1
+        ]
+      ],
+      "days": [
+        [
+          "6",
+          1
+        ]
+      ],
+      "months": [
+        [
+          "2025-04",
+          1
+        ]
+      ]
+    },
+    "tour-south-valley-cusco": {
+      "n": 1,
+      "pax": 1.0,
+      "rev": 20.0,
+      "n_variants": 1,
+      "top_programs": [
+        [
+          "valle sur",
+          1
+        ]
+      ],
+      "days": [
+        [
+          "1/2",
+          1
+        ]
+      ],
+      "months": [
+        [
+          "2024-03",
+          1
+        ]
+      ]
+    }
+  },
+  "unique_programs_all": 188,
+  "bookings_all": 287
+}

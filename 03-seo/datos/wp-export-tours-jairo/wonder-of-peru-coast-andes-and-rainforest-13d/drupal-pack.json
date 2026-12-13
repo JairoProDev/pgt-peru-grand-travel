@@ -1,0 +1,313 @@
+{
+  "slug": "wonder-of-peru-coast-andes-and-rainforest-13d",
+  "master_version": "2026-09-02-v4",
+  "generated": "2026-09-03",
+  "sources": {
+    "wp_url": "https://www.perugrandtravel.com/tour/wonder-of-peru-coast-andes-and-rainforest-13d/",
+    "wp_rest": "https://www.perugrandtravel.com/wp-json/wp/v2/tour?slug=wonder-of-peru-coast-andes-and-rainforest-13d",
+    "csv_jairo": "03-seo/datos/tours-jairo-2026-08-25.csv",
+    "tabs_dir": "03-seo/datos/wp-export-tours-jairo/wonder-of-peru-coast-andes-and-rainforest-13d/drupal-paste",
+    "catalogo": true,
+    "modelo_drive": true
+  },
+  "drupal_status": "imported",
+  "product_id": 61,
+  "content": {
+    "product_title": "Wonder of Peru Coast, Andes and Rainforest 13D/12N",
+    "description_file": "drupal-paste/00-description.html",
+    "tabs_raw_status": {
+      "description": {
+        "file": "00-description.html",
+        "bytes": 738,
+        "ok": true,
+        "empty": false
+      },
+      "itinerary": {
+        "file": "01-tab-itinerary.html",
+        "bytes": 21033,
+        "ok": true,
+        "empty": false
+      },
+      "includes": {
+        "file": "02-tab-includes-all.html",
+        "bytes": 4381,
+        "ok": true,
+        "empty": false
+      },
+      "included_only": {
+        "file": "02a-included-only.html",
+        "bytes": 3241,
+        "ok": true,
+        "empty": false
+      },
+      "not_included": {
+        "file": "02b-not-included.html",
+        "bytes": 588,
+        "ok": true,
+        "empty": false
+      },
+      "what_to_bring": {
+        "file": "02c-what-to-bring.html",
+        "bytes": 0,
+        "ok": false,
+        "empty": true
+      },
+      "pricing": {
+        "file": "03-tab-pricing.html",
+        "bytes": 92734,
+        "ok": true,
+        "empty": false
+      }
+    },
+    "tabs_master_order": [
+      "Overview",
+      "Itinerary",
+      "Included",
+      "Pricing",
+      "What to Bring"
+    ],
+    "itinerary_days_wp": [
+      "Day 1: Airport – Lima Hotel",
+      "Day 2: Lima City Tour (Modern and Colonial centres and the Santo Domingo Convent) –03:30 hour tour",
+      "Day 3: Trip from Lima to Paracas",
+      "Day 4: Ballestas Islands - Paracas National Reserve - 05 hrs tour",
+      "Day 5: Ica City Tour (Regional Museum of Ica) - Huacachina (Tubular Walks) - 04 hrs tour",
+      "Day 6: Lima – Airport – Cusco",
+      "Day 7: Cusco City Tour (Cathedral, Qoricancha, Sacsayhuaman, Qenqo, Puka Pukara and Tambomachay) - 05 hrs tour",
+      "Day 8: The Sacred Valley of the Incas (Pisaq and Ollantaytambo) - connection to Aguas Calientes (8-hour tour)",
+      "Day 9: Machu Picchu – Cusco (2h30m  Tour) - private",
+      "Day 10: Cusco – Airport – Puerto Maldonado",
+      "Day 11: Lake Sandoval & Canopy Walkway , The Anaconda Walk",
+      "Day 12: Gamitana Farm, Botanical Garden",
+      "Day 13: Transfer Hotel – Puerto Maldonado"
+    ]
+  },
+  "commerce": {
+    "price_usd": "2159",
+    "price_source": "catalogo",
+    "price_verified": true,
+    "price_note": "",
+    "compare_at_usd": null,
+    "currency": "USD",
+    "sku": "wonder-of-peru-coast-andes-and-rainforest-13d",
+    "price_display_note": "per person (double)",
+    "active": true
+  },
+  "classification": {
+    "taxonomies": [
+      "Peru",
+      "Amazon",
+      "Lima"
+    ],
+    "trip_details": [
+      {
+        "detail": "Duration",
+        "value": "13 Days / 12 Nights"
+      },
+      {
+        "detail": "Tour type",
+        "value": "Shared Group"
+      },
+      {
+        "detail": "Best season",
+        "value": "Apr – Oct (dry season best)"
+      },
+      {
+        "detail": "Language",
+        "value": "English / Spanish"
+      }
+    ],
+    "duration_days": 13,
+    "wp_category": "Tours in Peru",
+    "wp_style": "Combined Travel",
+    "wp_tags": "Peru"
+  },
+  "media": {
+    "featured": {
+      "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/tambopata.webp",
+      "filename": "tambopata.webp",
+      "local_file": "assets/tambopata.webp",
+      "bytes": 327666,
+      "alt": "Tambopata — Wonder of Peru Coast, Andes and Rainforest 13D/12N | Peru Grand Travel",
+      "title": "Wonder of Peru Coast, Andes and Rainforest 13D/12N",
+      "role": "featured",
+      "relevance": 1000
+    },
+    "gallery": [
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/tambopata.webp",
+        "filename": "tambopata.webp",
+        "local_file": "assets/tambopata.webp",
+        "bytes": 327666,
+        "alt": "Tambopata — Wonder of Peru Coast, Andes and Rainforest 13D/12N | Peru Grand Travel",
+        "title": "Wonder of Peru Coast, Andes and Rainforest 13D/12N",
+        "role": "featured",
+        "relevance": 1000
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/oasis-huacachina-ica-peru.webp",
+        "filename": "oasis-huacachina-ica-peru.webp",
+        "local_file": "assets/oasis-huacachina-ica-peru.webp",
+        "bytes": 42674,
+        "alt": "Oasis Huacachina Ica Peru — Wonder of Peru Coast, Andes and Rainforest 13D/12N | Peru Grand Travel",
+        "title": "Oasis Huacachina Ica Peru — Wonder of Peru Coast, Andes and Rainforest 13D/12N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 200
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/paracas-by-boat.webp",
+        "filename": "paracas-by-boat.webp",
+        "local_file": "assets/paracas-by-boat.webp",
+        "bytes": 36086,
+        "alt": "paracas by boat — Wonder of Peru Coast, Andes and Rainforest 13D/12N | Peru Grand Travel",
+        "title": "Wonder of Peru Coast, Andes and Rainforest 13D/12N",
+        "role": "gallery",
+        "relevance": 200
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/tourist-in-machu-picchu-1.webp",
+        "filename": "tourist-in-machu-picchu-1.webp",
+        "local_file": "assets/tourist-in-machu-picchu-1.webp",
+        "bytes": 69306,
+        "alt": "tourist in machu picchu 1 — Wonder of Peru Coast, Andes and Rainforest 13D/12N | Peru Grand Travel",
+        "title": "Wonder of Peru Coast, Andes and Rainforest 13D/12N",
+        "role": "gallery",
+        "relevance": 200
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/ollantaytambo-tour.webp",
+        "filename": "ollantaytambo-tour.webp",
+        "local_file": "assets/ollantaytambo-tour.webp",
+        "bytes": 59240,
+        "alt": "ollantaytambo tour — Wonder of Peru Coast, Andes and Rainforest 13D/12N | Peru Grand Travel",
+        "title": "Wonder of Peru Coast, Andes and Rainforest 13D/12N",
+        "role": "gallery",
+        "relevance": 200
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/lima-city.webp",
+        "filename": "lima-city.webp",
+        "local_file": "assets/lima-city.webp",
+        "bytes": 51204,
+        "alt": "lima-city.webp — Wonder of Peru Coast, Andes and Rainforest 13D/12N",
+        "title": "Wonder of Peru Coast, Andes and Rainforest 13D/12N",
+        "role": "gallery",
+        "relevance": 200
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/huacachina-ica.webp",
+        "filename": "huacachina-ica.webp",
+        "local_file": "assets/huacachina-ica.webp",
+        "bytes": 41354,
+        "alt": "huacachina-ica.webp — Wonder of Peru Coast, Andes and Rainforest 13D/12N",
+        "title": "Wonder of Peru Coast, Andes and Rainforest 13D/12N",
+        "role": "gallery",
+        "relevance": 200
+      }
+    ],
+    "gallery_count": 5,
+    "local_count": 5
+  },
+  "meta": {
+    "basic": {
+      "title": "13-Day Peru Itinerary with Coast, Andes & Amazon Adventure",
+      "description": "Discover Peru in 13 days from the coast to the Andes and the Amazon. Visit Lima, the Ballestas Islands, Huacachina dunes and Cusco.",
+      "abstract": "Discover Peru in 13 days from the coast to the Andes and the Amazon. Visit Lima, the Ballestas Islands, Huacachina dunes and Cusco.",
+      "keywords": "peru itinerary 13 days"
+    },
+    "advanced": {
+      "geo_region": "PE-MDD",
+      "geo_placename": "Puerto Maldonado, Amazon, Peru",
+      "geo_position": "-12.5933;-69.1891",
+      "icbm": "-12.5933, -69.1891",
+      "canonical": "[anymerce_product:url]",
+      "robots": {
+        "index": true,
+        "follow": true,
+        "noindex": false,
+        "nofollow": false,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      },
+      "max_snippet": -1,
+      "max_video_preview": -1,
+      "max_image_preview": "large"
+    }
+  },
+  "path": {
+    "alias": "/tour/wonder-of-peru-coast-andes-and-rainforest-13d",
+    "pathauto": false
+  },
+  "authoring": {
+    "by": "Jairo Saul",
+    "uid": 6,
+    "on": "2026-09-03"
+  },
+  "modelo": {
+    "has_modelo": true,
+    "canonical_key": "13d-maravillas-peru-coast-andes-and-rainforest",
+    "folder_en": "13D Wonder of Peru Coast, Andes and Rainforest",
+    "langs": "en",
+    "web_price_from": "2159",
+    "on_web": "yes",
+    "price_categories": [
+      {
+        "category": "TURISTICO",
+        "single": "1695",
+        "double": "1292",
+        "triple": "1185"
+      },
+      {
+        "category": "ECONÓMICO",
+        "single": "1695",
+        "double": "1292",
+        "triple": "1185"
+      },
+      {
+        "category": "ECONÓMICO",
+        "single": "1695",
+        "double": "1292",
+        "triple": "1185"
+      },
+      {
+        "category": "PRIMERA",
+        "single": "1652",
+        "double": "1261",
+        "triple": "1169"
+      }
+    ],
+    "itinerary_titles": [
+      "Aeropuerto-Hotel",
+      "Arequipa",
+      "Camino Inca corto: Ollantaytambo – Wiñay Wayna – Aguas Calientes",
+      "Chivay-Cruz del Condor-Arequipa",
+      "City Tour Arequipa",
+      "City tour moderno y colonial",
+      "Cusco - Valle Sagrado - Aguas Calientes",
+      "Cusco - Valle Sagrado - Aguas Calientes 8h tour",
+      "Cusco – Aeropuerto – Puerto Maldonado",
+      "Cusco-City arqueológico.",
+      "Cusco-Puno.",
+      "ICA -LIMA",
+      "Isla de los monos Tour",
+      "Lago Apu Victor y Tour Isla de Los Monos",
+      "Lima-Cusco",
+      "Lima-Paracas",
+      "Machupicchu -  Cusco",
+      "Paracas - ICA",
+      "Puno-Chivay",
+      "Tour Lago Titicaca Full Day"
+    ]
+  },
+  "gsc": {
+    "clics": "1",
+    "impresiones": "316",
+    "posicion": "34.67"
+  },
+  "readiness": {
+    "score": 100,
+    "gaps": []
+  }
+}

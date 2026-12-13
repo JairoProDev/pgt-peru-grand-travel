@@ -1,0 +1,38 @@
+[
+  {
+    "sitemap": "https://www.viajesmachupicchutours.com/tour-sitemap.xml",
+    "count": 61,
+    "sample": [
+      "https://www.viajesmachupicchutours.com/tour/islas-ballestas-huacachina-full-day/",
+      "https://www.viajesmachupicchutours.com/tour/tour-waqrapukara-cusco/",
+      "https://www.viajesmachupicchutours.com/tour/tour-valle-sagrado-de-los-incas-vip/",
+      "https://www.viajesmachupicchutours.com/tour/tour-valle-sagrado-de-los-incas/",
+      "https://www.viajesmachupicchutours.com/tour/camino-inca-salkantay-machu-picchu-7-dias/",
+      "https://www.viajesmachupicchutours.com/tour/tours-a-trujillo-y-chiclayo/",
+      "https://www.viajesmachupicchutours.com/tour/amazonia-express/",
+      "https://www.viajesmachupicchutours.com/tour/tour-tambopata-4dias/"
+    ]
+  },
+  {
+    "sitemap": "https://www.viajesmachupicchutours.com/sitemap_index.xml",
+    "count": 5,
+    "sample": [
+      "https://www.viajesmachupicchutours.com/post-sitemap.xml",
+      "https://www.viajesmachupicchutours.com/page-sitemap.xml",
+      "https://www.viajesmachupicchutours.com/tour-sitemap.xml",
+      "https://www.viajesmachupicchutours.com/category-sitemap.xml",
+      "https://www.viajesmachupicchutours.com/estilo-de-viaje-sitemap.xml"
+    ]
+  },
+  {
+    "sitemap": "https://www.viajesmachupicchutours.com/sitemap.xml",
+    "count": 5,
+    "sample": [
+      "https://www.viajesmachupicchutours.com/post-sitemap.xml",
+      "https://www.viajesmachupicchutours.com/page-sitemap.xml",
+      "https://www.viajesmachupicchutours.com/tour-sitemap.xml",
+      "https://www.viajesmachupicchutours.com/category-sitemap.xml",
+      "https://www.viajesmachupicchutours.com/estilo-de-viaje-sitemap.xml"
+    ]
+  }
+]

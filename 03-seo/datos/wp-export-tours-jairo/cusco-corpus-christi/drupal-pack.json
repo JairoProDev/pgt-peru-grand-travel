@@ -1,0 +1,229 @@
+{
+  "slug": "cusco-corpus-christi",
+  "master_version": "2026-09-02-v4",
+  "generated": "2026-09-03",
+  "sources": {
+    "wp_url": "https://www.perugrandtravel.com/tour/cusco-corpus-christi/",
+    "wp_rest": "https://www.perugrandtravel.com/wp-json/wp/v2/tour?slug=cusco-corpus-christi",
+    "csv_jairo": "03-seo/datos/tours-jairo-2026-08-25.csv",
+    "tabs_dir": "03-seo/datos/wp-export-tours-jairo/cusco-corpus-christi/drupal-paste",
+    "catalogo": true,
+    "modelo_drive": false
+  },
+  "drupal_status": "pendiente",
+  "product_id": 74,
+  "content": {
+    "product_title": "Corpus Christi in Cusco 4 days",
+    "description_file": "drupal-paste/00-description.html",
+    "tabs_raw_status": {
+      "description": {
+        "file": "00-description.html",
+        "bytes": 621,
+        "ok": true,
+        "empty": false
+      },
+      "itinerary": {
+        "file": "01-tab-itinerary.html",
+        "bytes": 4308,
+        "ok": true,
+        "empty": false
+      },
+      "includes": {
+        "file": "02-tab-includes-all.html",
+        "bytes": 29160,
+        "ok": true,
+        "empty": false
+      },
+      "included_only": {
+        "file": "02a-included-only.html",
+        "bytes": 1217,
+        "ok": true,
+        "empty": false
+      },
+      "not_included": {
+        "file": "02b-not-included.html",
+        "bytes": 497,
+        "ok": true,
+        "empty": false
+      },
+      "what_to_bring": {
+        "file": "02c-what-to-bring.html",
+        "bytes": 0,
+        "ok": false,
+        "empty": true
+      },
+      "pricing": {
+        "file": "03-tab-pricing.html",
+        "bytes": 0,
+        "ok": false,
+        "empty": true
+      }
+    },
+    "tabs_master_order": [
+      "Overview",
+      "Itinerary",
+      "Included",
+      "Pricing",
+      "What to Bring"
+    ],
+    "itinerary_days_wp": []
+  },
+  "commerce": {
+    "price_usd": "350",
+    "price_source": "wp_html_scrape",
+    "price_verified": false,
+    "price_note": "VERIFY manually in WP admin before publish",
+    "compare_at_usd": null,
+    "currency": "USD",
+    "sku": "cusco-corpus-christi",
+    "price_display_note": "per person (double)",
+    "active": true
+  },
+  "classification": {
+    "taxonomies": [
+      "Peru",
+      "Cusco"
+    ],
+    "trip_details": [
+      {
+        "detail": "Duration",
+        "value": "4 Days / 3 Nights"
+      },
+      {
+        "detail": "Tour type",
+        "value": "Shared Group"
+      },
+      {
+        "detail": "Best season",
+        "value": "Apr – Oct (dry season best)"
+      },
+      {
+        "detail": "Language",
+        "value": "English / Spanish"
+      }
+    ],
+    "duration_days": 4,
+    "wp_category": "",
+    "wp_style": "",
+    "wp_tags": "Offers"
+  },
+  "media": {
+    "featured": {
+      "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/12/Corpus-Christi-Cusco.webp",
+      "filename": "Corpus-Christi-Cusco.webp",
+      "local_file": "assets/Corpus-Christi-Cusco.webp",
+      "bytes": 141176,
+      "alt": "Corpus Christi Cusco — Corpus Christi in Cusco 4 days | Peru Grand Travel",
+      "title": "Corpus Christi in Cusco 4 days",
+      "role": "featured",
+      "relevance": 1000
+    },
+    "gallery": [
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/12/Corpus-Christi-Cusco.webp",
+        "filename": "Corpus-Christi-Cusco.webp",
+        "local_file": "assets/Corpus-Christi-Cusco.webp",
+        "bytes": 141176,
+        "alt": "Corpus Christi Cusco — Corpus Christi in Cusco 4 days | Peru Grand Travel",
+        "title": "Corpus Christi in Cusco 4 days",
+        "role": "featured",
+        "relevance": 1000
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/12/Corpus-Christi-Cusco-1.webp",
+        "filename": "Corpus-Christi-Cusco-1.webp",
+        "local_file": "assets/Corpus-Christi-Cusco-1.webp",
+        "bytes": 141764,
+        "alt": "Corpus Christi Cusco 1 — Corpus Christi in Cusco 4 days | Peru Grand Travel",
+        "title": "Corpus Christi Cusco 1 — Corpus Christi in Cusco 4 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 100
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/12/Corpus-Christi-Cusco-2.webp",
+        "filename": "Corpus-Christi-Cusco-2.webp",
+        "local_file": "assets/Corpus-Christi-Cusco-2.webp",
+        "bytes": 81720,
+        "alt": "Corpus Christi Cusco 2 — Corpus Christi in Cusco 4 days | Peru Grand Travel",
+        "title": "Corpus Christi Cusco 2 — Corpus Christi in Cusco 4 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 100
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/moray-cusco-1.webp",
+        "filename": "moray-cusco-1.webp",
+        "local_file": "assets/moray-cusco-1.webp",
+        "bytes": 91466,
+        "alt": "Moray Cusco 1 — Corpus Christi in Cusco 4 days | Peru Grand Travel",
+        "title": "Moray Cusco 1 — Corpus Christi in Cusco 4 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 50
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/01/holy-week-cusco-6d-700x500.jpg",
+        "filename": "holy-week-cusco-6d-700x500.jpg",
+        "local_file": "assets/holy-week-cusco-6d-700x500.jpg",
+        "bytes": 85966,
+        "alt": "Holy Week Cusco 6D 700X500 — Corpus Christi in Cusco 4 days | Peru Grand Travel",
+        "title": "Holy Week Cusco 6D 700X500 — Corpus Christi in Cusco 4 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 40
+      }
+    ],
+    "gallery_count": 5,
+    "local_count": 5
+  },
+  "meta": {
+    "basic": {
+      "title": "4-Day Corpus Christi Festival in Cusco, Peru",
+      "description": "Join the Corpus Christi festival in Cusco, Peru, on a 4-day cultural tour with traditional processions and Andean heritage celebrations.",
+      "abstract": "Join the Corpus Christi festival in Cusco, Peru, on a 4-day cultural tour with traditional processions and Andean heritage celebrations.",
+      "keywords": "Corpus Christi in Cusco"
+    },
+    "advanced": {
+      "geo_region": "PE-CUS",
+      "geo_placename": "Cusco, Peru",
+      "geo_position": "-13.5319;-71.9675",
+      "icbm": "-13.5319, -71.9675",
+      "canonical": "[anymerce_product:url]",
+      "robots": {
+        "index": true,
+        "follow": true,
+        "noindex": false,
+        "nofollow": false,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      },
+      "max_snippet": -1,
+      "max_video_preview": -1,
+      "max_image_preview": "large"
+    }
+  },
+  "path": {
+    "alias": "/tour/cusco-corpus-christi",
+    "pathauto": false
+  },
+  "authoring": {
+    "by": "Jairo Saul",
+    "uid": 6,
+    "on": "2026-09-03"
+  },
+  "modelo": {
+    "has_modelo": false
+  },
+  "gsc": {
+    "clics": "1",
+    "impresiones": "1,211",
+    "posicion": "33.92"
+  },
+  "readiness": {
+    "score": 80,
+    "gaps": [
+      "tab_empty:pricing",
+      "price_unverified",
+      "no_modelo_drive"
+    ]
+  }
+}

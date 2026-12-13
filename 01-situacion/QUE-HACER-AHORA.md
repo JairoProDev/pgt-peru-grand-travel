@@ -1,32 +1,36 @@
-# Qué hacer ahora — 4 sep 2026
+# Qué hacer ahora — 11 sep 2026
 
 **Hilación:** `mi-carrera/MAPA-TRABAJO-JAIRO.md` · checks: `mi-carrera/TAREAS-VIVAS.md`  
-**Beta EN:** https://next.perugrandtravel.com · CMS: https://next.perugrandtravel.com/admin/ · guía: `pgt-web/docs/PAYLOAD.md` + `pgt-web/docs/GUIA-VIVA-BETA-NEXT.md`
+**Playbook PT 3 meses:** `03-seo/CHECKLIST-PT-3MESES-JAIRO.md` · baseline: `03-seo/datos/BASELINE-GSC-MES1-JAIRO.csv`
 
-**P0 ahora:** (1) que Areli / Lizet / Ricardo entren al CMS y filtren “mi parte” — guía `COMO-EDITAR-CMS.md` · (2) QA PageSpeed en `next.` · (3) no tocar `www`.
+**Rol (ahora):** medio tiempo · solo tours/blogs asignados + ES (mismo Drupal). No dueño cutover. Sueldo PT aún abierto.
 
-**Locale (5 sep):** footer/nav/CTA/búsqueda ES+PT con rutas reales; índice ⌘K por mercado; lang switch on-path; hreflang; preview `heroImage` por URL; sin `X-Powered-By`. No clonar EN→ES.
+**Carrera:** Liquidar FT **S/ 1.750** (15 días) si falta. PT ancla **~2.000**. Guion: `07-negociacion/MENSAJES-MEDIO-TIEMPO-9SEP.md`. Tarde = ADIS/startups.
 
-**Pack mañana:** [`BRIEFING-5SEP-2026.md`](BRIEFING-5SEP-2026.md) · [`COMO-EDITAR-CMS.md`](COMO-EDITAR-CMS.md) · [`../08-investigacion/COMPETENCIA-ACCION-SEMANA.md`](../08-investigacion/COMPETENCIA-ACCION-SEMANA.md)
+**P0 esta semana (PT):**
+1. Export GSC 28d → llenar `m1_*` en `BASELINE-GSC-MES1-JAIRO.csv`
+2. Drupal: 1er P0 (Challenge **o** Salkantay 5D **o** Maras) con checklist §2 del playbook
+3. Confirmar si Sheet vivo / `Media_Web-PGT` = mismos 12 que TABLA FINAL
 
-**Pitch interno (Einel / Ricardo / Clever):** Live Preview + pestaña SEO con contador + HTML libre. WP y Drupal no tienen ese flujo aquí. Drupal staging sigue para el lote de tours de Jairo; el catálogo público next. ya se edita en Payload.
+**P0 Drupal (forma):** pegar tabs **`.ck.html`** (sin CSS inline). Theme CSS = Einel.
 
-**Drupal:** 18/18 tours HTTP 200. HTML **v7**. Presentación: `mi-carrera/PRESENTACION-4SEP-TOURS-SEO-GEO.md`.
+**Drupal estado:** 18/18 HTTP 200. HTML v7 + ahora `*.ck.html`. Galería Salkantay 5D aún floja.
 
-## Estilo (decisión GEO/SEO)
+## Estilo (decisión GEO/SEO + Einel)
 
-
-- Sin emojis decorativos; listas con • ✓ ✕ por CSS.
-- Badges = `<ul class="pgt-badges"><li class="pgt-badge">…` (CKEditor 5 no debe fusionarlos).
-- Humantay: Duration corregida (`Full Day (~13h)`; antes leak CSS `19px ;" >`).
+- **Producción Drupal:** HTML CK-native (`.ck.html`) — `p` / `h3` / `ul` / `table` / ✓✕ en texto.
+- **Ideal:** Einel carga CSS una vez en theme → entonces `.nostyle.html` (clases `pgt-*` sin `<style>`).
+- **Legacy:** `.html` con `<style>` embebido — no usar salvo demo privada.
+- Badges = lista; Humantay Duration ya corregida.
 
 ## P0 — migración tours
 
-1. **Re-import v7** — batch en `/tmp/batch-v7-update.log` (flood 300s/tour).
-2. **Aliases `/tour/{slug}`** — pathauto widget sigue peleando; URLs canónicas ya responden 200.
-3. **Einel** — CSS global `tour-maestro-styles.css`.
-4. Galerías media + Corpus Christi precio (Drive).
-5. Producto basura #68 `Amazon rainforest express-3d` — pedir borrar.
+1. Re-pegar Overview…What to Bring desde `*/drupal-paste/clean/*.ck.html` en tours KEEP.
+2. Pedir a Einel (sin insistir): CSS global **o** aceptar look “tema default”.
+3. Aliases `/tour/{slug}` ya OK.
+4. Borrar #68 basura.
+5. Corpus / precios unverified solo si el tour queda en KEEP.
+
 
 ### URLs (staging) — lote completo
 

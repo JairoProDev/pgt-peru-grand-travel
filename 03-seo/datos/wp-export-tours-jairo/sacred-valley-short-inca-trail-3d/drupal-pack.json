@@ -1,0 +1,282 @@
+{
+  "slug": "sacred-valley-short-inca-trail-3d",
+  "master_version": "2026-09-02-v4",
+  "generated": "2026-09-03",
+  "sources": {
+    "wp_url": "https://www.perugrandtravel.com/tour/sacred-valley-short-inca-trail-3d/",
+    "wp_rest": "https://www.perugrandtravel.com/wp-json/wp/v2/tour?slug=sacred-valley-short-inca-trail-3d",
+    "csv_jairo": "03-seo/datos/tours-jairo-2026-08-25.csv",
+    "tabs_dir": "03-seo/datos/wp-export-tours-jairo/sacred-valley-short-inca-trail-3d/drupal-paste",
+    "catalogo": true,
+    "modelo_drive": true
+  },
+  "drupal_status": "imported",
+  "product_id": 65,
+  "content": {
+    "product_title": "Sacred Valley + Short Inca Trail 3 days",
+    "description_file": "drupal-paste/00-description.html",
+    "tabs_raw_status": {
+      "description": {
+        "file": "00-description.html",
+        "bytes": 858,
+        "ok": true,
+        "empty": false
+      },
+      "itinerary": {
+        "file": "01-tab-itinerary.html",
+        "bytes": 6361,
+        "ok": true,
+        "empty": false
+      },
+      "includes": {
+        "file": "02-tab-includes-all.html",
+        "bytes": 3760,
+        "ok": true,
+        "empty": false
+      },
+      "included_only": {
+        "file": "02a-included-only.html",
+        "bytes": 1192,
+        "ok": true,
+        "empty": false
+      },
+      "not_included": {
+        "file": "02b-not-included.html",
+        "bytes": 707,
+        "ok": true,
+        "empty": false
+      },
+      "what_to_bring": {
+        "file": "02c-what-to-bring.html",
+        "bytes": 1242,
+        "ok": true,
+        "empty": false
+      },
+      "pricing": {
+        "file": "03-tab-pricing.html",
+        "bytes": 11270,
+        "ok": true,
+        "empty": false
+      }
+    },
+    "tabs_master_order": [
+      "Overview",
+      "Itinerary",
+      "Included",
+      "Pricing",
+      "What to Bring"
+    ],
+    "itinerary_days_wp": [
+      "Day 1: Sacred Valley of the Incas (Pisaq, Urubamba, Ollantaytambo and Chinchero) – in a group. 10 hours tour",
+      "Day 2: Short Inca Trail: Cusco – Wiñaywayna – Águas Calientes - 12 km",
+      "Day 3: Aguas Calientes - Machu Picchu – Cusco – 01h30m tour – Circuit 5"
+    ]
+  },
+  "commerce": {
+    "price_usd": "620",
+    "price_source": "catalogo",
+    "price_verified": true,
+    "price_note": "",
+    "compare_at_usd": null,
+    "currency": "USD",
+    "sku": "sacred-valley-short-inca-trail-3d",
+    "price_display_note": "per person (double)",
+    "active": true
+  },
+  "classification": {
+    "taxonomies": [
+      "Peru",
+      "Cusco",
+      "Trek",
+      "Adventure"
+    ],
+    "trip_details": [
+      {
+        "detail": "Duration",
+        "value": "3 Days / 2 Nights"
+      },
+      {
+        "detail": "Difficulty",
+        "value": "Moderate"
+      },
+      {
+        "detail": "Tour type",
+        "value": "Shared Group"
+      },
+      {
+        "detail": "Best season",
+        "value": "Apr – Oct (dry season best)"
+      },
+      {
+        "detail": "Language",
+        "value": "English / Spanish"
+      }
+    ],
+    "duration_days": 3,
+    "wp_category": "Inca Trail Treks",
+    "wp_style": "Trekking",
+    "wp_tags": "Inca Trail"
+  },
+  "media": {
+    "featured": {
+      "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/inca-trail-short-3d.webp",
+      "filename": "inca-trail-short-3d.webp",
+      "local_file": "assets/inca-trail-short-3d.webp",
+      "bytes": 253280,
+      "alt": "Inca Trail Short 3D — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+      "title": "Sacred Valley + Short Inca Trail 3 days",
+      "role": "featured",
+      "relevance": 1000
+    },
+    "gallery": [
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/inca-trail-short-3d.webp",
+        "filename": "inca-trail-short-3d.webp",
+        "local_file": "assets/inca-trail-short-3d.webp",
+        "bytes": 253280,
+        "alt": "Inca Trail Short 3D — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "title": "Sacred Valley + Short Inca Trail 3 days",
+        "role": "featured",
+        "relevance": 1000
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/inca-trail-short-machu-picchu-3d.webp",
+        "filename": "inca-trail-short-machu-picchu-3d.webp",
+        "local_file": "assets/inca-trail-short-machu-picchu-3d.webp",
+        "bytes": 28474,
+        "alt": "Inca Trail Short Machu Picchu 3D — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "title": "Inca Trail Short Machu Picchu 3D — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 150
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/winaywayna-inca-trail-short-3d.webp",
+        "filename": "winaywayna-inca-trail-short-3d.webp",
+        "local_file": "assets/winaywayna-inca-trail-short-3d.webp",
+        "bytes": 89736,
+        "alt": "Winaywayna Inca Trail Short 3D — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "title": "Winaywayna Inca Trail Short 3D — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 150
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/short-inca-trail-700x500.webp",
+        "filename": "short-inca-trail-700x500.webp",
+        "local_file": "assets/short-inca-trail-700x500.webp",
+        "bytes": 126922,
+        "alt": "Short Inca Trail 700X500 — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "title": "Short Inca Trail 700X500 — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/sacred-valley-cusco-3d.webp",
+        "filename": "sacred-valley-cusco-3d.webp",
+        "local_file": "assets/sacred-valley-cusco-3d.webp",
+        "bytes": 74266,
+        "alt": "Sacred Valley Cusco 3D — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "title": "Sacred Valley Cusco 3D — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 100
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/classic-inca-trail-4d-700x500.webp",
+        "filename": "classic-inca-trail-4d-700x500.webp",
+        "local_file": "assets/classic-inca-trail-4d-700x500.webp",
+        "bytes": 87448,
+        "alt": "Classic Inca Trail 4D 700X500 — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "title": "Classic Inca Trail 4D 700X500 — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 90
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/economic-sacred-stone-boutique-hotel-aguas-calientes-1.webp",
+        "filename": "economic-sacred-stone-boutique-hotel-aguas-calientes-1.webp",
+        "local_file": "assets/economic-sacred-stone-boutique-hotel-aguas-calientes-1.webp",
+        "bytes": 152610,
+        "alt": "Economic Sacred Stone Boutique Hotel Aguas Calientes 1 — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "title": "Economic Sacred Stone Boutique Hotel Aguas Calientes 1 — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 50
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/10/economic-terrazas-del-inca-bed-and-breakfast-aguas-calientes.webp",
+        "filename": "economic-terrazas-del-inca-bed-and-breakfast-aguas-calientes.webp",
+        "local_file": "assets/economic-terrazas-del-inca-bed-and-breakfast-aguas-calientes.webp",
+        "bytes": 120472,
+        "alt": "Economic Terrazas Del Inca Bed And Breakfast Aguas Calientes — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "title": "Economic Terrazas Del Inca Bed And Breakfast Aguas Calientes — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 50
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/trilha-inca-classica-6d-3-700x500.webp",
+        "filename": "trilha-inca-classica-6d-3-700x500.webp",
+        "local_file": "assets/trilha-inca-classica-6d-3-700x500.webp",
+        "bytes": 109542,
+        "alt": "Trilha Inca Classica 6D 3 700X500 — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "title": "Trilha Inca Classica 6D 3 700X500 — Sacred Valley + Short Inca Trail 3 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 40
+      }
+    ],
+    "gallery_count": 9,
+    "local_count": 9
+  },
+  "meta": {
+    "basic": {
+      "title": "3-Day Sacred Valley & Short Inca Trail Tour",
+      "description": "Combine Sacred Valley excursions with the Short Inca Trail on a complete Machu Picchu unforgettable adventure.",
+      "abstract": "Combine Sacred Valley excursions with the Short Inca Trail on a complete Machu Picchu unforgettable adventure.",
+      "keywords": "inca trail 3 days"
+    },
+    "advanced": {
+      "geo_region": "PE-CUS",
+      "geo_placename": "Cusco, Peru",
+      "geo_position": "-13.5319;-71.9675",
+      "icbm": "-13.5319, -71.9675",
+      "canonical": "[anymerce_product:url]",
+      "robots": {
+        "index": true,
+        "follow": true,
+        "noindex": false,
+        "nofollow": false,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      },
+      "max_snippet": -1,
+      "max_video_preview": -1,
+      "max_image_preview": "large"
+    }
+  },
+  "path": {
+    "alias": "/tour/sacred-valley-short-inca-trail-3d",
+    "pathauto": false
+  },
+  "authoring": {
+    "by": "Jairo Saul",
+    "uid": 6,
+    "on": "2026-09-03"
+  },
+  "modelo": {
+    "has_modelo": true,
+    "canonical_key": "3d-treks-3d-sacred-valley-short-inca-trail",
+    "folder_en": "CUSCO TREKS/3D Sacred Valley + Short Inca Trail",
+    "langs": "en",
+    "web_price_from": "620",
+    "on_web": "yes",
+    "price_categories": [],
+    "itinerary_titles": []
+  },
+  "gsc": {
+    "clics": "1",
+    "impresiones": "1,603",
+    "posicion": "58.84"
+  },
+  "readiness": {
+    "score": 100,
+    "gaps": []
+  }
+}

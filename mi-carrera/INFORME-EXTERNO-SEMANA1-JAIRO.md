@@ -1,8 +1,5 @@
 # Avance SEO — Jairo · Semana 1 (25 ago – 1 sep 2026)
 
-**Para:** Clever · Ricardo · Einel  
-**Formato:** 1 página · hechos y números
-
 ---
 
 ## Resumen (3 líneas)
@@ -13,20 +10,26 @@
 
 ---
 
+
+
 ## Resultados medibles
 
-| Indicador | Valor |
-|---|---:|
-| URLs inventariadas (mi bloque) | 133 |
-| Mapa redirects blog listo | 454 |
-| Tours exportados WP (JSON listo para Drupal) | 18/18 |
-| Export GSC (queries × páginas) | 15.101 filas |
-| Blogs con doble URL (riesgo migración) | 115/115 |
-| Fix producción aplicado | Things MP (title/meta 2026 + indexación GSC) |
-| Scripts automatización creados | 9 |
-| Documentación Drupal + migración | 30+ archivos |
+
+| Indicador                                    | Valor                                        |
+| -------------------------------------------- | -------------------------------------------- |
+| URLs inventariadas (mi bloque)               | 133                                          |
+| Mapa redirects blog listo                    | 454                                          |
+| Tours exportados WP (JSON listo para Drupal) | 18/18                                        |
+| Export GSC (queries × páginas)               | 15.101 filas                                 |
+| Blogs con doble URL (riesgo migración)       | 115/115                                      |
+| Fix producción aplicado                      | Things MP (title/meta 2026 + indexación GSC) |
+| Scripts automatización creados               | 9                                            |
+| Documentación Drupal + migración             | 30+ archivos                                 |
+
 
 ---
+
+
 
 ## Entregables visibles
 
@@ -39,10 +42,12 @@
 - [x] Pack migración: CSV maestro + clipboard SEO + exports WP
 - [x] Estimación tiempos migración bloque Jairo
 - [x] 1 optimización CTR en producción (blog P0)
-- [ ] Migración primera URL en Drupal — **pendiente semana 2**
+- [ ] Migración URLs en Drupal — **falta terminar**
 - [ ] Pacto revisión 25 sep por WhatsApp — **pendiente**
 
 ---
+
+
 
 ## Hallazgo crítico para la migración
 
@@ -50,15 +55,21 @@ Todos los blogs del sitio tienen **dos URLs** (limpia `/blog/slug/` vs indexada 
 
 ---
 
+
+
 ## Dependencias (si algo no avanzó)
 
-| Tema | Necesito de |
-|---|---|
-| URLs tours `/tour/slug/` en staging | Einel (Pathauto) |
-| WhatsApp visible en fichas tour | Einel / equipo dev |
-| Import masivo contenido | Einel (JSON:API o proceso acordado) |
+
+| Tema                                | Necesito de                         |
+| ----------------------------------- | ----------------------------------- |
+| URLs tours `/tour/slug/` en staging | Einel (Pathauto)                    |
+| WhatsApp visible en fichas tour     | Einel / equipo dev                  |
+| Import masivo contenido             | Einel (JSON:API o proceso acordado) |
+
 
 ---
+
+
 
 ## Próximo hito
 

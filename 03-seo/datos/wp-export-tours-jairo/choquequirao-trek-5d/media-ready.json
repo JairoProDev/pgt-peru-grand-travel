@@ -1,0 +1,92 @@
+{
+  "slug": "choquequirao-trek-5d",
+  "title": "Choquequirao Trek 5 days",
+  "place": "Cusco, Peru",
+  "generated": "2026-09-03",
+  "target": 6,
+  "count": 5,
+  "featured": {
+    "role": "featured",
+    "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/choquequirao-trek-5d/assets/ready/choquequirao-trek-5d-hero-choquequirao-5d-1.jpg",
+    "relative": "assets/ready/choquequirao-trek-5d-hero-choquequirao-5d-1.jpg",
+    "filename": "choquequirao-trek-5d-hero-choquequirao-5d-1.jpg",
+    "name": "Choquequirao Trek 5 days — hero",
+    "alt": "Choquequirao Trek 5 days — scenic view in Cusco, Peru | Peru Grand Travel",
+    "title": "Choquequirao Trek 5 days",
+    "bytes": 125700,
+    "width": 700,
+    "height": 500
+  },
+  "gallery": [
+    {
+      "role": "featured",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/choquequirao-trek-5d/assets/ready/choquequirao-trek-5d-hero-choquequirao-5d-1.jpg",
+      "relative": "assets/ready/choquequirao-trek-5d-hero-choquequirao-5d-1.jpg",
+      "filename": "choquequirao-trek-5d-hero-choquequirao-5d-1.jpg",
+      "name": "Choquequirao Trek 5 days — hero",
+      "alt": "Choquequirao Trek 5 days — scenic view in Cusco, Peru | Peru Grand Travel",
+      "title": "Choquequirao Trek 5 days",
+      "bytes": 125700,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/choquequirao-trek-5d/assets/ready/choquequirao-trek-5d-gallery-1-choquequirao-trekking.jpg",
+      "relative": "assets/ready/choquequirao-trek-5d-gallery-1-choquequirao-trekking.jpg",
+      "filename": "choquequirao-trek-5d-gallery-1-choquequirao-trekking.jpg",
+      "name": "Choquequirao Trek 5 days — choquequirao-trekking",
+      "alt": "choquequirao trekking on the Choquequirao Trek 5 days experience in Cusco, Peru",
+      "title": "Choquequirao Trek 5 days — photo 1",
+      "bytes": 69723,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/choquequirao-trek-5d/assets/ready/choquequirao-trek-5d-gallery-2-choquequirao-hike.jpg",
+      "relative": "assets/ready/choquequirao-trek-5d-gallery-2-choquequirao-hike.jpg",
+      "filename": "choquequirao-trek-5d-gallery-2-choquequirao-hike.jpg",
+      "name": "Choquequirao Trek 5 days — Choquequirao-Hike",
+      "alt": "Choquequirao Hike on the Choquequirao Trek 5 days experience in Cusco, Peru",
+      "title": "Choquequirao Trek 5 days — photo 2",
+      "bytes": 74329,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/choquequirao-trek-5d/assets/ready/choquequirao-trek-5d-gallery-3-choquequirao-5d-2.jpg",
+      "relative": "assets/ready/choquequirao-trek-5d-gallery-3-choquequirao-5d-2.jpg",
+      "filename": "choquequirao-trek-5d-gallery-3-choquequirao-5d-2.jpg",
+      "name": "Choquequirao Trek 5 days — choquequirao-5d-2",
+      "alt": "choquequirao 5d 2 on the Choquequirao Trek 5 days experience in Cusco, Peru",
+      "title": "Choquequirao Trek 5 days — photo 3",
+      "bytes": 74811,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/choquequirao-trek-5d/assets/ready/choquequirao-trek-5d-gallery-4-choquequirao-5d-3.jpg",
+      "relative": "assets/ready/choquequirao-trek-5d-gallery-4-choquequirao-5d-3.jpg",
+      "filename": "choquequirao-trek-5d-gallery-4-choquequirao-5d-3.jpg",
+      "name": "Choquequirao Trek 5 days — choquequirao-5d-3",
+      "alt": "choquequirao 5d 3 on the Choquequirao Trek 5 days experience in Cusco, Peru",
+      "title": "Choquequirao Trek 5 days — photo 4",
+      "bytes": 87726,
+      "width": 700,
+      "height": 500
+    }
+  ],
+  "drupal_fields": {
+    "featured": "field_anymerce_media",
+    "slider": "field_prod_slid_med",
+    "brochure": "field_prod_broch_med",
+    "media_entity": [
+      "name",
+      "alt",
+      "title"
+    ]
+  }
+}

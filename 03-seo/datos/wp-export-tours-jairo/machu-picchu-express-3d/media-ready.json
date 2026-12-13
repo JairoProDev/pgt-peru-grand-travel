@@ -1,0 +1,92 @@
+{
+  "slug": "machu-picchu-express-3d",
+  "title": "Machu Picchu Express 3D/2N",
+  "place": "Cusco, Peru",
+  "generated": "2026-09-03",
+  "target": 6,
+  "count": 5,
+  "featured": {
+    "role": "featured",
+    "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/machu-picchu-express-3d/assets/ready/machu-picchu-express-3d-hero-machu-picchu-tour-3d.jpg",
+    "relative": "assets/ready/machu-picchu-express-3d-hero-machu-picchu-tour-3d.jpg",
+    "filename": "machu-picchu-express-3d-hero-machu-picchu-tour-3d.jpg",
+    "name": "Machu Picchu Express 3D/2N — hero",
+    "alt": "Machu Picchu Express 3D/2N — scenic view in Cusco, Peru | Peru Grand Travel",
+    "title": "Machu Picchu Express 3D/2N",
+    "bytes": 235580,
+    "width": 1550,
+    "height": 700
+  },
+  "gallery": [
+    {
+      "role": "featured",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/machu-picchu-express-3d/assets/ready/machu-picchu-express-3d-hero-machu-picchu-tour-3d.jpg",
+      "relative": "assets/ready/machu-picchu-express-3d-hero-machu-picchu-tour-3d.jpg",
+      "filename": "machu-picchu-express-3d-hero-machu-picchu-tour-3d.jpg",
+      "name": "Machu Picchu Express 3D/2N — hero",
+      "alt": "Machu Picchu Express 3D/2N — scenic view in Cusco, Peru | Peru Grand Travel",
+      "title": "Machu Picchu Express 3D/2N",
+      "bytes": 235580,
+      "width": 1550,
+      "height": 700
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/machu-picchu-express-3d/assets/ready/machu-picchu-express-3d-gallery-1-machu-picchu-express.jpg",
+      "relative": "assets/ready/machu-picchu-express-3d-gallery-1-machu-picchu-express.jpg",
+      "filename": "machu-picchu-express-3d-gallery-1-machu-picchu-express.jpg",
+      "name": "Machu Picchu Express 3D/2N — machu-picchu-express",
+      "alt": "machu picchu express on the Machu Picchu Express 3D/2N experience in Cusco, Peru",
+      "title": "Machu Picchu Express 3D/2N — photo 1",
+      "bytes": 62870,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/machu-picchu-express-3d/assets/ready/machu-picchu-express-3d-gallery-2-machu-picchu-friends.jpg",
+      "relative": "assets/ready/machu-picchu-express-3d-gallery-2-machu-picchu-friends.jpg",
+      "filename": "machu-picchu-express-3d-gallery-2-machu-picchu-friends.jpg",
+      "name": "Machu Picchu Express 3D/2N — machu-picchu-friends",
+      "alt": "machu picchu friends on the Machu Picchu Express 3D/2N experience in Cusco, Peru",
+      "title": "Machu Picchu Express 3D/2N — photo 2",
+      "bytes": 53183,
+      "width": 500,
+      "height": 700
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/machu-picchu-express-3d/assets/ready/machu-picchu-express-3d-gallery-3-main-square-cusco-peru.jpg",
+      "relative": "assets/ready/machu-picchu-express-3d-gallery-3-main-square-cusco-peru.jpg",
+      "filename": "machu-picchu-express-3d-gallery-3-main-square-cusco-peru.jpg",
+      "name": "Machu Picchu Express 3D/2N — main-square-cusco-peru",
+      "alt": "main square cusco peru on the Machu Picchu Express 3D/2N experience in Cusco, Peru",
+      "title": "Machu Picchu Express 3D/2N — photo 3",
+      "bytes": 72221,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/machu-picchu-express-3d/assets/ready/machu-picchu-express-3d-gallery-4-sacsayhuaman.jpg",
+      "relative": "assets/ready/machu-picchu-express-3d-gallery-4-sacsayhuaman.jpg",
+      "filename": "machu-picchu-express-3d-gallery-4-sacsayhuaman.jpg",
+      "name": "Machu Picchu Express 3D/2N — sacsayhuaman",
+      "alt": "sacsayhuaman on the Machu Picchu Express 3D/2N experience in Cusco, Peru",
+      "title": "Machu Picchu Express 3D/2N — photo 4",
+      "bytes": 86022,
+      "width": 700,
+      "height": 500
+    }
+  ],
+  "drupal_fields": {
+    "featured": "field_anymerce_media",
+    "slider": "field_prod_slid_med",
+    "brochure": "field_prod_broch_med",
+    "media_entity": [
+      "name",
+      "alt",
+      "title"
+    ]
+  }
+}

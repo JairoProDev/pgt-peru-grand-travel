@@ -1,0 +1,115 @@
+{
+  "slug": "grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days",
+  "product_id": 72,
+  "title": "Grand Deluxe Cusco &#038; Machu Picchu by Casa Andina hotels 5 days",
+  "seo_title": "Private Machu Picchu Tour 5 Days with Casa Andina Hotels",
+  "meta_description": "Enjoy a 5-day private journey through Cusco, the Sacred Valley and Machu Picchu, staying at Casa Andina hotels with premium comfort.",
+  "keyword": "Casa Andina hotels",
+  "alias": "/tour/grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days",
+  "price_usd": "1264",
+  "sku": "grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days",
+  "description_file": "00-description.html",
+  "tabs": [
+    {
+      "label": "Overview",
+      "file": "01-tab-overview.ck.html"
+    },
+    {
+      "label": "Itinerary",
+      "file": "02-tab-itinerary.ck.html"
+    },
+    {
+      "label": "Included",
+      "file": "03-tab-included.ck.html"
+    },
+    {
+      "label": "Pricing",
+      "file": "04-tab-pricing.ck.html"
+    },
+    {
+      "label": "What to Bring",
+      "file": "05-tab-what-to-bring.ck.html"
+    }
+  ],
+  "tabs_styled": [
+    {
+      "label": "Overview",
+      "file": "01-tab-overview.html"
+    },
+    {
+      "label": "Itinerary",
+      "file": "02-tab-itinerary.html"
+    },
+    {
+      "label": "Included",
+      "file": "03-tab-included.html"
+    },
+    {
+      "label": "Pricing",
+      "file": "04-tab-pricing.html"
+    },
+    {
+      "label": "What to Bring",
+      "file": "05-tab-what-to-bring.html"
+    }
+  ],
+  "taxonomies": [
+    "Peru",
+    "Cusco",
+    "Machu Picchu",
+    "Luxury"
+  ],
+  "trip_details": [
+    {
+      "detail": "Duration",
+      "value": "5 Days / 4 Nights"
+    },
+    {
+      "detail": "Tour type",
+      "value": "Private Luxury"
+    },
+    {
+      "detail": "Best season",
+      "value": "Apr – Oct (dry season best)"
+    },
+    {
+      "detail": "Language",
+      "value": "English / Spanish"
+    }
+  ],
+  "meta_advanced": {
+    "geo_region": "PE-CUS",
+    "geo_placename": "Cusco, Peru",
+    "geo_position": "-13.5319;-71.9675",
+    "icbm": "-13.5319, -71.9675",
+    "canonical": "[anymerce_product:url]",
+    "robots": {
+      "index": true,
+      "follow": true,
+      "noindex": false,
+      "nofollow": false,
+      "noarchive": false,
+      "nosnippet": false,
+      "noimageindex": false,
+      "notranslate": false
+    },
+    "max_snippet": -1,
+    "max_video_preview": -1,
+    "max_image_preview": "large"
+  },
+  "gallery": [
+    "assets/casa-andina-premium-sacred-valley.webp",
+    "assets/machu-picchu-by-casa-andina-hotels-5-days.webp",
+    "assets/casa-andina-premium-cusco-1.webp",
+    "assets/casa-andina-premium-cusco-2-1.webp",
+    "assets/casa-andina-premium-cusco-2.webp",
+    "assets/casa-andina-premium-cusco-3.webp",
+    "assets/casa-andina-premium-cusco.webp",
+    "assets/casa-andina-premium-sacred-valley-2-1.webp",
+    "assets/casa-andina-premium-sacred-valley-2.webp",
+    "assets/casa-andina-premium-sacred-valley-3.webp"
+  ],
+  "master_version": "2026-09-03-v7-badges-ul",
+  "modelo_supplement": null,
+  "paste_mode": "ckeditor_native"
+}

@@ -1,0 +1,19 @@
+slug,title,readiness_score,drupal_status,product_id,price_usd,price_verified,gallery_urls,gallery_local,tabs_empty,has_modelo,modelo_folder,geo_placename,gaps,seo_title_ok,meta_desc_ok
+salkantay-trek-4-days,Salkantay SKY Trek 4 days,100,pendiente,,699,True,6,6,,True,CUSCO TREKS/4D Salkantay SKY Trek,"Cusco, Peru",,True,True
+maras-moray-and-the-salineras-full-day,"Tour of Maras, Moray &#038; Salineras from Cusco",100,pendiente,,60,True,7,7,,False,,"Cusco, Peru",,True,True
+qeswachaka-bridge-full-day,Inca Bridge of Q&#8217;eswachaka Full Day,100,pendiente,,90,True,5,5,what_to_bring,False,,"Cusco, Peru",,True,True
+sacred-valley-short-inca-trail-3d,Sacred Valley + Short Inca Trail 3 days,100,pendiente,,620,True,9,9,,True,CUSCO TREKS/3D Sacred Valley + Short Inca Trail,"Cusco, Peru",,True,True
+incredible-machu-picchu-2d,Incredible Machu Picchu 2D/1N,100,pendiente,,439,True,10,10,,True,2D Incredible Machu Picchu,"Cusco, Peru",,True,True
+the-classic-salkantay-trek-5d,Salkantay SKY Trek 5 days,100,pendiente,,731,True,6,6,,True,CUSCO TREKS/5D Salkantay SKY Trek,"Cusco, Peru",,True,True
+machu-picchu-moderate-4d,Machu Picchu Moderate 4D/3N,100,pendiente,,612,True,10,10,,True,4D Machu Picchu Moderate,"Cusco, Peru",,True,True
+humantay-lake-full-day,Humantay Lake Hike (Full Day),100,seo_ok,57,90,True,7,7,,False,,"Cusco, Peru",,True,True
+cusco-planetarium,Cusco Planetarium Experience,100,pendiente,,50,True,4,4,not_included;what_to_bring,False,,"Cusco, Peru",,True,True
+machu-picchu-challenge-8d,Machu Picchu Challenge 8D/7N,100,pendiente,,1009,True,10,10,,True,8D Machu Picchu Challenge,"Cusco, Peru",,True,True
+spectacular-cusco-7-days,Spectacular Cusco 7 days,100,pendiente,,886,True,10,10,,True,7D Spectacular Cusco,"Cusco, Peru",,True,True
+machu-picchu-express-3d,Machu Picchu Express 3D/2N,100,pendiente,,598,True,10,10,,True,3D Machu Picchu Express,"Cusco, Peru",,True,True
+tour-south-valley-cusco,Tour South Valley,100,pendiente,,60,True,4,4,,False,,"Cusco, Peru",,True,True
+wonder-of-peru-coast-andes-and-rainforest-13d,"Wonder of Peru Coast, Andes and Rainforest 13D/12N",100,pendiente,,2159,True,2,2,what_to_bring,True,"13D Wonder of Peru Coast, Andes and Rainforest","Puerto Maldonado, Amazon, Peru",,True,True
+choquequirao-trek-5d,Choquequirao Trek 5 days,100,pendiente,,620,True,6,6,,True,CUSCO TREKS/5D Choquequirao Trek,"Cusco, Peru",,True,True
+grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days,Grand Deluxe Cusco &#038; Machu Picchu by Casa Andina hotels 5 days,95,pendiente,,1264,True,10,10,,False,,"Cusco, Peru",no_modelo_drive,True,True
+grand-deluxe-cusco-machu-picchu-by-inkaterra-hotels-5-days,Grand Deluxe Cusco &#038; Machu Picchu by Inkaterra Hotels 5 days,95,pendiente,,1836,True,10,10,,False,,"Cusco, Peru",no_modelo_drive,True,True
+cusco-corpus-christi,Corpus Christi in Cusco 4 days,80,pendiente,,350,False,5,5,what_to_bring;pricing,False,,"Cusco, Peru",tab_empty:pricing;price_unverified;no_modelo_drive,True,True

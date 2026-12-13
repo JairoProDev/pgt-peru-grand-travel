@@ -8,11 +8,11 @@ Actualizado: 2026-09-01
 |------|-----------------|---------------|-----------|
 | **Inventario SEO (73 fichas)** | Sheet `PGT_URLs_keywords_canibalizacion` | `pgt/03-seo/datos/.../tours.csv` | — |
 | **Contenido público tours** | `pgt-web/src/content/tours/*.json` | Git | `/tour/{slug}/` |
-| **Precios ventas 2026** | Drive **atendimento@** → `TARIFARIO GENERAL 2026 PGT` / `OTAS reservas · Precios de productos` | Export CSV → `pgt/04-producto/datos/precios-otas/` | Tras `npm run precios:apply` |
-| **Paquetes modelo (Slides)** | Drive `PAQUETES MODELO 2026 - COTI`, `Unbranded 2026` | No descargar todo — export bajo demanda | Hubs + tours (copy manual o futuro CMS) |
+| **Precios ventas 2026** | Sheet **Precios de productos** (`1M51AgjUcE6Ubej-XmrUdemLJuOJyTImYRnbI8EdUoog`) — capa A parcial (10 filas PT, sep 2026) | Export CSV → `pgt/04-producto/datos/precios-otas/` | Tras mapeo slug + `npm run precios:apply` |
+| **Paquetes modelo (decks + cotizadores 2026)** | Drive `PAQUETES MODELO 2026 - COTI` | `datos/paquetes-modelo-2026/` (CEREBRO + CSVs + fichas + `raw/` local) | Ver `DRIVE-PAQUETES-MODELO.md` |
 | **Catálogo cruzado** | Script merge | `pgt/04-producto/datos/catalogo-maestro-*/` + `pgt-web/data/` | `/catalog/` (noindex, interno) |
 
-**No clonar Drive completo al repo.** Es ineficiente, se desactualiza en días y mezcla PII/contratos. El flujo óptimo es **export periódico CSV/JSON de las hojas clave** + scripts de merge.
+**No versionar binarios Drive en git** (`raw/` está gitignored). Sí versionar el cerebro extraído (CSV/JSON/MD). Capa B completa vive en `datos/paquetes-modelo-2026/` (snapshot 2026-09-02, vigencia 2026).
 
 ---
 
@@ -91,8 +91,8 @@ Vista interna: `https://pgt-web-theta.vercel.app/catalog/` (robots: noindex)
 |-----|------------|
 | Listado 73 productos SEO | ✅ Catálogo maestro |
 | Páginas tour en web | ✅ ~70 live JSON |
-| Precios alineados a tarifario ventas 2026 | ❌ **Pendiente export Drive** |
-| Decks Slides por paquete | ❌ Solo en Drive (no en web) |
+| Precios alineados a tarifario ventas 2026 | ⚠️ Cotizadores capa B extraídos; **no aplicar a web** hasta validar con Cristina/Ricardo (`datos/paquetes-modelo-2026/informes/PRECIOS-Y-FORMULA.md`) |
+| Decks Slides por paquete | ⚠️ Binarios en `datos/paquetes-modelo-2026/raw/` + extracción PPTX en curso |
 | Hubs 2026 (copy SEO) | ✅ Títulos/grid actualizados |
 
 **Próximo paso humano (5 min):** desde atendimento@, abrir `OTAS reservas` o `TARIFARIO GENERAL 2026`, exportar CSV, guardar en `precios-otas/`, avisar para correr merge + apply.

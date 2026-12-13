@@ -1,0 +1,258 @@
+{
+  "slug": "salkantay-trek-4-days",
+  "master_version": "2026-09-02-v4",
+  "generated": "2026-09-03",
+  "sources": {
+    "wp_url": "https://www.perugrandtravel.com/tour/salkantay-trek-4-days/",
+    "wp_rest": "https://www.perugrandtravel.com/wp-json/wp/v2/tour?slug=salkantay-trek-4-days",
+    "csv_jairo": "03-seo/datos/tours-jairo-2026-08-25.csv",
+    "tabs_dir": "03-seo/datos/wp-export-tours-jairo/salkantay-trek-4-days/drupal-paste",
+    "catalogo": true,
+    "modelo_drive": true
+  },
+  "drupal_status": "imported",
+  "product_id": 62,
+  "content": {
+    "product_title": "Salkantay SKY Trek 4 days",
+    "description_file": "drupal-paste/00-description.html",
+    "tabs_raw_status": {
+      "description": {
+        "file": "00-description.html",
+        "bytes": 790,
+        "ok": true,
+        "empty": false
+      },
+      "itinerary": {
+        "file": "01-tab-itinerary.html",
+        "bytes": 8009,
+        "ok": true,
+        "empty": false
+      },
+      "includes": {
+        "file": "02-tab-includes-all.html",
+        "bytes": 4349,
+        "ok": true,
+        "empty": false
+      },
+      "included_only": {
+        "file": "02a-included-only.html",
+        "bytes": 1646,
+        "ok": true,
+        "empty": false
+      },
+      "not_included": {
+        "file": "02b-not-included.html",
+        "bytes": 919,
+        "ok": true,
+        "empty": false
+      },
+      "what_to_bring": {
+        "file": "02c-what-to-bring.html",
+        "bytes": 1164,
+        "ok": true,
+        "empty": false
+      },
+      "pricing": {
+        "file": "03-tab-pricing.html",
+        "bytes": 5115,
+        "ok": true,
+        "empty": false
+      }
+    },
+    "tabs_master_order": [
+      "Overview",
+      "Itinerary",
+      "Included",
+      "Pricing",
+      "What to Bring"
+    ],
+    "itinerary_days_wp": [
+      "Day 1: Cusco - Mollepata - Challacancha - Soraypampa - Laguna Humantay - Sky Camp",
+      "Day 2: Soraypampa - Abra Salkantay - Huayracmachay - Chaullay - Collpapampa (Mountain Sky View)",
+      "Day 3: Collpapampa | La Playa - Hidroeléctrica - Aguas Calientes",
+      "Day 4: Machu Picchu – Cusco (2h30m  Tour)"
+    ]
+  },
+  "commerce": {
+    "price_usd": "699",
+    "price_source": "catalogo",
+    "price_verified": true,
+    "price_note": "",
+    "compare_at_usd": null,
+    "currency": "USD",
+    "sku": "salkantay-trek-4-days",
+    "price_display_note": "per person (double)",
+    "active": true
+  },
+  "classification": {
+    "taxonomies": [
+      "Peru",
+      "Cusco",
+      "Trek",
+      "Salkantay",
+      "Adventure"
+    ],
+    "trip_details": [
+      {
+        "detail": "Duration",
+        "value": "4 Days / 3 Nights"
+      },
+      {
+        "detail": "Difficulty",
+        "value": "Moderate"
+      },
+      {
+        "detail": "Max altitude",
+        "value": "~4,200 m / 13,780 ft"
+      },
+      {
+        "detail": "Tour type",
+        "value": "Shared Group Trek"
+      },
+      {
+        "detail": "Best season",
+        "value": "Apr – Oct (dry season best)"
+      },
+      {
+        "detail": "Language",
+        "value": "English / Spanish"
+      }
+    ],
+    "duration_days": 4,
+    "wp_category": "Alternative Inca Trail Treks",
+    "wp_style": "Trekking",
+    "wp_tags": "Salkantay Treks"
+  },
+  "media": {
+    "featured": {
+      "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/07/salkantay-trail-4d.webp",
+      "filename": "salkantay-trail-4d.webp",
+      "local_file": "assets/salkantay-trail-4d.webp",
+      "bytes": 293390,
+      "alt": "Salkantay Trail 4D — Salkantay SKY Trek 4 days | Peru Grand Travel",
+      "title": "Salkantay SKY Trek 4 days",
+      "role": "featured",
+      "relevance": 1000
+    },
+    "gallery": [
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/07/salkantay-trail-4d.webp",
+        "filename": "salkantay-trail-4d.webp",
+        "local_file": "assets/salkantay-trail-4d.webp",
+        "bytes": 293390,
+        "alt": "Salkantay Trail 4D — Salkantay SKY Trek 4 days | Peru Grand Travel",
+        "title": "Salkantay SKY Trek 4 days",
+        "role": "featured",
+        "relevance": 1000
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/07/salkantay-trek-4d.webp",
+        "filename": "salkantay-trek-4d.webp",
+        "local_file": "assets/salkantay-trek-4d.webp",
+        "bytes": 91206,
+        "alt": "Salkantay Trek 4D — Salkantay SKY Trek 4 days | Peru Grand Travel",
+        "title": "Salkantay Trek 4D — Salkantay SKY Trek 4 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/07/salkantay-trekking-4d.webp",
+        "filename": "salkantay-trekking-4d.webp",
+        "local_file": "assets/salkantay-trekking-4d.webp",
+        "bytes": 64900,
+        "alt": "Salkantay Trekking 4D — Salkantay SKY Trek 4 days | Peru Grand Travel",
+        "title": "Salkantay Trekking 4D — Salkantay SKY Trek 4 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/salkantay-soraypampa-5d-trek-700x500.webp",
+        "filename": "salkantay-soraypampa-5d-trek-700x500.webp",
+        "local_file": "assets/salkantay-soraypampa-5d-trek-700x500.webp",
+        "bytes": 83530,
+        "alt": "Salkantay Soraypampa 5D Trek 700X500 — Salkantay SKY Trek 4 days | Peru Grand Travel",
+        "title": "Salkantay Soraypampa 5D Trek 700X500 — Salkantay SKY Trek 4 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 130
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/07/salkantay-hike-4d.webp",
+        "filename": "salkantay-hike-4d.webp",
+        "local_file": "assets/salkantay-hike-4d.webp",
+        "bytes": 79580,
+        "alt": "Salkantay Hike 4D — Salkantay SKY Trek 4 days | Peru Grand Travel",
+        "title": "Salkantay Hike 4D — Salkantay SKY Trek 4 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 90
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/07/salkantay-hikes-4d.webp",
+        "filename": "salkantay-hikes-4d.webp",
+        "local_file": "assets/salkantay-hikes-4d.webp",
+        "bytes": 84114,
+        "alt": "Salkantay Hikes 4D — Salkantay SKY Trek 4 days | Peru Grand Travel",
+        "title": "Salkantay Hikes 4D — Salkantay SKY Trek 4 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 90
+      }
+    ],
+    "gallery_count": 6,
+    "local_count": 6
+  },
+  "meta": {
+    "basic": {
+      "title": "4-Day Salkantay Sky Camp Trek to Machu Picchu",
+      "description": "Experience the Salkantay Trek to Machu Picchu in 4 days with Sky Camp lodging and spectacular mountain landscapes.",
+      "abstract": "Experience the Salkantay Trek to Machu Picchu in 4 days with Sky Camp lodging and spectacular mountain landscapes.",
+      "keywords": "Salkantay Trek 4 days"
+    },
+    "advanced": {
+      "geo_region": "PE-CUS",
+      "geo_placename": "Cusco, Peru",
+      "geo_position": "-13.5319;-71.9675",
+      "icbm": "-13.5319, -71.9675",
+      "canonical": "[anymerce_product:url]",
+      "robots": {
+        "index": true,
+        "follow": true,
+        "noindex": false,
+        "nofollow": false,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      },
+      "max_snippet": -1,
+      "max_video_preview": -1,
+      "max_image_preview": "large"
+    }
+  },
+  "path": {
+    "alias": "/tour/salkantay-trek-4-days",
+    "pathauto": false
+  },
+  "authoring": {
+    "by": "Jairo Saul",
+    "uid": 6,
+    "on": "2026-09-03"
+  },
+  "modelo": {
+    "has_modelo": true,
+    "canonical_key": "4d-treks-4d-salkantay-trek",
+    "folder_en": "CUSCO TREKS/4D Salkantay SKY Trek",
+    "langs": "en",
+    "web_price_from": "699",
+    "on_web": "yes",
+    "price_categories": [],
+    "itinerary_titles": []
+  },
+  "gsc": {
+    "clics": "1",
+    "impresiones": "3,259",
+    "posicion": "51.46"
+  },
+  "readiness": {
+    "score": 100,
+    "gaps": []
+  }
+}

@@ -24,7 +24,7 @@ Guía beta EN (paso a paso): `../pgt-web/docs/GUIA-VIVA-BETA-NEXT.md`
 | [x] | N4c | Confirmar en Tiempo real desde `next.` | Flujo EN recibe el evento | `whatsapp_click: 1` en Resumen tiempo real 3 sep |
 | [ ] | N3 | **QA manual** en https://next.perugrandtravel.com | Confiar ante Clever | Tabla FASE 1 en `PASOS-SOLO-JAIRO.md` |
 | [ ] | N5 | Ticket Banahosting (opcional) load 47–58 | cPanel 500 | Error ID `381fb3f66720c` |
-| [ ] | N6 | Presentación 4 sep / plan SEO Clever | Capas SEO + next. + scorecard | `PRESENTACION-4SEP-*.md` + `GUIA-VIVA-BETA-NEXT.md` |
+| [x] | N6 | Presentación 4 sep / plan SEO Clever | Capas SEO + next. + scorecard | `PRESENTACION-4SEP-DEMO-LIVE.md` + canvas `presentacion-4sep-demo` |
 | [ ] | N7 | WhatsApp pacto ~25 sep | Congelar S/ 5.000 | captura (no Git) |
 
 ---

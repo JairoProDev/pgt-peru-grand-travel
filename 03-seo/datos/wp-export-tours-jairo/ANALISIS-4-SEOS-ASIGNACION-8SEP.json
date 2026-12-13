@@ -1,0 +1,728 @@
+{
+  "assignment_method": "Cuartiles por clics GSC 16m (sheet 25 ago). Areli #1-18, Lizet #19-36, Jairo #37-54, Ricardo #55-73.",
+  "families": {
+    "Lima + Sacred Land circuits": {
+      "urls": [
+        {
+          "owner": "Areli",
+          "rank": 1,
+          "slug": "colonial-lima-huacachina-and-sacred-land-of-the-incas-9-days",
+          "clicks": 33.0
+        },
+        {
+          "owner": "Lizet",
+          "rank": 36,
+          "slug": "colonial-lima-and-sacred-land-of-the-incas-7d",
+          "clicks": 1.0
+        }
+      ],
+      "owners": [
+        "Areli",
+        "Lizet"
+      ],
+      "bbdd_paq": 338.0
+    },
+    "Romance / Wedding": {
+      "urls": [
+        {
+          "owner": "Areli",
+          "rank": 2,
+          "slug": "andean-wedding-full-day",
+          "clicks": 24.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 68,
+          "slug": "peru-private-romance-copy",
+          "clicks": 0.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 69,
+          "slug": "peru-private-romance",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Areli",
+        "Ricardo"
+      ],
+      "bbdd_paq": 2.0
+    },
+    "Deluxe / Luxury hotels": {
+      "urls": [
+        {
+          "owner": "Areli",
+          "rank": 3,
+          "slug": "peru-grand-deluxe-by-belmond-andean-explorer-10-days",
+          "clicks": 23.0
+        },
+        {
+          "owner": "Areli",
+          "rank": 7,
+          "slug": "grand-deluxe-cusco-machu-picchu-by-luxury-collection-hotels-5-days",
+          "clicks": 8.0
+        },
+        {
+          "owner": "Areli",
+          "rank": 12,
+          "slug": "peru-grand-deluxe-lima-cusco-machu-picchu-7days",
+          "clicks": 6.0
+        },
+        {
+          "owner": "Lizet",
+          "rank": 22,
+          "slug": "grand-deluxe-cusco-machu-picchu-by-belmond-5-days",
+          "clicks": 3.0
+        },
+        {
+          "owner": "Jairo",
+          "rank": 47,
+          "slug": "grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days",
+          "clicks": 1.0
+        },
+        {
+          "owner": "Jairo",
+          "rank": 54,
+          "slug": "grand-deluxe-cusco-machu-picchu-by-inkaterra-hotels-5-days",
+          "clicks": 1.0
+        }
+      ],
+      "owners": [
+        "Areli",
+        "Jairo",
+        "Lizet"
+      ],
+      "bbdd_paq": 13.0
+    },
+    "Adventure day (rafting/zipline/condor/waqra/bike)": {
+      "urls": [
+        {
+          "owner": "Areli",
+          "rank": 4,
+          "slug": "condor-canyon-cusco-full-day",
+          "clicks": 19.0
+        },
+        {
+          "owner": "Areli",
+          "rank": 10,
+          "slug": "dome-piuray-lagoon",
+          "clicks": 7.0
+        },
+        {
+          "owner": "Lizet",
+          "rank": 33,
+          "slug": "cusco-rafting-and-zipline",
+          "clicks": 2.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 63,
+          "slug": "tour-waqrapukara-cusco",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Areli",
+        "Lizet",
+        "Ricardo"
+      ],
+      "bbdd_paq": 0
+    },
+    "Salkantay": {
+      "urls": [
+        {
+          "owner": "Areli",
+          "rank": 5,
+          "slug": "trek-humantay-salkantay-2d",
+          "clicks": 12.0
+        },
+        {
+          "owner": "Jairo",
+          "rank": 37,
+          "slug": "salkantay-trek-4-days",
+          "clicks": 1.0
+        },
+        {
+          "owner": "Jairo",
+          "rank": 42,
+          "slug": "the-classic-salkantay-trek-5d",
+          "clicks": 1.0
+        }
+      ],
+      "owners": [
+        "Areli",
+        "Jairo"
+      ],
+      "bbdd_paq": 17.0
+    },
+    "Short Inca Trail": {
+      "urls": [
+        {
+          "owner": "Areli",
+          "rank": 6,
+          "slug": "short-inca-trail-with-amazon-rainforest-8d",
+          "clicks": 9.0
+        },
+        {
+          "owner": "Areli",
+          "rank": 18,
+          "slug": "short-inca-trail-2d",
+          "clicks": 3.0
+        },
+        {
+          "owner": "Jairo",
+          "rank": 40,
+          "slug": "sacred-valley-short-inca-trail-3d",
+          "clicks": 1.0
+        }
+      ],
+      "owners": [
+        "Areli",
+        "Jairo"
+      ],
+      "bbdd_paq": 12.0
+    },
+    "Huaraz / Hidden Treasures": {
+      "urls": [
+        {
+          "owner": "Areli",
+          "rank": 8,
+          "slug": "hidden-treasures-huaraz-17d",
+          "clicks": 8.0
+        }
+      ],
+      "owners": [
+        "Areli"
+      ],
+      "bbdd_paq": 15.0
+    },
+    "Rainbow / Colorida / Palccoyo": {
+      "urls": [
+        {
+          "owner": "Areli",
+          "rank": 9,
+          "slug": "atv-rainbow-mountain",
+          "clicks": 7.0
+        },
+        {
+          "owner": "Areli",
+          "rank": 16,
+          "slug": "rainbow-mountain-full-day",
+          "clicks": 4.0
+        },
+        {
+          "owner": "Lizet",
+          "rank": 19,
+          "slug": "palccoyo-rainbow-mountain-full-day",
+          "clicks": 3.0
+        }
+      ],
+      "owners": [
+        "Areli",
+        "Lizet"
+      ],
+      "bbdd_paq": 60.0
+    },
+    "MP Experience / Picnic / Unforgettable": {
+      "urls": [
+        {
+          "owner": "Areli",
+          "rank": 11,
+          "slug": "machu-picchu-experience-picnic-with-llamas-7d",
+          "clicks": 7.0
+        },
+        {
+          "owner": "Areli",
+          "rank": 17,
+          "slug": "unforgettable-machu-picchu-8d",
+          "clicks": 4.0
+        },
+        {
+          "owner": "Lizet",
+          "rank": 27,
+          "slug": "incredible-experience-machu-picchu-7d",
+          "clicks": 2.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 67,
+          "slug": "incredible-experience-machu-picchu-7-days",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Areli",
+        "Lizet",
+        "Ricardo"
+      ],
+      "bbdd_paq": 0
+    },
+    "Ausangate": {
+      "urls": [
+        {
+          "owner": "Areli",
+          "rank": 13,
+          "slug": "ausangate-7-lakes-day-trip",
+          "clicks": 6.0
+        }
+      ],
+      "owners": [
+        "Areli"
+      ],
+      "bbdd_paq": 0
+    },
+    "Inca Trail clássico": {
+      "urls": [
+        {
+          "owner": "Areli",
+          "rank": 14,
+          "slug": "classic-inca-trail-4d",
+          "clicks": 5.0
+        },
+        {
+          "owner": "Lizet",
+          "rank": 30,
+          "slug": "classic-inca-trail-7-days",
+          "clicks": 2.0
+        }
+      ],
+      "owners": [
+        "Areli",
+        "Lizet"
+      ],
+      "bbdd_paq": 42.0
+    },
+    "MP Full Day": {
+      "urls": [
+        {
+          "owner": "Areli",
+          "rank": 15,
+          "slug": "machu-picchu-full-day",
+          "clicks": 4.0
+        }
+      ],
+      "owners": [
+        "Areli"
+      ],
+      "bbdd_paq": 120.0
+    },
+    "Humantay": {
+      "urls": [
+        {
+          "owner": "Lizet",
+          "rank": 20,
+          "slug": "machu-picchu-humantay-lake-6d",
+          "clicks": 3.0
+        },
+        {
+          "owner": "Jairo",
+          "rank": 45,
+          "slug": "humantay-lake-full-day",
+          "clicks": 1.0
+        }
+      ],
+      "owners": [
+        "Jairo",
+        "Lizet"
+      ],
+      "bbdd_paq": 105.0
+    },
+    "Amazon": {
+      "urls": [
+        {
+          "owner": "Lizet",
+          "rank": 21,
+          "slug": "amazon-rainforest-4d",
+          "clicks": 3.0
+        },
+        {
+          "owner": "Lizet",
+          "rank": 32,
+          "slug": "peru-amazon-rainforest-9d",
+          "clicks": 2.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 65,
+          "slug": "amazon-rainforest-express-3d",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Lizet",
+        "Ricardo"
+      ],
+      "bbdd_paq": 69.0
+    },
+    "Maras / Moray / Salineras": {
+      "urls": [
+        {
+          "owner": "Lizet",
+          "rank": 23,
+          "slug": "maras-moray-and-salineras-atv-tour",
+          "clicks": 3.0
+        },
+        {
+          "owner": "Jairo",
+          "rank": 38,
+          "slug": "maras-moray-and-the-salineras-full-day",
+          "clicks": 1.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 73,
+          "slug": "tour-by-bike-maras-moray-and-salineras",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Jairo",
+        "Lizet",
+        "Ricardo"
+      ],
+      "bbdd_paq": 13.0
+    },
+    "Challenge / Desafío MP": {
+      "urls": [
+        {
+          "owner": "Lizet",
+          "rank": 24,
+          "slug": "challenge-of-the-incas-15d",
+          "clicks": 3.0
+        },
+        {
+          "owner": "Jairo",
+          "rank": 48,
+          "slug": "machu-picchu-challenge-8d",
+          "clicks": 1.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 56,
+          "slug": "machu-picchu-extreme-challenge",
+          "clicks": 1.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 61,
+          "slug": "fascinating-adventure-challenge-in-the-andes-11-days",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Jairo",
+        "Lizet",
+        "Ricardo"
+      ],
+      "bbdd_paq": 626.0
+    },
+    "Corpus / Holy Week / Inti Raymi seasonal": {
+      "urls": [
+        {
+          "owner": "Lizet",
+          "rank": 25,
+          "slug": "inti-raymi-full-day",
+          "clicks": 3.0
+        },
+        {
+          "owner": "Jairo",
+          "rank": 43,
+          "slug": "cusco-corpus-christi",
+          "clicks": 1.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 62,
+          "slug": "holy-week-in-cusco",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Jairo",
+        "Lizet",
+        "Ricardo"
+      ],
+      "bbdd_paq": 3.0
+    },
+    "Peru Espectacular / Wonder long": {
+      "urls": [
+        {
+          "owner": "Lizet",
+          "rank": 26,
+          "slug": "spectacular-peru-10d",
+          "clicks": 2.0
+        },
+        {
+          "owner": "Lizet",
+          "rank": 29,
+          "slug": "origins-and-mysteries-of-the-andes-16d",
+          "clicks": 2.0
+        },
+        {
+          "owner": "Lizet",
+          "rank": 34,
+          "slug": "wonderful-peru-12-days",
+          "clicks": 2.0
+        },
+        {
+          "owner": "Jairo",
+          "rank": 52,
+          "slug": "wonder-of-peru-coast-andes-and-rainforest-13d",
+          "clicks": 1.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 57,
+          "slug": "gastronomic-and-historic-peru-10d",
+          "clicks": 0.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 59,
+          "slug": "origins-of-the-incas-10d",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Jairo",
+        "Lizet",
+        "Ricardo"
+      ],
+      "bbdd_paq": 49.0
+    },
+    "Inca Encounters": {
+      "urls": [
+        {
+          "owner": "Lizet",
+          "rank": 28,
+          "slug": "inca-encounters-8d",
+          "clicks": 2.0
+        }
+      ],
+      "owners": [
+        "Lizet"
+      ],
+      "bbdd_paq": 20.0
+    },
+    "Lares": {
+      "urls": [
+        {
+          "owner": "Lizet",
+          "rank": 31,
+          "slug": "lares-trek-4d",
+          "clicks": 2.0
+        }
+      ],
+      "owners": [
+        "Lizet"
+      ],
+      "bbdd_paq": 0
+    },
+    "City Tour Cusco": {
+      "urls": [
+        {
+          "owner": "Lizet",
+          "rank": 35,
+          "slug": "city-tour-in-cusco",
+          "clicks": 2.0
+        }
+      ],
+      "owners": [
+        "Lizet"
+      ],
+      "bbdd_paq": 4.0
+    },
+    "Qeswachaka": {
+      "urls": [
+        {
+          "owner": "Jairo",
+          "rank": 39,
+          "slug": "qeswachaka-bridge-full-day",
+          "clicks": 1.0
+        }
+      ],
+      "owners": [
+        "Jairo"
+      ],
+      "bbdd_paq": 0
+    },
+    "MP short 2-4D (Incredible/Express/Moderate)": {
+      "urls": [
+        {
+          "owner": "Jairo",
+          "rank": 41,
+          "slug": "incredible-machu-picchu-2d",
+          "clicks": 1.0
+        },
+        {
+          "owner": "Jairo",
+          "rank": 44,
+          "slug": "machu-picchu-moderate-4d",
+          "clicks": 1.0
+        },
+        {
+          "owner": "Jairo",
+          "rank": 50,
+          "slug": "machu-picchu-express-3d",
+          "clicks": 1.0
+        }
+      ],
+      "owners": [
+        "Jairo"
+      ],
+      "bbdd_paq": 113.0
+    },
+    "Planetarium": {
+      "urls": [
+        {
+          "owner": "Jairo",
+          "rank": 46,
+          "slug": "cusco-planetarium",
+          "clicks": 1.0
+        }
+      ],
+      "owners": [
+        "Jairo"
+      ],
+      "bbdd_paq": 0
+    },
+    "Cusco Espectacular / Spectacular Cusco": {
+      "urls": [
+        {
+          "owner": "Jairo",
+          "rank": 49,
+          "slug": "spectacular-cusco-7-days",
+          "clicks": 1.0
+        }
+      ],
+      "owners": [
+        "Jairo"
+      ],
+      "bbdd_paq": 23.0
+    },
+    "South Valley / Tipon": {
+      "urls": [
+        {
+          "owner": "Jairo",
+          "rank": 51,
+          "slug": "tour-south-valley-cusco",
+          "clicks": 1.0
+        }
+      ],
+      "owners": [
+        "Jairo"
+      ],
+      "bbdd_paq": 0
+    },
+    "Choquequirao": {
+      "urls": [
+        {
+          "owner": "Jairo",
+          "rank": 53,
+          "slug": "choquequirao-trek-5d",
+          "clicks": 1.0
+        }
+      ],
+      "owners": [
+        "Jairo"
+      ],
+      "bbdd_paq": 0
+    },
+    "Sacred Valley day": {
+      "urls": [
+        {
+          "owner": "Ricardo",
+          "rank": 55,
+          "slug": "super-sacred-valley-tour",
+          "clicks": 1.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 70,
+          "slug": "sacred-valley-machu-picchu-2d",
+          "clicks": 0.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 72,
+          "slug": "sacred-valley-of-the-incas-tour",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Ricardo"
+      ],
+      "bbdd_paq": 54.0
+    },
+    "MP Classic 5D": {
+      "urls": [
+        {
+          "owner": "Ricardo",
+          "rank": 58,
+          "slug": "classic-machu-picchu-5d",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Ricardo"
+      ],
+      "bbdd_paq": 135.0
+    },
+    "Inca Jungle": {
+      "urls": [
+        {
+          "owner": "Ricardo",
+          "rank": 60,
+          "slug": "inca-jungle-trek-4d",
+          "clicks": 0.0
+        },
+        {
+          "owner": "Ricardo",
+          "rank": 64,
+          "slug": "inca-jungle-combined-7d",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Ricardo"
+      ],
+      "bbdd_paq": 0
+    },
+    "Ballestas / Huacachina FD": {
+      "urls": [
+        {
+          "owner": "Ricardo",
+          "rank": 66,
+          "slug": "ballestas-huacachina-islands-full-day",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Ricardo"
+      ],
+      "bbdd_paq": 4.0
+    },
+    "Moche / North": {
+      "urls": [
+        {
+          "owner": "Ricardo",
+          "rank": 71,
+          "slug": "moche-route-chiclayo-and-trujillo-5d",
+          "clicks": 0.0
+        }
+      ],
+      "owners": [
+        "Ricardo"
+      ],
+      "bbdd_paq": 0
+    }
+  },
+  "owner_proxy_paq": {
+    "Areli": 385.83333333333326,
+    "Lizet": 521.0,
+    "Ricardo": 552.0,
+    "Jairo": 378.1666666666667
+  },
+  "bbdd_total": 2447.0
+}
