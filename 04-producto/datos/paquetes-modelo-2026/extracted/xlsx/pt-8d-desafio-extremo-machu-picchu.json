@@ -1,0 +1,2978 @@
+{
+  "source": "PROGRAMAS EN PORTUGES/8D Desafío Extremo Machu Picchu/8d Desafio Extremo Machu Picchu.xlsx",
+  "lang": "pt",
+  "sheets": [
+    {
+      "name": "SUPER ECONÓMICO",
+      "days": [
+        {
+          "day": 1,
+          "title": "Chegada em Cusco e Traslado",
+          "row": 3
+        },
+        {
+          "day": 3,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes GRUPO",
+          "row": 7
+        },
+        {
+          "day": 4,
+          "title": "Visita guiada em Machu Picchu | COMPARTIDO",
+          "row": 12
+        },
+        {
+          "day": 5,
+          "title": "PASSEIO JANGADA DE TOTORA  grupo",
+          "row": 19
+        },
+        {
+          "day": 5,
+          "title": "Trilha Laguna Humantay em GRUPO",
+          "row": 22
+        },
+        {
+          "day": 6,
+          "title": "Tour Maras Moray e Salineiras | com Box Lunche GRUPO",
+          "row": 25
+        },
+        {
+          "day": 7,
+          "title": "Trilha Montanha Colorida cuatrimoto- GRUPO",
+          "row": 28
+        },
+        {
+          "day": 8,
+          "title": "Traslado do hotel – Aeroporto de Cusco | Serviço privado",
+          "row": 31
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Cusco",
+          "hotel": "KORI K"
+        },
+        {
+          "day": 3,
+          "ciudad": "Aguas Calientes",
+          "hotel": "ALEGRIA"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 5,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 5,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 7,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        }
+      ],
+      "line_count": 24,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "AUTO- RONY",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "TRANSFER",
+          "detalle": "Asistencia",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 5.0,
+          "double_pax": null,
+          "double_grp": 5.0,
+          "triple_pax": null,
+          "triple_grp": 5.0
+        },
+        {
+          "row": 6,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "KORI K",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 8,
+          "day": 3,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "VIVA",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 3,
+          "tipo": "",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 10,
+          "day": 3,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "INCARAIL",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 11,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "ALEGRIA",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 13,
+          "day": 4,
+          "tipo": "TRANSP",
+          "detalle": "onibus aguas calientes - Mapi",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 14,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "Guiado Machu Picchu Privado",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 15,
+          "day": 4,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - WANCHAQ -BIMODAL",
+          "ciudad": "Cusco",
+          "proveedor": "INCARAIL",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 16,
+          "day": 4,
+          "tipo": "TRANSP",
+          "detalle": "CUSCO - Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "AUTO- RONY",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 17,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 18,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 20,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "PASSEIO JANGADA DE TOTORA",
+          "ciudad": "Cusco",
+          "proveedor": "Balsas Piuray",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 21,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Laguna Humantay + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "PERU NATURE",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 24,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "Tour Maras Moray e Salineiras + Iingressos",
+          "ciudad": "Cusco",
+          "proveedor": "VIVA",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 27,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 29,
+          "day": 7,
+          "tipo": "TOUR",
+          "detalle": "Montanha Colorida + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "PERU NATURE",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 30,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 32,
+          "day": 8,
+          "tipo": "TRANSP",
+          "detalle": "Transfer Hotel-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "AUTO- RONY",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 33,
+          "day": 8,
+          "tipo": "TRANSFER",
+          "detalle": "Asistencia",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 5.0,
+          "double_pax": null,
+          "double_grp": 5.0,
+          "triple_pax": null,
+          "triple_grp": 5.0
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 778.0,
+        "double": 842.0,
+        "triple": 930.0
+      },
+      "precio_final_cached": {
+        "single": 1051.0,
+        "double": 847.0,
+        "triple": 790.0,
+        "source": "row 43"
+      },
+      "precio_recalc_25_8": {
+        "single": 1051,
+        "double": 847,
+        "triple": 790,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    },
+    {
+      "name": "ECONÓMICO",
+      "days": [
+        {
+          "day": 1,
+          "title": "Chegada em Cusco e Traslado",
+          "row": 3
+        },
+        {
+          "day": 2,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes GRUPO",
+          "row": 6
+        },
+        {
+          "day": 3,
+          "title": "Visita guiada em Machu Picchu",
+          "row": 11
+        },
+        {
+          "day": 4,
+          "title": "Ausangate 7 lagoas",
+          "row": 18
+        },
+        {
+          "day": 5,
+          "title": "Montanha Colorida Quadriciclo",
+          "row": 21
+        },
+        {
+          "day": 6,
+          "title": "Tour Maras Moray e Salineiras | com  GRUPO",
+          "row": 24
+        },
+        {
+          "day": 7,
+          "title": "Laguna Humantay + Ingressos  e Alimentação",
+          "row": 27
+        },
+        {
+          "day": 8,
+          "title": "Traslado do hotel – Aeroporto de Cusco | Serviço privado",
+          "row": 30
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Cusco",
+          "hotel": "SACHA"
+        },
+        {
+          "day": 2,
+          "ciudad": "Aguas Calientes",
+          "hotel": "SACRED STONE"
+        },
+        {
+          "day": 3,
+          "ciudad": "Cusco",
+          "hotel": "SACHA"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "SACHA"
+        },
+        {
+          "day": 5,
+          "ciudad": "Cusco",
+          "hotel": "SACHA"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "SACHA"
+        },
+        {
+          "day": 7,
+          "ciudad": "Cusco",
+          "hotel": "SACHA"
+        }
+      ],
+      "line_count": 22,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "SACHA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 7,
+          "day": 2,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "PSC",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "INCARAIL",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 10,
+          "day": 2,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "SACRED STONE",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 12,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "onibus aguas calientes - Mapi",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 13,
+          "day": 3,
+          "tipo": "TOUR",
+          "detalle": "Guiado Machu Picchu ROYAL CLASS",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "WILDER",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 14,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - WANCHAQ -BIMODAL",
+          "ciudad": "Cusco",
+          "proveedor": "INCARAIL",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 15,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "CUSCO - Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 16,
+          "day": 3,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 17,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "SACHA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "7 lagoas",
+          "ciudad": "Cusco",
+          "proveedor": "Hikers",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 20,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "SACHA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 22,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "montanha colorida",
+          "ciudad": "Cusco",
+          "proveedor": "HIKERS",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "SACHA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 25,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "Tour Maras Moray e Salineiras + Iingressos",
+          "ciudad": "Cusco",
+          "proveedor": "PSC",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "SACHA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 28,
+          "day": 7,
+          "tipo": "TOUR",
+          "detalle": "Laguna Humantay + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 29,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "SACHA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 31,
+          "day": 8,
+          "tipo": "TRANSP",
+          "detalle": "Transfer Hotel-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 768.0,
+        "double": 832.0,
+        "triple": 920.0
+      },
+      "precio_final_cached": {
+        "single": 1037.0,
+        "double": 840.0,
+        "triple": 785.0,
+        "source": "row 41"
+      },
+      "precio_recalc_25_8": {
+        "single": 1037,
+        "double": 840,
+        "triple": 785,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    },
+    {
+      "name": "TURÍSTICO",
+      "days": [
+        {
+          "day": 1,
+          "title": "Chegada em Cusco e Traslado",
+          "row": 3
+        },
+        {
+          "day": 2,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes GRUPO",
+          "row": 6
+        },
+        {
+          "day": 3,
+          "title": "Visita guiada em Machu Picchu | GUIADO ROYAL CLASS",
+          "row": 11
+        },
+        {
+          "day": 4,
+          "title": "Ausangate 7 lagoas",
+          "row": 18
+        },
+        {
+          "day": 5,
+          "title": "Trilha Laguna Humantay em GRUPO",
+          "row": 21
+        },
+        {
+          "day": 6,
+          "title": "Tour Maras Moray e Salineiras | com  GRUPO",
+          "row": 24
+        },
+        {
+          "day": 7,
+          "title": "Trilha Montanha Colorida CUATRIMOTO - GRUPO",
+          "row": 27
+        },
+        {
+          "day": 8,
+          "title": "Traslado do hotel – Aeroporto de Cusco | Serviço privado",
+          "row": 30
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Cusco",
+          "hotel": "RUINAS"
+        },
+        {
+          "day": 2,
+          "ciudad": "Aguas Calientes",
+          "hotel": "FERRE MAPI"
+        },
+        {
+          "day": 3,
+          "ciudad": "Cusco",
+          "hotel": "RUINAS"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "RUINAS"
+        },
+        {
+          "day": 5,
+          "ciudad": "Cusco",
+          "hotel": "RUINAS"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "RUINAS"
+        },
+        {
+          "day": 7,
+          "ciudad": "Cusco",
+          "hotel": "RUINAS"
+        }
+      ],
+      "line_count": 22,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "RUINAS",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 7,
+          "day": 2,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "PSC",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "INCARAIL",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 10,
+          "day": 2,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "FERRE MAPI",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 12,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "onibus aguas calientes - Mapi",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 13,
+          "day": 3,
+          "tipo": "TOUR",
+          "detalle": "Guiado Machu Picchu ROYAL CLASS",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "WILDER",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 14,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - WANCHAQ -BIMODAL",
+          "ciudad": "Cusco",
+          "proveedor": "INCARAIL",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 15,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "CUSCO - Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 16,
+          "day": 3,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 17,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "RUINAS",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "7 lagoas",
+          "ciudad": "Cusco",
+          "proveedor": "Hikers",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 20,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "RUINAS",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 22,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Laguna Humantay + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "HIKERS",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "RUINAS",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 25,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "Tour Maras Moray e Salineiras + Iingressos",
+          "ciudad": "Cusco",
+          "proveedor": "PSC",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "RUINAS",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 28,
+          "day": 7,
+          "tipo": "TOUR",
+          "detalle": "Montanha Colorida + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "HIKERS",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 29,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "RUINAS",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 31,
+          "day": 8,
+          "tipo": "TRANSP",
+          "detalle": "Transfer Hotel-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 768.0,
+        "double": 832.0,
+        "triple": 920.0
+      },
+      "precio_final_cached": {
+        "single": 1037.0,
+        "double": 840.0,
+        "triple": 785.0,
+        "source": "row 41"
+      },
+      "precio_recalc_25_8": {
+        "single": 1037,
+        "double": 840,
+        "triple": 785,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    },
+    {
+      "name": "PRIMERA",
+      "days": [
+        {
+          "day": 1,
+          "title": "Chegada em Cusco e Traslado",
+          "row": 3
+        },
+        {
+          "day": 2,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes GRUPO",
+          "row": 6
+        },
+        {
+          "day": 3,
+          "title": "Visita guiada em Machu Picchu | GUIADO ROYAL CLASS",
+          "row": 11
+        },
+        {
+          "day": 4,
+          "title": "Ausangate 7 lagoas",
+          "row": 18
+        },
+        {
+          "day": 5,
+          "title": "Trilha Laguna Humantay em GRUPO",
+          "row": 21
+        },
+        {
+          "day": 6,
+          "title": "Tour Maras Moray e Salineiras | com  GRUPO",
+          "row": 24
+        },
+        {
+          "day": 7,
+          "title": "Trilha Montanha Colorida CUATRIMOTO - GRUPO",
+          "row": 27
+        },
+        {
+          "day": 8,
+          "title": "Traslado do hotel – Aeroporto de Cusco | Serviço privado",
+          "row": 30
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Cusco",
+          "hotel": "JOSE ANTONIO"
+        },
+        {
+          "day": 2,
+          "ciudad": "Aguas Calientes",
+          "hotel": "TIERRA VIVA  MACHUPICCH"
+        },
+        {
+          "day": 3,
+          "ciudad": "Cusco",
+          "hotel": "JOSE ANTONIO"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "JOSE ANTONIO"
+        },
+        {
+          "day": 5,
+          "ciudad": "Cusco",
+          "hotel": "JOSE ANTONIO"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "JOSE ANTONIO"
+        },
+        {
+          "day": 7,
+          "ciudad": "Cusco",
+          "hotel": "JOSE ANTONIO"
+        }
+      ],
+      "line_count": 22,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "JOSE ANTONIO",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 7,
+          "day": 2,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "PSC",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "ENTRADAS",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "INCARAIL",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 10,
+          "day": 2,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "TIERRA VIVA  MACHUPICCH",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 12,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "onibus aguas calientes - Mapi",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 13,
+          "day": 3,
+          "tipo": "TOUR",
+          "detalle": "Guiado Machu Picchu ROYAL CLASS",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "WILDER",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 14,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - WANCHAQ -BIMODAL",
+          "ciudad": "Cusco",
+          "proveedor": "VISTADOME",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 15,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Ollanta -Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 16,
+          "day": 3,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 17,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "JOSE ANTONIO",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "7 lagoas",
+          "ciudad": "Cusco",
+          "proveedor": "Hikers",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 20,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "JOSE ANTONIO",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 22,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Laguna Humantay + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "HIKERS",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "JOSE ANTONIO",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 25,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "Tour Maras Moray e Salineiras + Iingressos",
+          "ciudad": "Cusco",
+          "proveedor": "PSC",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "JOSE ANTONIO",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 28,
+          "day": 7,
+          "tipo": "TOUR",
+          "detalle": "Montanha Colorida + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "HIKERS",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 29,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "JOSE ANTONIO",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 31,
+          "day": 8,
+          "tipo": "TRANSP",
+          "detalle": "Transfer Hotel-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 768.0,
+        "double": 832.0,
+        "triple": 920.0
+      },
+      "precio_final_cached": {
+        "single": 1037.0,
+        "double": 840.0,
+        "triple": 785.0,
+        "source": "row 41"
+      },
+      "precio_recalc_25_8": {
+        "single": 1037,
+        "double": 840,
+        "triple": 785,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    },
+    {
+      "name": "PREMIUM",
+      "days": [
+        {
+          "day": 1,
+          "title": "Chegada em Cusco e Traslado",
+          "row": 3
+        },
+        {
+          "day": 2,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes GRUPO",
+          "row": 6
+        },
+        {
+          "day": 3,
+          "title": "Visita guiada em Machu Picchu | GUIADO ROYAL CLASS",
+          "row": 11
+        },
+        {
+          "day": 4,
+          "title": "Ausangate 7 lagoas",
+          "row": 18
+        },
+        {
+          "day": 5,
+          "title": "Trilha Laguna Humantay em GRUPO",
+          "row": 21
+        },
+        {
+          "day": 6,
+          "title": "Tour Maras Moray e Salineiras | com  GRUPO",
+          "row": 24
+        },
+        {
+          "day": 7,
+          "title": "Trilha Montanha Colorida CUATRIMOTO - GRUPO",
+          "row": 27
+        },
+        {
+          "day": 8,
+          "title": "Traslado do hotel – Aeroporto de Cusco | Serviço privado",
+          "row": 30
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Cusco",
+          "hotel": "Casa Andina Premium"
+        },
+        {
+          "day": 2,
+          "ciudad": "Aguas Calientes",
+          "hotel": "EL MAPI BY INKATERRA"
+        },
+        {
+          "day": 3,
+          "ciudad": "Cusco",
+          "hotel": "Casa Andina Premium"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "Casa Andina Premium"
+        },
+        {
+          "day": 5,
+          "ciudad": "Cusco",
+          "hotel": "Casa Andina Premium"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "Casa Andina Premium"
+        },
+        {
+          "day": 7,
+          "ciudad": "Cusco",
+          "hotel": "Casa Andina Premium"
+        }
+      ],
+      "line_count": 22,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "Casa Andina Premium",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 7,
+          "day": 2,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "PSC",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "INCARAIL",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 10,
+          "day": 2,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "EL MAPI BY INKATERRA",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 12,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "onibus aguas calientes - Mapi",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 13,
+          "day": 3,
+          "tipo": "TOUR",
+          "detalle": "Guiado Machu Picchu ROYAL CLASS",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "WILDER",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 14,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - WANCHAQ -BIMODAL",
+          "ciudad": "Cusco",
+          "proveedor": "INCARAIL",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 15,
+          "day": 3,
+          "tipo": "TRANSP",
+          "detalle": "Ollanta -Hotel PRIVADO",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 16,
+          "day": 3,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 17,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "Casa Andina Premium",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "7 lagoas",
+          "ciudad": "Cusco",
+          "proveedor": "Hikers",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 20,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "Casa Andina Premium",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 22,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Laguna Humantay + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "HIKERS",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "Casa Andina Premium",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 25,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "Tour Maras Moray e Salineiras + Iingressos",
+          "ciudad": "Cusco",
+          "proveedor": "PSC",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "Casa Andina Premium",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 28,
+          "day": 7,
+          "tipo": "TOUR",
+          "detalle": "Montanha Colorida + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "HIKERS",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 29,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "Casa Andina Premium",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 31,
+          "day": 8,
+          "tipo": "TRANSP",
+          "detalle": "Transfer Hotel-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 768.0,
+        "double": 832.0,
+        "triple": 920.0
+      },
+      "precio_final_cached": {
+        "single": 1037.0,
+        "double": 840.0,
+        "triple": 785.0,
+        "source": "row 41"
+      },
+      "precio_recalc_25_8": {
+        "single": 1037,
+        "double": 840,
+        "triple": 785,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    },
+    {
+      "name": "LUJO",
+      "days": [
+        {
+          "day": 1,
+          "title": "Chegada em Cusco e Traslado",
+          "row": 3
+        },
+        {
+          "day": 3,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes GRUPO",
+          "row": 6
+        },
+        {
+          "day": 4,
+          "title": "Visita guiada em Machu Picchu | GUIADO privado",
+          "row": 11
+        },
+        {
+          "day": 5,
+          "title": "Trilha Laguna Humantay em GRUPO",
+          "row": 21
+        },
+        {
+          "day": 6,
+          "title": "Tour Maras Moray e Salineiras | com  GRUPO",
+          "row": 24
+        },
+        {
+          "day": 7,
+          "title": "Trilha Montanha Colorida CUATRIMOTO - GRUPO",
+          "row": 27
+        },
+        {
+          "day": 8,
+          "title": "Traslado do hotel – Aeroporto de Cusco | Serviço privado",
+          "row": 30
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Cusco",
+          "hotel": "PALACIO DEL INKA"
+        },
+        {
+          "day": 3,
+          "ciudad": "Aguas Calientes",
+          "hotel": "INKATERRA PUEBLO"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "PALACIO DEL INKA"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "PALACIO DEL INKA"
+        },
+        {
+          "day": 5,
+          "ciudad": "Cusco",
+          "hotel": "PALACIO DEL INKA"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "PALACIO DEL INKA"
+        },
+        {
+          "day": 7,
+          "ciudad": "Cusco",
+          "hotel": "PALACIO DEL INKA"
+        }
+      ],
+      "line_count": 23,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "PALACIO DEL INKA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 7,
+          "day": 3,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "PSC",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 8,
+          "day": 3,
+          "tipo": "",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 3,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "INCARAIL",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 10,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "INKATERRA PUEBLO",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 12,
+          "day": 4,
+          "tipo": "TRANSP",
+          "detalle": "onibus aguas calientes - Mapi",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 13,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "Guiado Machu Picchu ROYAL CLASS",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "WILDER",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 14,
+          "day": 4,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi -OLLANTA VISTADOME",
+          "ciudad": "Cusco",
+          "proveedor": "INCARAIL",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 15,
+          "day": 4,
+          "tipo": "TRANSP",
+          "detalle": "Ollanta -Hotel PRIVADO",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 16,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 17,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "PALACIO DEL INKA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 18,
+          "day": 4,
+          "tipo": "4.0",
+          "detalle": "4.0",
+          "ciudad": "Ausangate 7 lagoas",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "TOUR",
+          "ciudad": "7 lagoas",
+          "proveedor": "Cusco",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 20,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "PALACIO DEL INKA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 22,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Laguna Humantay + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "HIKERS",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "PALACIO DEL INKA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 25,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "Tour Maras Moray e Salineiras + Iingressos",
+          "ciudad": "Cusco",
+          "proveedor": "PSC",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 26,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "PALACIO DEL INKA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 28,
+          "day": 7,
+          "tipo": "TOUR",
+          "detalle": "Montanha Colorida + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "HIKERS",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 29,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "PALACIO DEL INKA",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 31,
+          "day": 8,
+          "tipo": "TRANSP",
+          "detalle": "Transfer Hotel-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX +ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 768.0,
+        "double": 832.0,
+        "triple": 920.0
+      },
+      "precio_final_cached": {
+        "single": 1037.0,
+        "double": 840.0,
+        "triple": 785.0,
+        "source": "row 41"
+      },
+      "precio_recalc_25_8": {
+        "single": 1037,
+        "double": 840,
+        "triple": 785,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    },
+    {
+      "name": "SIN HOTEL",
+      "days": [
+        {
+          "day": 1,
+          "title": "Chegada em Cusco e Traslado",
+          "row": 3
+        },
+        {
+          "day": 2,
+          "title": "City Tour Arqeuologico   GRUPO",
+          "row": 7
+        },
+        {
+          "day": 3,
+          "title": "Cusco - Valle Sagrado - Aguas Calientes GRUPO",
+          "row": 13
+        },
+        {
+          "day": 4,
+          "title": "Visita guiada em Machu Picchu | GUIADO PRIVADO",
+          "row": 17
+        },
+        {
+          "day": 5,
+          "title": "Trilha Laguna Humantay em GRUPO",
+          "row": 24
+        },
+        {
+          "day": 6,
+          "title": "Tour Maras Moray e Salineiras | com Box Lunche GRUPO",
+          "row": 27
+        },
+        {
+          "day": 7,
+          "title": "Trilha Montanha Colorida - GRUPO",
+          "row": 30
+        },
+        {
+          "day": 8,
+          "title": "Traslado do hotel – Aeroporto de Cusco | Serviço privado",
+          "row": 33
+        }
+      ],
+      "hotels": [
+        {
+          "day": 1,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 2,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 3,
+          "ciudad": "Aguas Calientes",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 4,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 5,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 6,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        },
+        {
+          "day": 7,
+          "ciudad": "Cusco",
+          "hotel": "Hotel"
+        }
+      ],
+      "line_count": 26,
+      "lines": [
+        {
+          "row": 2,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 4,
+          "day": 1,
+          "tipo": "TRANSP",
+          "detalle": "Apto-Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 5,
+          "day": 1,
+          "tipo": "TRANSFER",
+          "detalle": "Asistencia",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 5.0,
+          "double_pax": null,
+          "double_grp": 5.0,
+          "triple_pax": null,
+          "triple_grp": 5.0
+        },
+        {
+          "row": 6,
+          "day": 1,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "TOUR",
+          "detalle": "City Tour Arqueologico",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 13.0,
+          "single_grp": null,
+          "double_pax": 13.0,
+          "double_grp": null,
+          "triple_pax": 13.0,
+          "triple_grp": null
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "ENTRADAS",
+          "detalle": "BTG",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 39.0,
+          "single_grp": null,
+          "double_pax": 39.0,
+          "double_grp": null,
+          "triple_pax": 39.0,
+          "triple_grp": null
+        },
+        {
+          "row": 10,
+          "day": 2,
+          "tipo": "ENTRADAS",
+          "detalle": "Qoricancha",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 6.0,
+          "single_grp": null,
+          "double_pax": 6.0,
+          "double_grp": null,
+          "triple_pax": 6.0,
+          "triple_grp": null
+        },
+        {
+          "row": 11,
+          "day": 2,
+          "tipo": "ENTRADAS",
+          "detalle": "Catedral",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 15.0,
+          "single_grp": null,
+          "double_pax": 15.0,
+          "double_grp": null,
+          "triple_pax": 15.0,
+          "triple_grp": null
+        },
+        {
+          "row": 12,
+          "day": 2,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 14,
+          "day": 3,
+          "tipo": "TOUR",
+          "detalle": "Valle Sagrado + Almuerzo",
+          "ciudad": "Valle",
+          "proveedor": "",
+          "single_pax": 33.0,
+          "single_grp": null,
+          "double_pax": 33.0,
+          "double_grp": null,
+          "triple_pax": 33.0,
+          "triple_grp": null
+        },
+        {
+          "row": 15,
+          "day": 3,
+          "tipo": "TREN",
+          "detalle": "Tren  Ollanta - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 16,
+          "day": 3,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 40.0,
+          "double_pax": null,
+          "double_grp": 50.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 18,
+          "day": 4,
+          "tipo": "TRANSP",
+          "detalle": "onibus aguas calientes - Mapi",
+          "ciudad": "",
+          "proveedor": "",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 19,
+          "day": 4,
+          "tipo": "TOUR",
+          "detalle": "Guiado Machu Picchu Privado",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "",
+          "single_pax": 18.0,
+          "single_grp": null,
+          "double_pax": 18.0,
+          "double_grp": null,
+          "triple_pax": 18.0,
+          "triple_grp": null
+        },
+        {
+          "row": 20,
+          "day": 4,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - ollanta",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 21,
+          "day": 4,
+          "tipo": "TRANSP",
+          "detalle": "Poroy - Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        },
+        {
+          "row": 22,
+          "day": 4,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 23,
+          "day": 4,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 25,
+          "day": 5,
+          "tipo": "TOUR",
+          "detalle": "Laguna Humantay + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 26,
+          "day": 5,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 28,
+          "day": 6,
+          "tipo": "TOUR",
+          "detalle": "Tour Maras Moray e Salineiras + Iingressos",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 29,
+          "day": 6,
+          "tipo": "ENTRADAS",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 31,
+          "day": 7,
+          "tipo": "TOUR",
+          "detalle": "Montanha Colorida + Ingressos  e Alimentação",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 38.0,
+          "single_grp": null,
+          "double_pax": 38.0,
+          "double_grp": null,
+          "triple_pax": 38.0,
+          "triple_grp": null
+        },
+        {
+          "row": 32,
+          "day": 7,
+          "tipo": "ALOJAM.",
+          "detalle": "Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 43.0,
+          "double_pax": null,
+          "double_grp": 52.0,
+          "triple_pax": null,
+          "triple_grp": 65.0
+        },
+        {
+          "row": 34,
+          "day": 8,
+          "tipo": "TRANSP",
+          "detalle": "Transfer Hotel-Terminal",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 14.0,
+          "double_pax": null,
+          "double_grp": 14.0,
+          "triple_pax": null,
+          "triple_grp": 14.0
+        },
+        {
+          "row": 35,
+          "day": 8,
+          "tipo": "TRANSFER",
+          "detalle": "Asistencia",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": null,
+          "single_grp": 5.0,
+          "double_pax": null,
+          "double_grp": 5.0,
+          "triple_pax": null,
+          "triple_grp": 5.0
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 813.0,
+        "double": 877.0,
+        "triple": 965.0
+      },
+      "precio_final_cached": {
+        "single": 1098.0,
+        "double": 894.0,
+        "triple": 837.0,
+        "source": "row 45"
+      },
+      "precio_recalc_25_8": {
+        "single": 1098,
+        "double": 894,
+        "triple": 837,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    }
+  ],
+  "sheet_names": [
+    "SUPER ECONÓMICO",
+    "ECONÓMICO",
+    "TURÍSTICO",
+    "PRIMERA",
+    "PREMIUM",
+    "LUJO",
+    "SIN HOTEL"
+  ]
+}

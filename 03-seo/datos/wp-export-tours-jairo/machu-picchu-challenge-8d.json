@@ -1,27 +1,26 @@
 {
   "slug": "machu-picchu-challenge-8d",
+  "product_id": null,
+  "seo_title": "8-Day Machu Picchu Adventure Itinerary with Cusco",
+  "meta_description": "Uncover Cusco, Andean trails, and Machu Picchu on an exciting 8-day adventure itinerary designed for active travelers.",
+  "keyword": "machu picchu and rainbow mountain tour",
   "url_wp": "https://www.perugrandtravel.com/tour/machu-picchu-challenge-8d/",
   "drupal_alias": "/tour/machu-picchu-challenge-8d/",
   "title": "Machu Picchu Challenge 8D/7N",
   "h1": "Machu Picchu Challenge 8D/7N",
-  "seo_title": "8-Day Machu Picchu Adventure Itinerary with Cusco",
-  "meta_description": "Uncover Cusco, Andean trails, and Machu Picchu on an exciting 8-day adventure itinerary designed for active travelers.",
-  "keyword": "machu picchu and rainbow mountain tour",
-  "price_from_usd": "1,083",
+  "price_from_usd": "1009",
   "featured_image": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/humantay-lagoon-8d.webp",
   "gallery_images": [
     "https://www.perugrandtravel.com/wp-content/uploads/2022/04/humantay-lagoon-8d.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-32x32.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-192x192.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-180x180.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-270x270.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2025/01/br.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2025/01/es-1.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2026/01/it.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/peru-grand-travel-logo-colour.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/06/Machu-Picchu-and-Peru-Packages.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/09/Machu-Picchu.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/09/Inca-Trail-to-Machu-Picchu.webp"
+    "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-challenge.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2024/10/economic-mapi-seven-machu-picchu-hotel-aguas-calientes.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2024/10/first-casa-andina-standard-machu-picchu-aguas-calientes.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2024/10/first-taypikala-boutique-machupicchu-aguas-calientes.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2024/10/first-tierra-viva-machu-picchu-aguas-calientes.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2024/10/luxur-inkaterra-machu-picchu-pueblo-hotel-aguas-calientes.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2024/10/luxury-machu-picchu-hotels-boutique-casa-del-sol-aguas-calientes.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2024/10/luxury-sumaq-machu-picchu-hotel-aguas-calientes.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2024/10/touristy-ferre-machu-picchu-aguas-calientes.webp"
   ],
   "itinerary_days": [
     "Day 1: Airport – Hotel in Cusco",
@@ -33,12 +32,5 @@
     "Day 7: Rainbow Mountain (13 hours of tour and travel) – in group",
     "Day 8: Hotel – Airport Cusco"
   ],
-  "tour_category_ids": [
-    90
-  ],
-  "tour_tag_ids": [
-    45,
-    14
-  ],
-  "note": "Tabs Overview/Included/Pricing/What to Bring: copiar desde wp-admin → Tour → Edit (Tourmaster no expone body en REST)."
+  "note": "Full pack: machu-picchu-challenge-8d/drupal-pack.json"
 }

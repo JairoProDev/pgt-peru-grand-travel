@@ -10,6 +10,7 @@ Centro de verdad **humana + analítica** para tours, paquetes, destinos y precio
 | [REPO-VS-CMS.md](./REPO-VS-CMS.md) | Qué vive en git vs Payload vs Drive |
 | [fichas/comparativa-salkantay-machu-picchu-5d.md](./fichas/comparativa-salkantay-machu-picchu-5d.md) | Salkantay 4D vs 5D vs Classic MP 5D |
 | [datos/precios-otas/](./datos/precios-otas/) | Snapshot web + plantilla OTAS Drive |
+| **[datos/paquetes-modelo-2026/CEREBRO.md](./datos/paquetes-modelo-2026/CEREBRO.md)** | **Fuente de verdad 2026** — Drive capa B extraída |
 
 ## Regenerar catálogo
 

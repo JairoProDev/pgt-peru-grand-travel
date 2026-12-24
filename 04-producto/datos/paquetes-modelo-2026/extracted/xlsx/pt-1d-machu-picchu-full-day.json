@@ -1,0 +1,152 @@
+{
+  "source": "PROGRAMAS EN PORTUGES/1D Machu Picchu Full Day/1d Machu Picchu Full Day.xlsx",
+  "lang": "pt",
+  "sheets": [
+    {
+      "name": "ECONÓMICO",
+      "days": [
+        {
+          "day": 2,
+          "title": "Full Day Machu Picchu",
+          "row": 4
+        }
+      ],
+      "hotels": [],
+      "line_count": 8,
+      "lines": [
+        {
+          "row": 3,
+          "day": null,
+          "tipo": "TIPO SERV. Y DIAS",
+          "detalle": "DETALLE DE SERVICIOS",
+          "ciudad": "CIUDAD",
+          "proveedor": "PROVEEDOR",
+          "single_pax": null,
+          "single_grp": null,
+          "double_pax": null,
+          "double_grp": null,
+          "triple_pax": null,
+          "triple_grp": null
+        },
+        {
+          "row": 5,
+          "day": 2,
+          "tipo": "TRANSP",
+          "detalle": "Hotel - Estac. wanchaq -Bimodal",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX  + ASISTENCIA",
+          "single_pax": null,
+          "single_grp": 60.0,
+          "double_pax": null,
+          "double_grp": 60.0,
+          "triple_pax": null,
+          "triple_grp": 60.0
+        },
+        {
+          "row": 6,
+          "day": 2,
+          "tipo": "TREN",
+          "detalle": "Tren wanchaq - Aguas Calientes",
+          "ciudad": "Cusco",
+          "proveedor": "PERURAIL",
+          "single_pax": 66.0,
+          "single_grp": null,
+          "double_pax": 66.0,
+          "double_grp": null,
+          "triple_pax": 66.0,
+          "triple_grp": null
+        },
+        {
+          "row": 7,
+          "day": 2,
+          "tipo": "TRANSP",
+          "detalle": "onibus aguas calientes - Mapi",
+          "ciudad": "",
+          "proveedor": "CONSETTUR",
+          "single_pax": 24.0,
+          "single_grp": null,
+          "double_pax": 24.0,
+          "double_grp": null,
+          "triple_pax": 24.0,
+          "triple_grp": null
+        },
+        {
+          "row": 8,
+          "day": 2,
+          "tipo": "TOUR",
+          "detalle": "Guiado Machu Picchu Privado",
+          "ciudad": "Aguas Calientes",
+          "proveedor": "WILDER",
+          "single_pax": null,
+          "single_grp": 70.0,
+          "double_pax": null,
+          "double_grp": 70.0,
+          "triple_pax": null,
+          "triple_grp": 70.0
+        },
+        {
+          "row": 9,
+          "day": 2,
+          "tipo": "ENTRADAS",
+          "detalle": "Machupichu",
+          "ciudad": "Cusco",
+          "proveedor": "",
+          "single_pax": 45.0,
+          "single_grp": null,
+          "double_pax": 45.0,
+          "double_grp": null,
+          "triple_pax": 45.0,
+          "triple_grp": null
+        },
+        {
+          "row": 10,
+          "day": 2,
+          "tipo": "TRANSP",
+          "detalle": "Tren  Mapi - Wanchaq- Bimodal",
+          "ciudad": "Cusco",
+          "proveedor": "PERURAIL",
+          "single_pax": 70.0,
+          "single_grp": null,
+          "double_pax": 70.0,
+          "double_grp": null,
+          "triple_pax": 70.0,
+          "triple_grp": null
+        },
+        {
+          "row": 11,
+          "day": 2,
+          "tipo": "TRANSP",
+          "detalle": "wanchaq - Hotel",
+          "ciudad": "Cusco",
+          "proveedor": "TILANDEX",
+          "single_pax": null,
+          "single_grp": 30.0,
+          "double_pax": null,
+          "double_grp": 30.0,
+          "triple_pax": null,
+          "triple_grp": 30.0
+        }
+      ],
+      "costo_sum_raw": {
+        "single": 365.0,
+        "double": 365.0,
+        "triple": 365.0
+      },
+      "precio_final_cached": {
+        "single": 493.0,
+        "double": 385.0,
+        "triple": 349.0,
+        "source": "row 20"
+      },
+      "precio_recalc_25_8": {
+        "single": 493,
+        "double": 385,
+        "triple": 349,
+        "formula": "(sum PRIX_X_PAX + sum PRIX_GRUPO/n) * 1.25 utilidad * 1.08 backup, ROUNDUP"
+      }
+    }
+  ],
+  "sheet_names": [
+    "ECONÓMICO"
+  ]
+}

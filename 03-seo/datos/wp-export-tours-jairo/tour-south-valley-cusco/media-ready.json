@@ -1,0 +1,80 @@
+{
+  "slug": "tour-south-valley-cusco",
+  "title": "Tour South Valley",
+  "place": "Cusco, Peru",
+  "generated": "2026-09-03",
+  "target": 6,
+  "count": 4,
+  "featured": {
+    "role": "featured",
+    "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/tour-south-valley-cusco/assets/ready/tour-south-valley-cusco-hero-igreja-andahuaylillas-vale-sul.jpg",
+    "relative": "assets/ready/tour-south-valley-cusco-hero-igreja-andahuaylillas-vale-sul.jpg",
+    "filename": "tour-south-valley-cusco-hero-igreja-andahuaylillas-vale-sul.jpg",
+    "name": "Tour South Valley — hero",
+    "alt": "Tour South Valley — scenic view in Cusco, Peru | Peru Grand Travel",
+    "title": "Tour South Valley",
+    "bytes": 158511,
+    "width": 1550,
+    "height": 700
+  },
+  "gallery": [
+    {
+      "role": "featured",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/tour-south-valley-cusco/assets/ready/tour-south-valley-cusco-hero-igreja-andahuaylillas-vale-sul.jpg",
+      "relative": "assets/ready/tour-south-valley-cusco-hero-igreja-andahuaylillas-vale-sul.jpg",
+      "filename": "tour-south-valley-cusco-hero-igreja-andahuaylillas-vale-sul.jpg",
+      "name": "Tour South Valley — hero",
+      "alt": "Tour South Valley — scenic view in Cusco, Peru | Peru Grand Travel",
+      "title": "Tour South Valley",
+      "bytes": 158511,
+      "width": 1550,
+      "height": 700
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/tour-south-valley-cusco/assets/ready/tour-south-valley-cusco-gallery-1-pikillaqta-vale-sul-cusco.jpg",
+      "relative": "assets/ready/tour-south-valley-cusco-gallery-1-pikillaqta-vale-sul-cusco.jpg",
+      "filename": "tour-south-valley-cusco-gallery-1-pikillaqta-vale-sul-cusco.jpg",
+      "name": "Tour South Valley — pikillaqta-vale-sul-cusco",
+      "alt": "pikillaqta vale sul cusco on the Tour South Valley experience in Cusco, Peru",
+      "title": "Tour South Valley — photo 1",
+      "bytes": 76461,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/tour-south-valley-cusco/assets/ready/tour-south-valley-cusco-gallery-2-tipon-vale-sul-cusco-2.jpg",
+      "relative": "assets/ready/tour-south-valley-cusco-gallery-2-tipon-vale-sul-cusco-2.jpg",
+      "filename": "tour-south-valley-cusco-gallery-2-tipon-vale-sul-cusco-2.jpg",
+      "name": "Tour South Valley — tipon-vale-sul-cusco-2",
+      "alt": "tipon vale sul cusco 2 on the Tour South Valley experience in Cusco, Peru",
+      "title": "Tour South Valley — photo 2",
+      "bytes": 86998,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/tour-south-valley-cusco/assets/ready/tour-south-valley-cusco-gallery-3-tipon-vale-sul-cusco.jpg",
+      "relative": "assets/ready/tour-south-valley-cusco-gallery-3-tipon-vale-sul-cusco.jpg",
+      "filename": "tour-south-valley-cusco-gallery-3-tipon-vale-sul-cusco.jpg",
+      "name": "Tour South Valley — tipon-vale-sul-cusco",
+      "alt": "tipon vale sul cusco on the Tour South Valley experience in Cusco, Peru",
+      "title": "Tour South Valley — photo 3",
+      "bytes": 92237,
+      "width": 700,
+      "height": 500
+    }
+  ],
+  "drupal_fields": {
+    "featured": "field_anymerce_media",
+    "slider": "field_prod_slid_med",
+    "brochure": "field_prod_broch_med",
+    "media_entity": [
+      "name",
+      "alt",
+      "title"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+tipo,prioridad,titulo,url,slug,fecha_baseline,m1_clics,m1_impr,m1_ctr,m1_pos,m3_clics,m3_impr,m3_ctr,m3_pos,delta_clics_pct,estado_drupal,notas
+tour,P0,Machu Picchu Challenge 8D/7N,https://www.perugrandtravel.com/tour/machu-picchu-challenge-8d/,machu-picchu-challenge-8d,,,,,,,,,,pendiente,canónica Desafío
+tour,P0,Salkantay SKY Trek 5 days,https://www.perugrandtravel.com/tour/the-classic-salkantay-trek-5d/,the-classic-salkantay-trek-5d,,,,,,,,,,pendiente,canónica Salkantay
+tour,P0,Maras Moray Salineras FD,https://www.perugrandtravel.com/tour/maras-moray-and-the-salineras-full-day/,maras-moray-and-the-salineras-full-day,,,,,,,,,,pendiente,canónica day
+tour,P0,Machu Picchu Moderate 4D/3N,https://www.perugrandtravel.com/tour/machu-picchu-moderate-4d/,machu-picchu-moderate-4d,,,,,,,,,,pendiente,candidato MP corto único
+tour,P1,Salkantay SKY Trek 4 days,https://www.perugrandtravel.com/tour/salkantay-trek-4-days/,salkantay-trek-4-days,,,,,,,,,,pendiente,SEO liviano + link 5D
+tour,P1,Spectacular Cusco 7 days,https://www.perugrandtravel.com/tour/spectacular-cusco-7-days/,spectacular-cusco-7-days,,,,,,,,,,pendiente,liviano
+tour,P2,Andean Wedding full day,https://www.perugrandtravel.com/tour/andean-wedding-full-day/,andean-wedding-full-day,,,,,,,,,,pendiente,nicho
+tour,EST,Corpus Christi in Cusco 4 days,https://www.perugrandtravel.com/tour/cusco-corpus-christi/,cusco-corpus-christi,,,,,,,,,,pendiente,solo temporada junio
+tour,HOLD,Choquequirao Trek 5 days,https://www.perugrandtravel.com/tour/choquequirao-trek-5d/,choquequirao-trek-5d,,,,,,,,,,pendiente,no invertir hasta canónica
+tour,HOLD,Qeswachaka Bridge Full Day,https://www.perugrandtravel.com/tour/qeswachaka-bridge-full-day/,qeswachaka-bridge-full-day,,,,,,,,,,pendiente,no SEO EN
+tour,HOLD,Grand Deluxe Luxury Collection 5D,https://www.perugrandtravel.com/tour/grand-deluxe-cusco-machu-picchu-by-luxury-collection-hotels-5-days/,grand-deluxe-cusco-machu-picchu-by-luxury-collection-hotels-5-days,,,,,,,,,,pendiente,ficha ok; no pelear 301
+tour,HOLD,Tour South Valley,https://www.perugrandtravel.com/tour/tour-south-valley-cusco/,tour-south-valley-cusco,,,,,,,,,,pendiente,candidato eliminar
+tour,ELIMINAR,Cusco Planetarium Experience,https://www.perugrandtravel.com/tour/cusco-planetarium/,cusco-planetarium,,,,,,,,,,n/a,301 → City Tour; no potenciar
+blog,CTR,Things to Do in Machu Picchu,https://www.perugrandtravel.com/blog/things-to-do-in-machu-picchu/,things-to-do-in-machu-picchu,,,,,,,,,,pendiente,pos~5.8 CTR roto (ref 25 ago)
+blog,CTR,Museums in Machu Picchu,https://www.perugrandtravel.com/blog/museums-in-machu-picchu/,museums-in-machu-picchu,,,,,,,,,,pendiente,pos~6.3 CTR roto (ref 25 ago)
+blog,IMP,Best time to travel Peru Machu Picchu,https://www.perugrandtravel.com/blog/what-is-the-best-time-to-travel-to-peru-machu-picchu/,what-is-the-best-time-to-travel-to-peru-machu-picchu,,,,,,,,,,pendiente,~10k impr / 0 clic (ref 25 ago)
+blog,IMP,Is it Safe to Go to Peru,https://www.perugrandtravel.com/blog/is-it-safe-to-go-to-peru/,is-it-safe-to-go-to-peru,,,,,,,,,,pendiente,~9k impr (ref 25 ago)
+blog,IMP,Climate in Peru best time,https://www.perugrandtravel.com/blog/climate-in-peru-best-time-to-travel/,climate-in-peru-best-time-to-travel,,,,,,,,,,pendiente,high impr (ref 25 ago)
+blog,IMP,What to visit Peru one week,https://www.perugrandtravel.com/blog/visits-to-peru-one-week-itinerary/,visits-to-peru-one-week-itinerary,,,,,,,,,,pendiente,
+blog,IMP,2 Weeks in Peru,https://www.perugrandtravel.com/blog/2-weeks-in-peru/,2-weeks-in-peru,,,,,,,,,,pendiente,
+blog,IMP,Luxury Peru Vacations,https://www.perugrandtravel.com/blog/luxury-peru-vacations/,luxury-peru-vacations,,,,,,,,,,pendiente,
+blog,IMP,Where is Machu Picchu,https://www.perugrandtravel.com/blog/where-is-machu-picchu-guide/,where-is-machu-picchu-guide,,,,,,,,,,pendiente,
+blog,IMP,Huayna Picchu,https://www.perugrandtravel.com/blog/huayna-picchu/,huayna-picchu,,,,,,,,,,pendiente,
+blog,IMP,Top 3 Hikes in Cusco,https://www.perugrandtravel.com/blog/the-top-3-hikes-in-cusco/,the-top-3-hikes-in-cusco,,,,,,,,,,pendiente,
+es,ADS,Desafio Machu Picchu 8D (ES),https://www.viajesmachupicchutours.com/tour/desafio-machu-picchu-8d,desafio-machu-picchu-8d,,,,,,,,,,pendiente,ola Ads ES; confirmar URL live
+es,ADS,Lima Colonial Tierra Sagrada 7D (ES),https://www.viajesmachupicchutours.com/tour/lima-colonial-tierra-sagrada-de-los-incas-7-dias,lima-colonial-tierra-sagrada-de-los-incas-7-dias,,,,,,,,,,pendiente,confirmar slug live
+es,ADS,Machu Picchu Clasico 5D (ES),https://www.viajesmachupicchutours.com/tour/machu-picchu-clasico-5d,machu-picchu-clasico-5d,,,,,,,,,,pendiente,confirmar slug live
+es,ADS,Peru Espectacular 10D (ES),https://www.viajesmachupicchutours.com/tour/peru-espectacular-10-dias,peru-espectacular-10-dias,,,,,,,,,,pendiente,confirmar slug live
+es,ADS,MP Laguna Humantay 6D (ES),https://www.viajesmachupicchutours.com/tour/machu-picchu-laguna-humantay-6-dias,machu-picchu-laguna-humantay-6-dias,,,,,,,,,,pendiente,confirmar slug live
+es,ADS,Salkantay SKY 5D (ES),https://www.viajesmachupicchutours.com/tour/camino-salkantay-sky-machu-picchu-5-dias,camino-salkantay-sky-machu-picchu-5-dias,,,,,,,,,,pendiente,confirmar slug live
+es,ADS,Maras Moray Salineras (ES),https://www.viajesmachupicchutours.com/tour/salineras-maras-moray,salineras-maras-moray,,,,,,,,,,pendiente,confirmar slug live

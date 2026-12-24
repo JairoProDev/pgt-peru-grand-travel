@@ -1,0 +1,80 @@
+{
+  "slug": "cusco-corpus-christi",
+  "title": "Corpus Christi in Cusco 4 days",
+  "place": "Cusco, Peru",
+  "generated": "2026-09-03",
+  "target": 6,
+  "count": 4,
+  "featured": {
+    "role": "featured",
+    "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/cusco-corpus-christi/assets/ready/cusco-corpus-christi-hero-corpus-christi-cusco.jpg",
+    "relative": "assets/ready/cusco-corpus-christi-hero-corpus-christi-cusco.jpg",
+    "filename": "cusco-corpus-christi-hero-corpus-christi-cusco.jpg",
+    "name": "Corpus Christi in Cusco 4 days — hero",
+    "alt": "Corpus Christi in Cusco 4 days — scenic view in Cusco, Peru | Peru Grand Travel",
+    "title": "Corpus Christi in Cusco 4 days",
+    "bytes": 185331,
+    "width": 1200,
+    "height": 800
+  },
+  "gallery": [
+    {
+      "role": "featured",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/cusco-corpus-christi/assets/ready/cusco-corpus-christi-hero-corpus-christi-cusco.jpg",
+      "relative": "assets/ready/cusco-corpus-christi-hero-corpus-christi-cusco.jpg",
+      "filename": "cusco-corpus-christi-hero-corpus-christi-cusco.jpg",
+      "name": "Corpus Christi in Cusco 4 days — hero",
+      "alt": "Corpus Christi in Cusco 4 days — scenic view in Cusco, Peru | Peru Grand Travel",
+      "title": "Corpus Christi in Cusco 4 days",
+      "bytes": 185331,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/cusco-corpus-christi/assets/ready/cusco-corpus-christi-gallery-1-corpus-christi-cusco-1.jpg",
+      "relative": "assets/ready/cusco-corpus-christi-gallery-1-corpus-christi-cusco-1.jpg",
+      "filename": "cusco-corpus-christi-gallery-1-corpus-christi-cusco-1.jpg",
+      "name": "Corpus Christi in Cusco 4 days — Corpus-Christi-Cusco-1",
+      "alt": "Corpus Christi Cusco 1 on the Corpus Christi in Cusco 4 days experience in Cusco, Peru",
+      "title": "Corpus Christi in Cusco 4 days — photo 1",
+      "bytes": 168878,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/cusco-corpus-christi/assets/ready/cusco-corpus-christi-gallery-2-corpus-christi-cusco-2.jpg",
+      "relative": "assets/ready/cusco-corpus-christi-gallery-2-corpus-christi-cusco-2.jpg",
+      "filename": "cusco-corpus-christi-gallery-2-corpus-christi-cusco-2.jpg",
+      "name": "Corpus Christi in Cusco 4 days — Corpus-Christi-Cusco-2",
+      "alt": "Corpus Christi Cusco 2 on the Corpus Christi in Cusco 4 days experience in Cusco, Peru",
+      "title": "Corpus Christi in Cusco 4 days — photo 2",
+      "bytes": 107089,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/cusco-corpus-christi/assets/ready/cusco-corpus-christi-gallery-3-moray-cusco-1.jpg",
+      "relative": "assets/ready/cusco-corpus-christi-gallery-3-moray-cusco-1.jpg",
+      "filename": "cusco-corpus-christi-gallery-3-moray-cusco-1.jpg",
+      "name": "Corpus Christi in Cusco 4 days — moray-cusco-1",
+      "alt": "moray cusco 1 on the Corpus Christi in Cusco 4 days experience in Cusco, Peru",
+      "title": "Corpus Christi in Cusco 4 days — photo 3",
+      "bytes": 93063,
+      "width": 700,
+      "height": 500
+    }
+  ],
+  "drupal_fields": {
+    "featured": "field_anymerce_media",
+    "slider": "field_prod_slid_med",
+    "brochure": "field_prod_broch_med",
+    "media_entity": [
+      "name",
+      "alt",
+      "title"
+    ]
+  }
+}

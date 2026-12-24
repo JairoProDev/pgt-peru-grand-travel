@@ -1,0 +1,24 @@
+[
+  {
+    "sitemap": "https://www.machupicchupacotes.com/sitemap_index.xml",
+    "count": 5,
+    "sample": [
+      "https://www.machupicchupacotes.com/post-sitemap.xml",
+      "https://www.machupicchupacotes.com/page-sitemap.xml",
+      "https://www.machupicchupacotes.com/tour-sitemap.xml",
+      "https://www.machupicchupacotes.com/category-sitemap.xml",
+      "https://www.machupicchupacotes.com/experiencias-de-viagem-sitemap.xml"
+    ]
+  },
+  {
+    "sitemap": "https://www.machupicchupacotes.com/sitemap.xml",
+    "count": 5,
+    "sample": [
+      "https://www.machupicchupacotes.com/post-sitemap.xml",
+      "https://www.machupicchupacotes.com/page-sitemap.xml",
+      "https://www.machupicchupacotes.com/tour-sitemap.xml",
+      "https://www.machupicchupacotes.com/category-sitemap.xml",
+      "https://www.machupicchupacotes.com/experiencias-de-viagem-sitemap.xml"
+    ]
+  }
+]

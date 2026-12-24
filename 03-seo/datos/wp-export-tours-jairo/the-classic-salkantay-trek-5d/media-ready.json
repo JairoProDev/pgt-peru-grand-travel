@@ -1,0 +1,92 @@
+{
+  "slug": "the-classic-salkantay-trek-5d",
+  "title": "Salkantay SKY Trek 5 days",
+  "place": "Cusco, Peru",
+  "generated": "2026-09-03",
+  "target": 6,
+  "count": 5,
+  "featured": {
+    "role": "featured",
+    "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/the-classic-salkantay-trek-5d/assets/ready/the-classic-salkantay-trek-5d-hero-salkantay-soraypampa-5d-trek.jpg",
+    "relative": "assets/ready/the-classic-salkantay-trek-5d-hero-salkantay-soraypampa-5d-trek.jpg",
+    "filename": "the-classic-salkantay-trek-5d-hero-salkantay-soraypampa-5d-trek.jpg",
+    "name": "Salkantay SKY Trek 5 days — hero",
+    "alt": "Salkantay SKY Trek 5 days — scenic view in Cusco, Peru | Peru Grand Travel",
+    "title": "Salkantay SKY Trek 5 days",
+    "bytes": 220025,
+    "width": 1550,
+    "height": 700
+  },
+  "gallery": [
+    {
+      "role": "featured",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/the-classic-salkantay-trek-5d/assets/ready/the-classic-salkantay-trek-5d-hero-salkantay-soraypampa-5d-trek.jpg",
+      "relative": "assets/ready/the-classic-salkantay-trek-5d-hero-salkantay-soraypampa-5d-trek.jpg",
+      "filename": "the-classic-salkantay-trek-5d-hero-salkantay-soraypampa-5d-trek.jpg",
+      "name": "Salkantay SKY Trek 5 days — hero",
+      "alt": "Salkantay SKY Trek 5 days — scenic view in Cusco, Peru | Peru Grand Travel",
+      "title": "Salkantay SKY Trek 5 days",
+      "bytes": 220025,
+      "width": 1550,
+      "height": 700
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/the-classic-salkantay-trek-5d/assets/ready/the-classic-salkantay-trek-5d-gallery-1-salkantay-trek-5-days.jpg",
+      "relative": "assets/ready/the-classic-salkantay-trek-5d-gallery-1-salkantay-trek-5-days.jpg",
+      "filename": "the-classic-salkantay-trek-5d-gallery-1-salkantay-trek-5-days.jpg",
+      "name": "Salkantay SKY Trek 5 days — salkantay-trek-5-days",
+      "alt": "salkantay trek 5 days on the Salkantay SKY Trek 5 days experience in Cusco, Peru",
+      "title": "Salkantay SKY Trek 5 days — photo 1",
+      "bytes": 82911,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/the-classic-salkantay-trek-5d/assets/ready/the-classic-salkantay-trek-5d-gallery-2-salkantay-trekking-5d.jpg",
+      "relative": "assets/ready/the-classic-salkantay-trek-5d-gallery-2-salkantay-trekking-5d.jpg",
+      "filename": "the-classic-salkantay-trek-5d-gallery-2-salkantay-trekking-5d.jpg",
+      "name": "Salkantay SKY Trek 5 days — salkantay-trekking-5d",
+      "alt": "salkantay trekking 5d on the Salkantay SKY Trek 5 days experience in Cusco, Peru",
+      "title": "Salkantay SKY Trek 5 days — photo 2",
+      "bytes": 101090,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/the-classic-salkantay-trek-5d/assets/ready/the-classic-salkantay-trek-5d-gallery-3-salkantay-hiking-5d.jpg",
+      "relative": "assets/ready/the-classic-salkantay-trek-5d-gallery-3-salkantay-hiking-5d.jpg",
+      "filename": "the-classic-salkantay-trek-5d-gallery-3-salkantay-hiking-5d.jpg",
+      "name": "Salkantay SKY Trek 5 days — salkantay-hiking-5d",
+      "alt": "salkantay hiking 5d on the Salkantay SKY Trek 5 days experience in Cusco, Peru",
+      "title": "Salkantay SKY Trek 5 days — photo 3",
+      "bytes": 92587,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/the-classic-salkantay-trek-5d/assets/ready/the-classic-salkantay-trek-5d-gallery-4-salkantay-trips-5d.jpg",
+      "relative": "assets/ready/the-classic-salkantay-trek-5d-gallery-4-salkantay-trips-5d.jpg",
+      "filename": "the-classic-salkantay-trek-5d-gallery-4-salkantay-trips-5d.jpg",
+      "name": "Salkantay SKY Trek 5 days — salkantay-trips-5d",
+      "alt": "salkantay trips 5d on the Salkantay SKY Trek 5 days experience in Cusco, Peru",
+      "title": "Salkantay SKY Trek 5 days — photo 4",
+      "bytes": 69186,
+      "width": 700,
+      "height": 500
+    }
+  ],
+  "drupal_fields": {
+    "featured": "field_anymerce_media",
+    "slider": "field_prod_slid_med",
+    "brochure": "field_prod_broch_med",
+    "media_entity": [
+      "name",
+      "alt",
+      "title"
+    ]
+  }
+}

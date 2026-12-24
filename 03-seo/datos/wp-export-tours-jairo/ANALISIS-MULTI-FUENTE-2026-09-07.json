@@ -1,0 +1,313 @@
+{
+  "period_gsc": "gsc-export-2026-09-07 EN ~28d (lag 3d)",
+  "period_ga4": "2026-08-11 \u2192 2026-09-07",
+  "whatsapp_click_28d": 16,
+  "tours": [
+    {
+      "slug": "choquequirao-trek-5d",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 20.0,
+      "gsc_pos": 84.1,
+      "ga4_sessions": 2.0,
+      "ga4_users": 2.0,
+      "ga4_eng": 1.0,
+      "ga4_hits": [
+        [
+          "/tour/choquequirao-trek-5d",
+          2.0
+        ]
+      ],
+      "price": "620",
+      "title": "Choquequirao Trek 5 days"
+    },
+    {
+      "slug": "cusco-corpus-christi",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 11.0,
+      "gsc_pos": 40.09090909090909,
+      "ga4_sessions": 4.0,
+      "ga4_users": 4.0,
+      "ga4_eng": 0.25,
+      "ga4_hits": [
+        [
+          "/tour/cusco-corpus-christi",
+          4.0
+        ]
+      ],
+      "price": "350",
+      "title": "Corpus Christi in Cusco 4 days"
+    },
+    {
+      "slug": "cusco-planetarium",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 10.0,
+      "gsc_pos": 42.6,
+      "ga4_sessions": 0,
+      "ga4_users": 0,
+      "ga4_eng": 0,
+      "ga4_hits": [],
+      "price": "50",
+      "title": "Cusco Planetarium Experience"
+    },
+    {
+      "slug": "grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days",
+      "gsc_clicks": 0,
+      "gsc_impr": 0,
+      "gsc_pos": 0,
+      "ga4_sessions": 3.0,
+      "ga4_users": 2.0,
+      "ga4_eng": 0.3333333333333333,
+      "ga4_hits": [
+        [
+          "/tour/grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days",
+          3.0
+        ]
+      ],
+      "price": "1264",
+      "title": "Grand Deluxe Cusco &#038; Machu Picchu by Casa Andina hotels 5 days"
+    },
+    {
+      "slug": "grand-deluxe-cusco-machu-picchu-by-inkaterra-hotels-5-days",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 1.0,
+      "gsc_pos": 8.0,
+      "ga4_sessions": 1.0,
+      "ga4_users": 1.0,
+      "ga4_eng": 0.0,
+      "ga4_hits": [
+        [
+          "/tour/grand-deluxe-cusco-machu-picchu-by-inkaterra-hotels-5-days",
+          1.0
+        ]
+      ],
+      "price": "1836",
+      "title": "Grand Deluxe Cusco &#038; Machu Picchu by Inkaterra Hotels 5 days"
+    },
+    {
+      "slug": "humantay-lake-full-day",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 37.0,
+      "gsc_pos": 63.91891891891892,
+      "ga4_sessions": 3.0,
+      "ga4_users": 3.0,
+      "ga4_eng": 0.6666666666666666,
+      "ga4_hits": [
+        [
+          "/tour/humantay-lake-full-day",
+          3.0
+        ]
+      ],
+      "price": "90",
+      "title": "Humantay Lake Hike (Full Day)"
+    },
+    {
+      "slug": "incredible-machu-picchu-2d",
+      "gsc_clicks": 0,
+      "gsc_impr": 0,
+      "gsc_pos": 0,
+      "ga4_sessions": 5.0,
+      "ga4_users": 1.0,
+      "ga4_eng": 0.0,
+      "ga4_hits": [
+        [
+          "/tour/incredible-machu-picchu-2d",
+          5.0
+        ]
+      ],
+      "price": "439",
+      "title": "Incredible Machu Picchu 2D/1N"
+    },
+    {
+      "slug": "machu-picchu-challenge-8d",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 2.0,
+      "gsc_pos": 5.0,
+      "ga4_sessions": 10.0,
+      "ga4_users": 8.0,
+      "ga4_eng": 0.4,
+      "ga4_hits": [
+        [
+          "/tour/machu-picchu-challenge-8d",
+          10.0
+        ]
+      ],
+      "price": "1009",
+      "title": "Machu Picchu Challenge 8D/7N"
+    },
+    {
+      "slug": "machu-picchu-express-3d",
+      "gsc_clicks": 0,
+      "gsc_impr": 0,
+      "gsc_pos": 0,
+      "ga4_sessions": 5.0,
+      "ga4_users": 5.0,
+      "ga4_eng": 0.0,
+      "ga4_hits": [
+        [
+          "/tour/machu-picchu-express-3d",
+          5.0
+        ]
+      ],
+      "price": "598",
+      "title": "Machu Picchu Express 3D/2N"
+    },
+    {
+      "slug": "machu-picchu-moderate-4d",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 2.0,
+      "gsc_pos": 36.5,
+      "ga4_sessions": 3.0,
+      "ga4_users": 3.0,
+      "ga4_eng": 0.3333333333333333,
+      "ga4_hits": [
+        [
+          "/tour/machu-picchu-moderate-4d",
+          3.0
+        ]
+      ],
+      "price": "612",
+      "title": "Machu Picchu Moderate 4D/3N"
+    },
+    {
+      "slug": "maras-moray-and-the-salineras-full-day",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 27.0,
+      "gsc_pos": 34.96296296296296,
+      "ga4_sessions": 3.0,
+      "ga4_users": 2.0,
+      "ga4_eng": 0.6666666666666666,
+      "ga4_hits": [
+        [
+          "/tour/maras-moray-and-the-salineras-full-day",
+          3.0
+        ]
+      ],
+      "price": "60",
+      "title": "Tour of Maras, Moray &#038; Salineras from Cusco"
+    },
+    {
+      "slug": "qeswachaka-bridge-full-day",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 5.0,
+      "gsc_pos": 69.2,
+      "ga4_sessions": 2.0,
+      "ga4_users": 2.0,
+      "ga4_eng": 0.5,
+      "ga4_hits": [
+        [
+          "/tour/qeswachaka-bridge-full-day",
+          2.0
+        ]
+      ],
+      "price": "90",
+      "title": "Inca Bridge of Q&#8217;eswachaka Full Day"
+    },
+    {
+      "slug": "sacred-valley-short-inca-trail-3d",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 10.0,
+      "gsc_pos": 64.3,
+      "ga4_sessions": 2.0,
+      "ga4_users": 2.0,
+      "ga4_eng": 0.5,
+      "ga4_hits": [
+        [
+          "/tour/sacred-valley-short-inca-trail-3d",
+          2.0
+        ]
+      ],
+      "price": "620",
+      "title": "Sacred Valley + Short Inca Trail 3 days"
+    },
+    {
+      "slug": "salkantay-trek-4-days",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 1.0,
+      "gsc_pos": 21.0,
+      "ga4_sessions": 1.0,
+      "ga4_users": 1.0,
+      "ga4_eng": 0.0,
+      "ga4_hits": [
+        [
+          "/tour/salkantay-trek-4-days",
+          1.0
+        ]
+      ],
+      "price": "699",
+      "title": "Salkantay SKY Trek 4 days"
+    },
+    {
+      "slug": "spectacular-cusco-7-days",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 3.0,
+      "gsc_pos": 57.666666666666664,
+      "ga4_sessions": 3.0,
+      "ga4_users": 3.0,
+      "ga4_eng": 0.3333333333333333,
+      "ga4_hits": [
+        [
+          "/tour/spectacular-cusco-7-days",
+          3.0
+        ]
+      ],
+      "price": "886",
+      "title": "Spectacular Cusco 7 days"
+    },
+    {
+      "slug": "the-classic-salkantay-trek-5d",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 7.0,
+      "gsc_pos": 12.285714285714286,
+      "ga4_sessions": 26.0,
+      "ga4_users": 9.0,
+      "ga4_eng": 0.38461538461538464,
+      "ga4_hits": [
+        [
+          "/tour/the-classic-salkantay-trek-5d",
+          24.0
+        ],
+        [
+          "/wp-export-tours-jairo/the-classic-salkantay-trek-5d.md",
+          2.0
+        ]
+      ],
+      "price": "731",
+      "title": "Salkantay SKY Trek 5 days"
+    },
+    {
+      "slug": "tour-south-valley-cusco",
+      "gsc_clicks": 0.0,
+      "gsc_impr": 1.0,
+      "gsc_pos": 67.0,
+      "ga4_sessions": 2.0,
+      "ga4_users": 2.0,
+      "ga4_eng": 0.0,
+      "ga4_hits": [
+        [
+          "/tour/tour-south-valley-cusco",
+          2.0
+        ]
+      ],
+      "price": "60",
+      "title": "Tour South Valley"
+    },
+    {
+      "slug": "wonder-of-peru-coast-andes-and-rainforest-13d",
+      "gsc_clicks": 0,
+      "gsc_impr": 0,
+      "gsc_pos": 0,
+      "ga4_sessions": 5.0,
+      "ga4_users": 5.0,
+      "ga4_eng": 0.2,
+      "ga4_hits": [
+        [
+          "/tour/wonder-of-peru-coast-andes-and-rainforest-13d",
+          5.0
+        ]
+      ],
+      "price": "2159",
+      "title": "Wonder of Peru Coast, Andes and Rainforest 13D/12N"
+    }
+  ],
+  "otas_n": 10
+}

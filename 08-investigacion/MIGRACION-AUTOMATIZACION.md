@@ -1,58 +1,102 @@
-# Automatización migración — qué sí, qué no
+# Automatización migración tours — decisión 2 sep 2026
 
-**Para:** Einel, Ricardo, cuarteto SEO  
-**Dueño propuesta:** Jairo
+**Problema:** rellenar a mano 18 Products en Drupal es absurdo: mismos campos, mismos lugares.  
+**Hecho previo:** JSON:API en staging → 404 (Einel). No bloquea automatización por navegador.
 
----
+### Piloto cerrado — Humantay (2 sep 2026)
 
-## Resumen
-
-| Capa | % esfuerzo | Automatizable |
-|---|---:|---|
-| Contenido + assets primera vez | 60–70% | 🔴 Manual |
-| SEO fields (title, meta, URL) | 15% | 🟡 CSV / copy spec |
-| QA post-migración | 10% | 🟢 Scripts |
-| Medición + alertas | 5% | 🟢 GSC/GA4 |
-| Redirects 301 | 10% | 🟡 CSV → Redirect module |
-
----
-
-## Flujo recomendado por URL
-
-```
-1. SPEC (Jairo)     → title, meta, URL, H1 desde WP o Things MP template
-2. MIGRATE (human)  → Drupal + assets carpeta Einel
-3. QA (script)      → ./03-seo/scripts/check-urls.sh
-4. FIX (human)      → solo lo que el script marque MISSING
-5. LOG (sheet)      → fecha, minutos, responsable, score checklist
-```
-
----
-
-## Scripts en repo
-
-| Script | Uso |
+| | |
 |---|---|
-| `03-seo/scripts/check-urls.sh` | WP 200 vs staging 200 |
-| *(pendiente)* `compare-meta.sh` | curl title/meta WP vs Drupal |
-| *(pendiente)* GSC → Sheet | Apps Script semanal |
+| Público | http://147.135.114.64/tour/humantay-lake-full-day |
+| Product | `#57` |
+| SEO title / meta / alias `/tour/...` | OK |
+| Precio card | US$ 90 (WP live; scrape 299 era error) |
+| Tabs | Itinerary · Includes · Pricing |
+| Script | `03-seo/scripts/import-tour-to-drupal.mjs` |
+| Guía | `03-seo/scripts/README-import-tour-drupal.md` |
 
 ---
 
-## Carpeta assets Einel — semi-automatizar
+## Ranking de opciones
 
-Si los archivos siguen patrón `slug-tour-day1.jpg`:
+| Opción | Velocidad 18 tours | Reutilizable | Dependencia | Veredicto |
+|---|---|---|---|---|
+| **A. Script Playwright** lee pack local + llena formulario | ~1–2 h setup + ~2–4 min/tour | Sí (resto del equipo) | Login Drupal 1 vez | **GANADOR** |
+| **B. Agente (yo) en browser MCP** tour a tour | Más lento por turno de chat | No | Sesión abierta | Solo **piloto** |
+| **C. Esperar JSON:API Einel** | Ideal a largo plazo | Sí | Einel | Paralelo, no esperar |
+| **D. Tú a mano** | ~10–11 h | No | Nada | **Descartado** |
 
-```bash
-# Ejemplo: listar assets por slug (adaptar ruta real)
-ls /ruta/assets/ | rg "salkantay"
+---
+
+## Por qué no “scrapear WP en vivo” cada vez
+
+Ya tienes el pack:
+
+```
+03-seo/datos/wp-export-tours-jairo/{slug}.json
+03-seo/datos/wp-export-tours-jairo/{slug}/drupal-paste/*.html
+03-seo/datos/drupal-tour-seo-clipboard/TOURS-SEO-CLIPBOARD.md
 ```
 
-Documentar convención en `02-empresa/ASSETS-MIGRACION.md` cuando la veas hoy.
+El script **no necesita** volver a WP. Solo mapea pack → campos Drupal.
 
 ---
 
-## Regla
+## Qué automatiza el script (fase 1)
 
-**Automatiza verificación, no creatividad.**  
-El equipo migra; Jairo garantiza que no se rompa Google.
+| Campo | Fuente | ¿Auto? |
+|---|---|---|
+| Product title | `{slug}.json` → `title` | Sí |
+| Description (CKEditor Source) | `00-description.html` | Sí |
+| Tabs Itinerary / Includes / Pricing | `01` `02` `03` HTML | Sí |
+| Price + SKU + USD | JSON | Sí |
+| Metatag title + description | JSON / clipboard | Sí |
+| URL alias `/tour/{slug}/` | JSON | Sí |
+| Active product | fixed | Sí |
+| Imágenes hero | URL WP → upload Media | Fase 2 (más frágil) |
+| Taxonomías | JSON IDs / nombres | Fase 2 (hay que mapear a términos Drupal) |
+
+**Fase 1 = 80% del trabajo repetitivo.** Imágenes + taxonomías = QA humano 2–5 min/tour o fase 2.
+
+---
+
+## Flujo recomendado (hoy)
+
+```
+1. Tú: login Drupal staging en el browser del agente (1 vez)
+2. Yo: piloto Humantay con browser → capturo selectores exactos del form
+3. Yo: escribo script Playwright en 03-seo/scripts/import-tour-to-drupal.mjs
+4. Script: corre los 17 restantes en dry-run → luego --write
+5. Tú: QA 2 min/tour (View + checklist) + marcar CSV
+```
+
+---
+
+## Riesgos (honestos)
+
+| Riesgo | Mitigación |
+|---|---|
+| CKEditor no acepta fill normal | Usar Source / `setData()` vía JS |
+| Tabs paragraphs “Add another” | Clic explícito N veces |
+| Duplicar tours ya existentes | Script busca por título/slug antes de Add |
+| Sesión caduca | Re-login; guardar storageState |
+| Staging cambia campos | Piloto falla → ajustas selectores 1 vez |
+
+---
+
+## Qué necesito de ti para arrancar
+
+1. **OK para construir el script** (sí/no)
+2. **Login Drupal** en el browser del agente (o usuario sin secretos en chat si prefieres pegar tú en el form de login)
+3. Confirmar: **piloto = Humantay** (`humantay-lake-full-day`), no Salkantay
+4. Opcional: ¿Einel sabe que vas a automatizar staging? (politically útil, no bloqueante)
+
+---
+
+## Mensaje a Einel (opcional)
+
+> Voy a automatizar el alta de mis 18 tours vía Playwright contra el form Product (mismo flujo manual). Cuando activen JSON:API lo migraremos ahí. Si ya existe un product con slug WP, no duplico — edito.
+
+---
+
+*Reemplaza la regla vieja “contenido = 100% manual” de este mismo tema.*

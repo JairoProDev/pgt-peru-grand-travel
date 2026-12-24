@@ -1,0 +1,257 @@
+{
+  "slug": "humantay-lake-full-day",
+  "master_version": "2026-09-02-v4",
+  "generated": "2026-09-03",
+  "sources": {
+    "wp_url": "https://www.perugrandtravel.com/tour/humantay-lake-full-day/",
+    "wp_rest": "https://www.perugrandtravel.com/wp-json/wp/v2/tour?slug=humantay-lake-full-day",
+    "csv_jairo": "03-seo/datos/tours-jairo-2026-08-25.csv",
+    "tabs_dir": "03-seo/datos/wp-export-tours-jairo/humantay-lake-full-day/drupal-paste",
+    "catalogo": true,
+    "modelo_drive": false
+  },
+  "drupal_status": "seo_ok",
+  "product_id": 57,
+  "content": {
+    "product_title": "Humantay Lake Hike (Full Day)",
+    "description_file": "drupal-paste/00-description.html",
+    "tabs_raw_status": {
+      "description": {
+        "file": "00-description.html",
+        "bytes": 533,
+        "ok": true,
+        "empty": false
+      },
+      "itinerary": {
+        "file": "01-tab-itinerary.html",
+        "bytes": 1666,
+        "ok": true,
+        "empty": false
+      },
+      "includes": {
+        "file": "02-tab-includes-all.html",
+        "bytes": 1665,
+        "ok": true,
+        "empty": false
+      },
+      "included_only": {
+        "file": "02a-included-only.html",
+        "bytes": 624,
+        "ok": true,
+        "empty": false
+      },
+      "not_included": {
+        "file": "02b-not-included.html",
+        "bytes": 534,
+        "ok": true,
+        "empty": false
+      },
+      "what_to_bring": {
+        "file": "02c-what-to-bring.html",
+        "bytes": 406,
+        "ok": true,
+        "empty": false
+      },
+      "pricing": {
+        "file": "03-tab-pricing.html",
+        "bytes": 9580,
+        "ok": true,
+        "empty": false
+      }
+    },
+    "tabs_master_order": [
+      "Overview",
+      "Itinerary",
+      "Included",
+      "Pricing",
+      "What to Bring"
+    ],
+    "itinerary_days_wp": [
+      "Day 1: Humantay Lake (13h of tour and trip) – in group"
+    ]
+  },
+  "commerce": {
+    "price_usd": "90",
+    "price_source": "wp_live_verified",
+    "price_verified": true,
+    "price_note": "",
+    "compare_at_usd": null,
+    "currency": "USD",
+    "sku": "humantay-lake-full-day",
+    "price_display_note": "per person",
+    "active": true
+  },
+  "classification": {
+    "taxonomies": [
+      "Peru",
+      "Cusco",
+      "Day Tours",
+      "Adventure"
+    ],
+    "trip_details": [
+      {
+        "detail": "Duration",
+        "value": "Full Day (~13h)"
+      },
+      {
+        "detail": "Difficulty",
+        "value": "Moderate"
+      },
+      {
+        "detail": "Max altitude",
+        "value": "~4,200 m / 13,780 ft"
+      },
+      {
+        "detail": "Tour type",
+        "value": "Shared Group"
+      },
+      {
+        "detail": "Best season",
+        "value": "Apr – Oct (dry season best)"
+      },
+      {
+        "detail": "Language",
+        "value": "English / Spanish"
+      }
+    ],
+    "duration_days": 1,
+    "wp_category": "Day Tours in Cusco",
+    "wp_style": "Trekking",
+    "wp_tags": "Cusco, Others"
+  },
+  "media": {
+    "featured": {
+      "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/Humantay-Lake-Hike-Full-Day.webp",
+      "filename": "Humantay-Lake-Hike-Full-Day.webp",
+      "local_file": "assets/Humantay-Lake-Hike-Full-Day.webp",
+      "bytes": 253444,
+      "alt": "Humantay Lake Hike Full Day — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+      "title": "Humantay Lake Hike (Full Day)",
+      "role": "featured",
+      "relevance": 1000
+    },
+    "gallery": [
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/Humantay-Lake-Hike-Full-Day.webp",
+        "filename": "Humantay-Lake-Hike-Full-Day.webp",
+        "local_file": "assets/Humantay-Lake-Hike-Full-Day.webp",
+        "bytes": 253444,
+        "alt": "Humantay Lake Hike Full Day — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "title": "Humantay Lake Hike (Full Day)",
+        "role": "featured",
+        "relevance": 1000
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/Humantay-Lake-1-day.webp",
+        "filename": "Humantay-Lake-1-day.webp",
+        "local_file": "assets/Humantay-Lake-1-day.webp",
+        "bytes": 102182,
+        "alt": "Humantay Lake 1 Day — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "title": "Humantay Lake 1 Day — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/Humantay-Lake-Hike-cusco.webp",
+        "filename": "Humantay-Lake-Hike-cusco.webp",
+        "local_file": "assets/Humantay-Lake-Hike-cusco.webp",
+        "bytes": 129854,
+        "alt": "Humantay Lake Hike Cusco — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "title": "Humantay Lake Hike Cusco — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/Humantay-Lake-Hike.webp",
+        "filename": "Humantay-Lake-Hike.webp",
+        "local_file": "assets/Humantay-Lake-Hike.webp",
+        "bytes": 101886,
+        "alt": "Humantay Lake Hike — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "title": "Humantay Lake Hike — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/Humantay-Lake-tour.webp",
+        "filename": "Humantay-Lake-tour.webp",
+        "local_file": "assets/Humantay-Lake-tour.webp",
+        "bytes": 63126,
+        "alt": "Humantay Lake Tour — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "title": "Humantay Lake Tour — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/Humantay-Lake.webp",
+        "filename": "Humantay-Lake.webp",
+        "local_file": "assets/Humantay-Lake.webp",
+        "bytes": 98948,
+        "alt": "Humantay Lake — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "title": "Humantay Lake — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2024/08/Lagoa-Humantay.webp",
+        "filename": "Lagoa-Humantay.webp",
+        "local_file": "assets/Lagoa-Humantay.webp",
+        "bytes": 84180,
+        "alt": "Lagoa Humantay — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "title": "Lagoa Humantay — Humantay Lake Hike (Full Day) | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 90
+      }
+    ],
+    "gallery_count": 7,
+    "local_count": 7
+  },
+  "meta": {
+    "basic": {
+      "title": "Humantay Lake Full-Day Tour from Cusco",
+      "description": "Hike to the stunning Humantay Lake and experience one of the most beautiful natural landscapes near Cusco. Book Now.",
+      "abstract": "Hike to the stunning Humantay Lake and experience one of the most beautiful natural landscapes near Cusco. Book Now.",
+      "keywords": "humantay lake hike"
+    },
+    "advanced": {
+      "geo_region": "PE-CUS",
+      "geo_placename": "Cusco, Peru",
+      "geo_position": "-13.5319;-71.9675",
+      "icbm": "-13.5319, -71.9675",
+      "canonical": "[anymerce_product:url]",
+      "robots": {
+        "index": true,
+        "follow": true,
+        "noindex": false,
+        "nofollow": false,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      },
+      "max_snippet": -1,
+      "max_video_preview": -1,
+      "max_image_preview": "large"
+    }
+  },
+  "path": {
+    "alias": "/tour/humantay-lake-full-day",
+    "pathauto": false
+  },
+  "authoring": {
+    "by": "Jairo Saul",
+    "uid": 6,
+    "on": "2026-09-03"
+  },
+  "modelo": {
+    "has_modelo": false
+  },
+  "gsc": {
+    "clics": "1",
+    "impresiones": "1,107",
+    "posicion": "67.81"
+  },
+  "readiness": {
+    "score": 100,
+    "gaps": []
+  }
+}

@@ -1,38 +1,30 @@
 {
   "slug": "sacred-valley-short-inca-trail-3d",
+  "product_id": null,
+  "seo_title": "3-Day Sacred Valley & Short Inca Trail Tour",
+  "meta_description": "Combine Sacred Valley excursions with the Short Inca Trail on a complete Machu Picchu unforgettable adventure.",
+  "keyword": "inca trail 3 days",
   "url_wp": "https://www.perugrandtravel.com/tour/sacred-valley-short-inca-trail-3d/",
   "drupal_alias": "/tour/sacred-valley-short-inca-trail-3d/",
   "title": "Sacred Valley + Short Inca Trail 3 days",
   "h1": "Sacred Valley + Short Inca Trail 3 days",
-  "seo_title": "3-Day Sacred Valley & Short Inca Trail Tour",
-  "meta_description": "Combine Sacred Valley excursions with the Short Inca Trail on a complete Machu Picchu unforgettable adventure.",
-  "keyword": "inca trail 3 days",
-  "price_from_usd": "879",
+  "price_from_usd": "620",
   "featured_image": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/inca-trail-short-3d.webp",
   "gallery_images": [
     "https://www.perugrandtravel.com/wp-content/uploads/2023/03/inca-trail-short-3d.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-32x32.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-192x192.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-180x180.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/cropped-peru-grand-travel-logo-colour-favicon-270x270.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2025/01/br.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2025/01/es-1.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2026/01/it.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/04/peru-grand-travel-logo-colour.png",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/06/Machu-Picchu-and-Peru-Packages.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/09/Machu-Picchu.webp",
-    "https://www.perugrandtravel.com/wp-content/uploads/2024/09/Inca-Trail-to-Machu-Picchu.webp"
+    "https://www.perugrandtravel.com/wp-content/uploads/2023/03/inca-trail-short-machu-picchu-3d.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2023/03/winaywayna-inca-trail-short-3d.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2022/04/short-inca-trail-700x500.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2023/03/sacred-valley-cusco-3d.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2022/04/classic-inca-trail-4d-700x500.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2024/10/economic-sacred-stone-boutique-hotel-aguas-calientes-1.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2024/10/economic-terrazas-del-inca-bed-and-breakfast-aguas-calientes.webp",
+    "https://www.perugrandtravel.com/wp-content/uploads/2024/08/trilha-inca-classica-6d-3-700x500.webp"
   ],
   "itinerary_days": [
     "Day 1: Sacred Valley of the Incas (Pisaq, Urubamba, Ollantaytambo and Chinchero) – in a group. 10 hours tour",
     "Day 2: Short Inca Trail: Cusco – Wiñaywayna – Águas Calientes - 12 km",
     "Day 3: Aguas Calientes - Machu Picchu – Cusco – 01h30m tour – Circuit 5"
   ],
-  "tour_category_ids": [
-    91
-  ],
-  "tour_tag_ids": [
-    44
-  ],
-  "note": "Tabs Overview/Included/Pricing/What to Bring: copiar desde wp-admin → Tour → Edit (Tourmaster no expone body en REST)."
+  "note": "Full pack: sacred-valley-short-inca-trail-3d/drupal-pack.json"
 }

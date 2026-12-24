@@ -1,0 +1,259 @@
+{
+  "slug": "the-classic-salkantay-trek-5d",
+  "master_version": "2026-09-02-v4",
+  "generated": "2026-09-03",
+  "sources": {
+    "wp_url": "https://www.perugrandtravel.com/tour/the-classic-salkantay-trek-5d/",
+    "wp_rest": "https://www.perugrandtravel.com/wp-json/wp/v2/tour?slug=the-classic-salkantay-trek-5d",
+    "csv_jairo": "03-seo/datos/tours-jairo-2026-08-25.csv",
+    "tabs_dir": "03-seo/datos/wp-export-tours-jairo/the-classic-salkantay-trek-5d/drupal-paste",
+    "catalogo": true,
+    "modelo_drive": true
+  },
+  "drupal_status": "imported",
+  "product_id": 9,
+  "content": {
+    "product_title": "Salkantay SKY Trek 5 days",
+    "description_file": "drupal-paste/00-description.html",
+    "tabs_raw_status": {
+      "description": {
+        "file": "00-description.html",
+        "bytes": 891,
+        "ok": true,
+        "empty": false
+      },
+      "itinerary": {
+        "file": "01-tab-itinerary.html",
+        "bytes": 10355,
+        "ok": true,
+        "empty": false
+      },
+      "includes": {
+        "file": "02-tab-includes-all.html",
+        "bytes": 4577,
+        "ok": true,
+        "empty": false
+      },
+      "included_only": {
+        "file": "02a-included-only.html",
+        "bytes": 1875,
+        "ok": true,
+        "empty": false
+      },
+      "not_included": {
+        "file": "02b-not-included.html",
+        "bytes": 919,
+        "ok": true,
+        "empty": false
+      },
+      "what_to_bring": {
+        "file": "02c-what-to-bring.html",
+        "bytes": 1164,
+        "ok": true,
+        "empty": false
+      },
+      "pricing": {
+        "file": "03-tab-pricing.html",
+        "bytes": 5093,
+        "ok": true,
+        "empty": false
+      }
+    },
+    "tabs_master_order": [
+      "Overview",
+      "Itinerary",
+      "Included",
+      "Pricing",
+      "What to Bring"
+    ],
+    "itinerary_days_wp": [
+      "Day 1: Cusco - Mollepata - Challacancha - Soraypampa - Laguna Humantay - Sky Camp",
+      "Day 2: Soraypampa - Abra Salkantay - Huayracmachay - Chaullay - Collpapampa (Mountain Sky View)",
+      "Day 3: Collpapampa | La Playa - Lucmabamba - Jungle Domes",
+      "Day 4: Lucmabamba - Llactapata - Aobamba - Hidroeléctrica - Aguas Calientes",
+      "Day 5: Machu Picchu – Cusco (2h30m  Tour)"
+    ]
+  },
+  "commerce": {
+    "price_usd": "731",
+    "price_source": "catalogo",
+    "price_verified": true,
+    "price_note": "",
+    "compare_at_usd": null,
+    "currency": "USD",
+    "sku": "the-classic-salkantay-trek-5d",
+    "price_display_note": "per person (double)",
+    "active": true
+  },
+  "classification": {
+    "taxonomies": [
+      "Peru",
+      "Cusco",
+      "Trek",
+      "Salkantay",
+      "Adventure"
+    ],
+    "trip_details": [
+      {
+        "detail": "Duration",
+        "value": "5 Days / 4 Nights"
+      },
+      {
+        "detail": "Difficulty",
+        "value": "Moderate"
+      },
+      {
+        "detail": "Max altitude",
+        "value": "~4,200 m / 13,780 ft"
+      },
+      {
+        "detail": "Tour type",
+        "value": "Shared Group Trek"
+      },
+      {
+        "detail": "Best season",
+        "value": "Apr – Oct (dry season best)"
+      },
+      {
+        "detail": "Language",
+        "value": "English / Spanish"
+      }
+    ],
+    "duration_days": 5,
+    "wp_category": "Alternative Inca Trail Treks",
+    "wp_style": "Trekking",
+    "wp_tags": "Salkantay Treks"
+  },
+  "media": {
+    "featured": {
+      "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/salkantay-soraypampa-5d-trek.webp",
+      "filename": "salkantay-soraypampa-5d-trek.webp",
+      "local_file": "assets/salkantay-soraypampa-5d-trek.webp",
+      "bytes": 182416,
+      "alt": "Salkantay Soraypampa 5D Trek — Salkantay SKY Trek 5 days | Peru Grand Travel",
+      "title": "Salkantay SKY Trek 5 days",
+      "role": "featured",
+      "relevance": 1000
+    },
+    "gallery": [
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/salkantay-soraypampa-5d-trek.webp",
+        "filename": "salkantay-soraypampa-5d-trek.webp",
+        "local_file": "assets/salkantay-soraypampa-5d-trek.webp",
+        "bytes": 182416,
+        "alt": "Salkantay Soraypampa 5D Trek — Salkantay SKY Trek 5 days | Peru Grand Travel",
+        "title": "Salkantay SKY Trek 5 days",
+        "role": "featured",
+        "relevance": 1000
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/salkantay-trek-5-days.webp",
+        "filename": "salkantay-trek-5-days.webp",
+        "local_file": "assets/salkantay-trek-5-days.webp",
+        "bytes": 76394,
+        "alt": "Salkantay Trek 5 Days — Salkantay SKY Trek 5 days | Peru Grand Travel",
+        "title": "Salkantay Trek 5 Days — Salkantay SKY Trek 5 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/salkantay-trekking-5d.webp",
+        "filename": "salkantay-trekking-5d.webp",
+        "local_file": "assets/salkantay-trekking-5d.webp",
+        "bytes": 97486,
+        "alt": "Salkantay Trekking 5D — Salkantay SKY Trek 5 days | Peru Grand Travel",
+        "title": "Salkantay Trekking 5D — Salkantay SKY Trek 5 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 140
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/salkantay-hiking-5d.webp",
+        "filename": "salkantay-hiking-5d.webp",
+        "local_file": "assets/salkantay-hiking-5d.webp",
+        "bytes": 87806,
+        "alt": "Salkantay Hiking 5D — Salkantay SKY Trek 5 days | Peru Grand Travel",
+        "title": "Salkantay Hiking 5D — Salkantay SKY Trek 5 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 90
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/salkantay-trips-5d.webp",
+        "filename": "salkantay-trips-5d.webp",
+        "local_file": "assets/salkantay-trips-5d.webp",
+        "bytes": 62782,
+        "alt": "Salkantay Trips 5D — Salkantay SKY Trek 5 days | Peru Grand Travel",
+        "title": "Salkantay Trips 5D — Salkantay SKY Trek 5 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 90
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/07/salkantay-trail-4d-700x500.webp",
+        "filename": "salkantay-trail-4d-700x500.webp",
+        "local_file": "assets/salkantay-trail-4d-700x500.webp",
+        "bytes": 125948,
+        "alt": "Salkantay Trail 4D 700X500 — Salkantay SKY Trek 5 days | Peru Grand Travel",
+        "title": "Salkantay Trail 4D 700X500 — Salkantay SKY Trek 5 days | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 80
+      }
+    ],
+    "gallery_count": 6,
+    "local_count": 6
+  },
+  "meta": {
+    "basic": {
+      "title": "5-Day Salkantay Sky Camp Trek to Machu Picchu",
+      "description": "Hike the Salkantay Trek to Machu Picchu in 5 days with Sky Camp accommodation, breathtaking scenery, and unforgettable adventure experiences.",
+      "abstract": "Hike the Salkantay Trek to Machu Picchu in 5 days with Sky Camp accommodation, breathtaking scenery, and unforgettable adventure experiences.",
+      "keywords": "salkantay trek 5 days"
+    },
+    "advanced": {
+      "geo_region": "PE-CUS",
+      "geo_placename": "Cusco, Peru",
+      "geo_position": "-13.5319;-71.9675",
+      "icbm": "-13.5319, -71.9675",
+      "canonical": "[anymerce_product:url]",
+      "robots": {
+        "index": true,
+        "follow": true,
+        "noindex": false,
+        "nofollow": false,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      },
+      "max_snippet": -1,
+      "max_video_preview": -1,
+      "max_image_preview": "large"
+    }
+  },
+  "path": {
+    "alias": "/tour/the-classic-salkantay-trek-5d",
+    "pathauto": false
+  },
+  "authoring": {
+    "by": "Jairo Saul",
+    "uid": 6,
+    "on": "2026-09-03"
+  },
+  "modelo": {
+    "has_modelo": true,
+    "canonical_key": "5d-treks-5d-salkantay-trek",
+    "folder_en": "CUSCO TREKS/5D Salkantay SKY Trek",
+    "langs": "en",
+    "web_price_from": "731",
+    "on_web": "yes",
+    "price_categories": [],
+    "itinerary_titles": []
+  },
+  "gsc": {
+    "clics": "1",
+    "impresiones": "1,218",
+    "posicion": "26.79"
+  },
+  "readiness": {
+    "score": 100,
+    "gaps": []
+  }
+}

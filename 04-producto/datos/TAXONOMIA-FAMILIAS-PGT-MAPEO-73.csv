@@ -1,0 +1,74 @@
+rank,owner_seo_actual,linea_cod,linea_nombre,familia_id,prioridad,rol_sku,slug,title,notas
+1,Areli,A,Circuitos Perú multi-destino,LIMA_HUACACHINA_TIERRA_SAGRADA,P0,canonico,colonial-lima-huacachina-and-sacred-land-of-the-incas-9-days,"Colonial Lima, Huacachina, and Sacred Land of the Incas 9D/8N",Canónica Lima+Huacachina+TS
+2,Areli,G,Estacionales y especiales,BODA_ANDINA,P2,canonico,andean-wedding-full-day,Andean Wedding full day,Especial
+3,Areli,F,Lujo,LUJO_BELMOND_TREN,P1,canonico,peru-grand-deluxe-by-belmond-andean-explorer-10-days,Peru Grand Deluxe by Belmond Andean Explorer 10 days,Lujo tren
+4,Areli,D,Day tours Cusco,AVENTURA_DIA,P2,soporte,condor-canyon-cusco-full-day,The Condor Canyon in Cusco,Hub adventure
+5,Areli,C,Treks,SALKANTAY,P1,variante,trek-humantay-salkantay-2d,Trek Humantay Lake & Salkantay Pass 2 Days,Corto relacionado Salk/Humantay
+6,Areli,H,Extensiones,SHORT_INCA_AMAZON,P2,combo,short-inca-trail-with-amazon-rainforest-8d,Explore the Short Inca Trail with Amazon rainforest 8D/7N,Trail+Amazon
+7,Areli,F,Lujo,LUJO_CUSCO_MP,P3,variante_hotel,grand-deluxe-cusco-machu-picchu-by-luxury-collection-hotels-5-days,Grand Deluxe Cusco & Machu Picchu by Luxury Collection hotels 5 days,Consolidar a 1 Grand Deluxe
+8,Areli,H,Extensiones,HUARAZ_TESOROS,P2,canonico,hidden-treasures-huaraz-17d,Incredible Hidden Treasures + Huaraz 17D/16N,1 largo Huaraz
+9,Areli,D,Day tours Cusco,RAINBOW_FD,P1,modo,atv-rainbow-mountain,Rainbow Mountain ATV Tour,Modo ATV misma familia Rainbow
+10,Areli,D,Day tours Cusco,AVENTURA_DIA,P2,soporte,dome-piuray-lagoon,Awakening in a Dome on the Piuray Lagoon,
+11,Areli,B,Circuitos Cusco & Machu Picchu,MP_EXPERIENCIA,P2,consolidar,machu-picchu-experience-picnic-with-llamas-7d,"Magical Machu Picchu experience, lunch Picnic with llamas 7D/6N",Absorber o 1 experiencia
+12,Areli,F,Lujo,LUJO_LIMA_CUSCO,P1,canonico,peru-grand-deluxe-lima-cusco-machu-picchu-7days,"Peru Grand Deluxe  Lima, Cusco & Machu Picchu 7 days",
+13,Areli,C,Treks,AUSANGATE_DAY,P1,canonico,ausangate-7-lakes-day-trip,Ausangate 7 lakes day trip,Day hike
+14,Areli,C,Treks,INCA_TRAIL_CLASICO,P0,canonico,classic-inca-trail-4d,Classic Inca Trail 4 days,
+15,Areli,B,Circuitos Cusco & Machu Picchu,MP_FULL_DAY,P0,canonico,machu-picchu-full-day,Machu Picchu Full Day Tour,OTA+agentes
+16,Areli,D,Day tours Cusco,RAINBOW_FD,P0,canonico,rainbow-mountain-full-day,Rainbow Mountain Peru day trip,
+17,Areli,B,Circuitos Cusco & Machu Picchu,MP_EXPERIENCIA,P2,consolidar,unforgettable-machu-picchu-8d,Unforgettable Machu Picchu 8D/7N,Cercano a Challenge/Clásico
+18,Areli,C,Treks,INCA_TRAIL_CORTO,P0,canonico,short-inca-trail-2d,Short Inca Trail 2 days,
+19,Lizet,D,Day tours Cusco,RAINBOW_FD,P1,hermano,palccoyo-rainbow-mountain-full-day,Palccoyo Rainbow Mountain Full Day Tour,Palccoyo vs Vinicunca
+20,Lizet,B,Circuitos Cusco & Machu Picchu,MP_HUMANTAY,P0,canonico,machu-picchu-humantay-lake-6d,Machu Picchu + Humantay Lake 6D/5N,Plata en combo
+21,Lizet,H,Extensiones,AMAZONIA,P1,canonico,amazon-rainforest-4d,Incredible experience in Amazon rainforest 4 days,
+22,Lizet,F,Lujo,LUJO_CUSCO_MP,P3,variante_hotel,grand-deluxe-cusco-machu-picchu-by-belmond-5-days,Grand Deluxe Cusco & Machu Picchu by Belmond 5 days,
+23,Lizet,D,Day tours Cusco,MARAS_MORAY,P1,modo,maras-moray-and-salineras-atv-tour,"Maras, Moray and Salineras ATV tour",ATV
+24,Lizet,B,Circuitos Cusco & Machu Picchu,DESAFIO_MACHU_PICCHU,P2,variante,challenge-of-the-incas-15d,Challenge of the Incas 15 days,Duración larga; no P0 SEO
+25,Lizet,G,Estacionales y especiales,INTI_RAYMI,EST,estacional,inti-raymi-full-day,Inti Raymi full day,
+26,Lizet,A,Circuitos Perú multi-destino,PERU_ESPECTACULAR,P0,canonico,spectacular-peru-10d,Spectacular Peru 10D/9N,Largo estrella
+27,Lizet,B,Circuitos Cusco & Machu Picchu,MP_EXPERIENCIA,P2,consolidar,incredible-experience-machu-picchu-7d,Incredible Experience Machu Picchu 7D/6N,
+28,Lizet,A,Circuitos Perú multi-destino,ENCUENTRO_INCAS,P1,canonico,inca-encounters-8d,Inca Encounters 8D/7N,
+29,Lizet,A,Circuitos Perú multi-destino,ORIGENES_ANDES,P2,consolidar,origins-and-mysteries-of-the-andes-16d,Origins and Mysteries of the Andes 16D/15N,Vs Espectacular
+30,Lizet,C,Treks,INCA_TRAIL_CLASICO,P1,variante,classic-inca-trail-7-days,Classic Inca Trail + Transfers 7 days,+transfers
+31,Lizet,C,Treks,LARES,P1,canonico,lares-trek-4d,Lares Valley Trek to Machu Picchu 4 days,
+32,Lizet,H,Extensiones,AMAZON_CIRCUITO,P1,canonico,peru-amazon-rainforest-9d,Peru explore the culture with Amazon rainforest 9D/8N,
+33,Lizet,D,Day tours Cusco,AVENTURA_DIA,P2,soporte,cusco-rafting-and-zipline,Cusco Rafting and Zipline Full Day,
+34,Lizet,A,Circuitos Perú multi-destino,PERU_WONDER_LARGO,P2,consolidar,wonderful-peru-12-days,Wonderful Peru 12D/11N,Vs Espectacular
+35,Lizet,D,Day tours Cusco,CITY_TOUR_CUSCO,P0,canonico,city-tour-in-cusco,City Tour in Cusco,
+36,Lizet,A,Circuitos Perú multi-destino,LIMA_TIERRA_SAGRADA,P0,canonico,colonial-lima-and-sacred-land-of-the-incas-7d,Colonial Lima and Sacred land of the Incas 7D/6N,
+37,Jairo,C,Treks,SALKANTAY,P1,hermano,salkantay-trek-4-days,Salkantay SKY Trek 4 days,Hermano del 5D
+38,Jairo,D,Day tours Cusco,MARAS_MORAY,P0,canonico,maras-moray-and-the-salineras-full-day,"Tour of Maras, Moray & Salineras from Cusco",
+39,Jairo,D,Day tours Cusco,QESWACHAKA,P3,aparcar,qeswachaka-bridge-full-day,Inca Bridge of Q'eswachaka Full Day,
+40,Jairo,C,Treks,INCA_TRAIL_CORTO,P1,variante,sacred-valley-short-inca-trail-3d,Sacred Valley + Short Inca Trail 3 days,SV+Short; canónica es 2D
+41,Jairo,B,Circuitos Cusco & Machu Picchu,MP_CORTO,P2,consolidar,incredible-machu-picchu-2d,Incredible Machu Picchu 2D/1N,→ Moderate canónico
+42,Jairo,C,Treks,SALKANTAY,P0,canonico,the-classic-salkantay-trek-5d,Salkantay SKY Trek 5 days,
+43,Jairo,G,Estacionales y especiales,CORPUS_CHRISTI,EST,estacional,cusco-corpus-christi,Corpus Christi in Cusco 4 days,
+44,Jairo,B,Circuitos Cusco & Machu Picchu,MP_CORTO,P1,canonico_propuesto,machu-picchu-moderate-4d,Machu Picchu Moderate 4D/3N,Mejor candidato corto BBDD 2025
+45,Jairo,D,Day tours Cusco,HUMANTAY_FD,P1,canonico,humantay-lake-full-day,Humantay Lake Hike (Full Day),CTA a MP_HUMANTAY
+46,Jairo,D,Day tours Cusco,PLANETARIUM,P3,aparcar,cusco-planetarium,Cusco Planetarium Experience,
+47,Jairo,F,Lujo,LUJO_CUSCO_MP,P3,variante_hotel,grand-deluxe-cusco-machu-picchu-by-casa-andina-hotels-5-days,Grand Deluxe Cusco & Machu Picchu by Casa Andina hotels 5 days,
+48,Jairo,B,Circuitos Cusco & Machu Picchu,DESAFIO_MACHU_PICCHU,P0,canonico,machu-picchu-challenge-8d,Machu Picchu Challenge 8D/7N,#1 empresa
+49,Jairo,B,Circuitos Cusco & Machu Picchu,CUSCO_ESPECTACULAR,P1,canonico,spectacular-cusco-7-days,Spectacular Cusco 7 days,
+50,Jairo,B,Circuitos Cusco & Machu Picchu,MP_CORTO,P2,consolidar,machu-picchu-express-3d,Machu Picchu Express 3D/2N,
+51,Jairo,D,Day tours Cusco,SOUTH_VALLEY,P3,aparcar,tour-south-valley-cusco,Tour South Valley,
+52,Jairo,A,Circuitos Perú multi-destino,PERU_WONDER_LARGO,P2,consolidar,wonder-of-peru-coast-andes-and-rainforest-13d,"Wonder of Peru Coast, Andes and Rainforest 13D/12N",
+53,Jairo,C,Treks,CHOQUEQUIRAO,P3,aparcar,choquequirao-trek-5d,Choquequirao Trek 5 days,
+54,Jairo,F,Lujo,LUJO_CUSCO_MP,P3,variante_hotel,grand-deluxe-cusco-machu-picchu-by-inkaterra-hotels-5-days,Grand Deluxe Cusco & Machu Picchu by Inkaterra Hotels 5 days,
+55,Ricardo,D,Day tours Cusco,VALLE_SAGRADO_FD,P0,canonico_candidato,super-sacred-valley-tour,Tour Super Sacred Valley of The Incas VIP,Elegir 1 SV FD
+56,Ricardo,B,Circuitos Cusco & Machu Picchu,DESAFIO_MACHU_PICCHU,P2,variante,machu-picchu-extreme-challenge,Machu Picchu Extreme Challenge 8D/7N,Extreme = variante
+57,Ricardo,A,Circuitos Perú multi-destino,GASTRONOMICO_PERU,P2,soporte,gastronomic-and-historic-peru-10d,Gastronomic and Historic Peru 10D/9N,
+58,Ricardo,B,Circuitos Cusco & Machu Picchu,MP_CLASICO,P0,canonico,classic-machu-picchu-5d,Classic Machu Picchu 5D/4N,
+59,Ricardo,A,Circuitos Perú multi-destino,ORIGENES_ANDES,P2,consolidar,origins-of-the-incas-10d,Origins of the Incas 10D/9N,
+60,Ricardo,C,Treks,INCA_JUNGLE,P1,canonico,inca-jungle-trek-4d,Inca Jungle Trek to Machu Picchu 4 days,
+61,Ricardo,B,Circuitos Cusco & Machu Picchu,DESAFIO_MACHU_PICCHU,P2,alias_o_variante,fascinating-adventure-challenge-in-the-andes-11-days,Fascinating adventure & challenge in the Andes 11D/10N,Revisar vs Desafío; no familia nueva sin Ops
+62,Ricardo,G,Estacionales y especiales,SEMANA_SANTA,EST,estacional,holy-week-in-cusco,Holy Week in Cusco 6 days,
+63,Ricardo,D,Day tours Cusco,AVENTURA_DIA,P2,soporte,tour-waqrapukara-cusco,Tour Waqrapukara,
+64,Ricardo,C,Treks,INCA_JUNGLE,P1,variante,inca-jungle-combined-7d,Inca Jungle Combined 7 days,
+65,Ricardo,H,Extensiones,AMAZONIA,P1,hermano,amazon-rainforest-express-3d,Amazon Rainforest Express 3 days,
+66,Ricardo,E,Costa y otros,BALLESTAS_HUACACHINA_FD,P1,canonico,ballestas-huacachina-islands-full-day,Ballestas & Huacachina Islands - Full Day,
+67,Ricardo,B,Circuitos Cusco & Machu Picchu,MP_EXPERIENCIA,P2,duplicado,incredible-experience-machu-picchu-7-days,Incredible Experience Machu Picchu 7 days,Duplicado slug
+68,Ricardo,G,Estacionales y especiales,ROMANCE,P2,duplicado,peru-private-romance-copy,Peru Private Circle,Borrar copy
+69,Ricardo,G,Estacionales y especiales,ROMANCE,P2,canonico,peru-private-romance,Peru Private Romance,
+70,Ricardo,B,Circuitos Cusco & Machu Picchu,SV_MP_CORTO,P1,canonico_candidato,sacred-valley-machu-picchu-2d,Sacred Valley + Machu Picchu 2D,
+71,Ricardo,E,Costa y otros,MOCHE_NORTE,P2,nicho,moche-route-chiclayo-and-trujillo-5d,The Lost Kingdoms Of Moche Route - Chiclayo and Trujillo 5 days,
+72,Ricardo,D,Day tours Cusco,VALLE_SAGRADO_FD,P2,consolidar,sacred-valley-of-the-incas-tour,Tour Sacred Valley of the Incas,Vs Super SV
+73,Ricardo,D,Day tours Cusco,MARAS_MORAY,P2,modo,tour-by-bike-maras-moray-and-salineras,"Tour by Bike Maras, Moray and Salineras",Modo bici

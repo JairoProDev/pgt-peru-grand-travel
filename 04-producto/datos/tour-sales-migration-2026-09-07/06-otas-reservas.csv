@@ -1,0 +1,76 @@
+n,ota,estado,codigo_producto,codigo_seguimiento,nombre_pax,date_tour,pax_count,tour,idioma,mes
+1,Viator,Cerrado,251052P3,BR-1241909295,Louisa Dear,"Sat, Apr 05, 2025",1,Sacred Valley Full Day Tour,,Abril
+2,Viator,Cancelado,251052P4,BR-1244976375,Jenifer Coughlin,"mié, 14 may 2025",3,Sacred Valley Full Day Tour,,Mayo
+3,Viator,Cerrado,,BR-1259471891, Kimberly Leggett,"vie, 30 may 2025",2,City Tour,,Mayo
+4,Viator,Cancelado,251052P5,BR-1254618509,Charlie Redmond,"vie, 2 de may de 2025",1,Sacred Valley tour full day from Cusco,,Mayo
+5,Viator,Cerrado,251052P5,BR-1263594907,Diane Tussey,"mar, 27 de may de 2025",1,Sacred Valley tour,,Mayo
+6,Viator,Cerrado,251052P9,BR-1263364581,JOEL MICHAUD,"vie, 30 de may de 2025",2,Moray and Maras Salt Mines,,Mayo
+7,Viator,Cerrado,251052P7,BR-1266504827,Abigail Robinson,"vie, 13 de jun de 2025",1,Full Day City Tour Cusco,,Junio
+8,Viator,Cerrado,251052P5,BR-1271726097,Alevtina Shakirova,"dom, 22 de jun de 2025",2,Sacred Valley tour full day from Cusco,,Junio
+9,Viator,Cerrado,251052P9,BR-1269076163,MOLLY SPEED,"lun, 21 de jul de 2025",2,Moray and Maras Salt Mines,,Julio
+10,Viator,Cerrado,251052P4,BR-1221625603,Scott Mackie,"mar, 26 ago 2025",4,Trilha Inca 2 dias para Machu Picchu,,Agosto
+11,Viator,Cerrado,251052P5,BR-1264904981,Mariana Wopat,"vie, 15 de ago de 2025",3,Sacred Valley tour full,,Agosto
+12,Viator,Cerrado,251052P9,BR-1300489839,Chintan Shah,"mié, 3 de sep de 2025",2,Moray and Maras Salt Mines Full Day Tour,,Septiembre
+13,Viator,Cerrado,251052P7,BR-1310793921,Simone Bright,"sáb, 6 de sep de 2025",2,Full Day City Tour Cusco,,Septiembre
+14,Viator,Cerrado,251052P5,BR-1312366903,Leandro da Silva Boldrin,"mar, 16 de sep de 2025",2,Sacred Valley tour full day from Cusco,,Septiembre
+15,Viator,Cancelado,251052P5,BR-1217915427,Michelle Scannell,"sáb, 20 sept 2025",1,Sacred Valley Full Day Tour,,Septiembre
+16,Viator,Cerrado,251052P7,BR-1282047881,Katie Killeen,"sáb, 27 de sep de 2025",2,Full Day City Tour Cusco,,Septiembre
+17,Viator,Cancelado,251052P5,BR-1323186213,Ma Katrina Gozo,"sáb, 11 de oct de 2025",2,Sacred Valley tour full day from Cusco,,Octubre
+18,Viator,Cancelado,251052P5,BR-1323539071,Katherine Lory,"lun, 13 de oct de 2025",4,Sacred Valley tour full day from Cusco,,Octubre
+19,Viator,Cerrado,251052P5,BR-1325729105,Mae Vuong,"sáb, 22 de nov de 2025",2,Sacred Valley tour full day from Cusco ,,Noviembre
+20,Viator,Cerrado,251052P2,BR-1314442425,Shilpangi Gupta,"mar, 25 de nov de 2025",2,Rainbow Mountain Full-Day Tour from Cusco,,Noviembre
+21,Viator,Cancelado,251052P7,BR-1332492649,daisuke inagaki,"mié, 26 de nov de 2025",1,Full Day City Tour Cusco,,nov de 2025
+22,Viator,Cerrado,251052P5,BR-1345306459,Tugcenur Isik,"mar, 23 de dic de 2025",1,Sacred Valley tour full day from Cusco,,dic de 2025
+23,Viator,Cerrado,251052P7,BR-1342794177,Ashok Ghone,"mié, 31 de dic de 2025",4,Full Day City Tour Cusco,,dic de 2025
+24,Viator,Cerrado,251052P5,BR-1318918247,Lesly Cordova,"dom, 4 de ene de 2026",5,Sacred Valley tour full day from Cusco,,ene de 2026
+25,Viator,Cerrado,251052P8,BR-1352461581,Amund Eftestøl,"mié, 21 de ene de 2026",1,"Tipón, Pikillacta and Andahuaylillas privado",,ene de 2026
+26,Viator,Cerrado,251052P5,BR-1351272579,Susannah McGinn,"mar, 27 de ene de 2026",2,Sacred Valley tour full day from Cusco,,ene de 2026
+27,Viator,Cerrado,251052P5,BR-1355173721,Yun Fei Zhang,"mar, 27 de ene de 2026",2,Sacred Valley tour full day from Cusco,,ene de 2026
+28,Viator,Cerrado,251052P7,BR-1355366059,Stanislav Shamayev,"jue, 29 de ene de 2026",3,Full Day City Tour Cusco,,ene de 2026
+29,Viator,Cerrado,251052P10,BR-1359409026,Junhao Tian,"vie, 6 de feb de 2026",1,Sacred Valley tour full day from Cusco,,feb de 2026
+30,Viator,Cerrado,251052P5,BR-1350911747,Josiah Jarosz,"mié, 11 de feb de 2026",1,Sacred Valley tour full day from Cusco,,feb de 2026
+31,Viator,Cerrado,251052P5,BR-1336905373,Christine Egan,"mié, 18 de feb de 2026",1,Sacred Valley tour full day from Cusco,,feb de 2026
+32,Viator,Cerrado,251052P5,BR-1337362299,Sian Tisdale,"jue, 19 de feb de 2026",2,Sacred Valley tour full day from Cusco,,feb de 2026
+33,Viator,Cerrado,251052P5,BR-1363855903,Maisie Breit,"vie, 20 de feb de 2026",1,Sacred Valley tour full day from Cusco (Small Group),,feb de 2026
+34,Viator,Cerrado,251052P5,BR-1363945325,David Owen,"vie, 20 de feb de 2026",1,Sacred Valley tour full day from Cusco (Small Group),,feb de 2026
+35,Viator,Cerrado,251052P7,BR-1358441591,Margarita Murphy,"mar, 10 de mar de 2026",2,Full Day City Tour Cusco,,mar de 2026
+36,Viator,Cerrado,251052P9,BR-1371182927,riley Church,"mié, 18 mar 2026",2,Moray and Maras Salt Mines Full Day Tour - Small Groups,,mar de 2027
+37,Viator,Cerrado,251052P5,BR-1354408827,Galina Proykov,"jue, 19 de mar de 2026",2,Sacred Valley tour full day from Cusco (Small Group),,mar de 2026
+38,Viator,Cerrado,251052P5,BR-1371776413,Gladys Monne,"mar, 24 de mar 2026",2,Sacred Valley tour full day from Cusco (Small Group),,mar de 2027
+39,Viator,Cancelado,251052P5,BR-1355823217,Priyang Baxi,"mié, 25 de mar de 2026",2,Sacred Valley tour full day from Cusco,,mar de 2026
+40,Viator,Cerrado,251052P5,BR-1379654597,Szymon Szczepanski,"dom, 5 de abr de 2026",3,Sacred Valley tour full day from Cusco (Small Group),Ingles,abr de 2026
+41,Viator,Cerrado,251052P9,BR-1356614313,Courtney Schumann,"lun, 20 de abr de 2026",2,Moray and Maras Salt Mines Full Day Tour - Small Groups,Ingles,abr de 2026
+42,Viator,Cancelado,251052P7,BR-1347657475,Sunil Sarna,"jue, 23 de abr de 2026",2,Full Day City Tour Cusco,,abr de 2026
+43,Tripadvisor,Cerrado,251052P5,BR-1388681455,Sara Murta,"mar, 28 abr 2026",2,Sacred Valley tour full day from Cusco (Small Group),Portugués,abr 2026
+44,Viator,Cancelado,251052P9,BR-1338711041,TETSUO OYA,"lun, 4 de may de 2026",2,Moray and Maras Salt Mines Full Day Tour ,,may de 2026
+45,Viator,Cancelado,251052P7,BR-1283237673,Allison Schneider,"mar, 5 de may de 2026",2,Full Day City Tour Cusco,,mayo de 2026
+46,Viator,Cerrado,251052P5,BR-1375919735,tula baffi,"lun, 11 de may de 2026",2,Sacred Valley tour full day from Cusco (Small Group) - ingles,Ingles,may de 2026
+47,Viator,Cerrado,251052P5,BR-1395411333,Erin Wilcox,"mié, 13 may 2026",2,Sacred Valley tour full day from Cusco (Small Group),Inglés,may 2026
+48,Viator,Cancelado,251052P5,BR-1375927353,Anaïs RENAULT,"jue, 14 de may de 2026",2,Sacred Valley tour full day from Cusco (Small Group),Ingles,may de 2026
+49,Viator,Cancelado, 251052P5,BR-1390502547,Jason Andersen,"jue, 21 may 2026",2,Sacred Valley tour full day from Cusco (Small Group),Inglés,may 2026
+50,Viator,Cerrado,251052P7,BR-1380002145,Anna Mackey,"vie, 29 de may de 2026",1,Full Day City Tour Cusco 12:30,Ingles,may de 2026
+51,Viator,Cerrado,251052P5,BR-1392731611,Nan Shen,"sáb, 30 may 2026",2,Sacred Valley tour full day from Cusco (Small Group),Inglés,may 2026
+52,Viator,Cancelado,251052P7,BR-1389260527,Anusha Ramaiah,"mié, 3 jun 2026",2,Full Day City Tour Cusco 12.30,Inglés,jun 2026
+53,Viator,Cerrado,251052P7,BR-1406986871,Sophie Jones,"Mon, Jun 08, 2026",2,Full Day City Tour Cusco,ingles,junio 2026
+54,Viator,Cancelado,251052P5,BR-1408018559,Shona Laird,"dom, 21 jun 2026",1,Sacred Valley tour full day from Cusco (Small Group),Inglés,junio 2026
+55,Viator,Cerrado,251052P7,BR-1412615037,Brian Hahn,"jue, 9 jul 2026",2,Full Day City Tour Cusco,Ingles,julio 2026
+56,Viator,Cerrado,251052P7,BR-1364114425,Caroline Bunz,"jue, 16 de jul de 2026",2,Full Day City Tour Cusco 12:30,Ingles,jul de 2026
+57,Viator,Cerrado,251052P7,BR-1383385233,Adolfo Ramirez,"lun, 20 de jul de 2026",4,Full Day City Tour Cusco 12:30,Inglés,jul de 2026
+58,Viator,Cerrado,251052P7,BR-1419917449,Joanne Noakes,"sáb, 25 jul 2026",4,Full Day City Tour Cusco 12:30,Inglés,jul 2026
+59,Viator,Cancelado,251052P7,BR-1318530901,Joanne Noakes,"sáb, 25 de jul de 2026",4,Full Day City Tour Cusco,Ingles,july de 2026
+60,Viator,Cerrado,251052P7,BR-1418550117,Larissa Corcoran,"mié, 5 ago 2026",2,Full Day City Tour Cusco,Inglés,ago 2026
+61,Viator,Cerrado,251052P5,BR-1411333059,Pedro Sala,"vie, 14 ago 2026",2,Sacred Valley tour full day from Cusco (Small Group),"Español",ago 2026
+63,Viator,Cerrado,251052P9,BR-1359409025,Judy Walton,"sáb, 15 de ago de 2026",2,Moray and Maras Salt Mines Full Day Tour,Ingles,ago de 2026
+62,Viator,Cancelado,251052P7,BR-1433698239,PO HSUAN CHEN,"sáb, 15 ago 2026",1,Full Day City Tour Cusco,Inglés,ago 2026
+64,Viator,Cerrado,251052P5,BR-1426736551,Sean Kelly,"dom, 16 ago 2026",1,Sacred Valley tour full day from Cusco (Small Group),Inglés,ago 2026
+65,Viator,Cerrado,251052P7,BR-1398600367,Irene Caramalli,"mié, 19 ago 2026",2,Full Day City Tour Cusco,Inglés,ago 2026
+62,Viator,,251052P7,BR-1433698239,PO HSUAN CHEN,"mar, 15 sept 2026",1,Full Day City Tour Cusco,Inglés,sept 2026
+66,Viator,,251052P5,BR-1433118635,Grace Edging,"dom, 20 sept 2026",2,Sacred Valley tour full day from Cusco (Small Group),Inglés,sept 2026
+67,Viator,Cancelado,251052P7,BR-1385823191,Annalyn Vilardo,"lun, 21 sept 2026",2,Full Day City Tour Cusco 12:31,Ingles,sept 2026
+68,Viator,Cancelado,251052P5,BR-1437303939,Rajeeta Krishnan,"jue, 24 sept 2026",2,Sacred Valley tour full day from Cusco,Inglés,sept 2026
+69,Viator,,251052P7,BR-1377150611,Judith Anne Sepik,"mié, 30 de sep de 2026",2,Full Day City Tour Cusco,Ingles,sept 2027
+70,Viator,Cancelado,251052P7,BR-1430840141,Tak Lui,"jue, 1 oct 2026",2,Full Day City Tour Cusco,Inglés,oct 2026
+71,Viator,,251052P7,BR-1370450241,Raylin De Jesus,"dom, 18 oct 2026",1,Full Day City Tour Cusco 12:30,Ingles,octubre 2026
+72,Viator,,251052P7,BR-1437528597,Leonard Rodrigue Desir,"mié, 23 dic 2026",4,Full Day City Tour Cusco,Inglés,dic 2026
+73,Viator,,251052P7,BR-1420972059,GINNY CHOW,"mar, 29 dic 2026",4,Full Day City Tour Cusco,Inglés,dic 2026
+,,,,,,, ,,,

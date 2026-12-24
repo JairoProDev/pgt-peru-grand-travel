@@ -1,8 +1,8 @@
 # Gestión de accesos PGT — diseño (proceso + Vaultwarden)
 
-**Fecha:** 28 ago 2026  
-**Estado:** borrador aprobado en chat (Jairo) — pendiente pitch a Ricardo / Clever  
-**Secretos:** **nunca** en este archivo ni en el repo. Contraseñas solo en el cofre (Vaultwarden) o en el Excel local hasta migrar.
+**Fecha:** 28 ago 2026 · **Update 11 sep:** Vaultwarden en NAS → **https://192.168.1.87** — ver `02-empresa/VAULTWARDEN-NAS.md`.  
+**Estado:** diseño + demo LAN lista; falta org/colecciones + migrar secretos + cerrar signups.  
+**Secretos:** **nunca** en este archivo ni en el repo. No re-subir el Excel de contraseñas a Drive compartido.
 
 **Relacionado:** `02-empresa/MAPA-HERRAMIENTAS.md` (mapa sin secretos, uso diario SEO).
 

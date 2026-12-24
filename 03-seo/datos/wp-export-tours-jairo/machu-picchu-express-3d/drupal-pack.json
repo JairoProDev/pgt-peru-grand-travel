@@ -1,0 +1,335 @@
+{
+  "slug": "machu-picchu-express-3d",
+  "master_version": "2026-09-02-v4",
+  "generated": "2026-09-03",
+  "sources": {
+    "wp_url": "https://www.perugrandtravel.com/tour/machu-picchu-express-3d/",
+    "wp_rest": "https://www.perugrandtravel.com/wp-json/wp/v2/tour?slug=machu-picchu-express-3d",
+    "csv_jairo": "03-seo/datos/tours-jairo-2026-08-25.csv",
+    "tabs_dir": "03-seo/datos/wp-export-tours-jairo/machu-picchu-express-3d/drupal-paste",
+    "catalogo": true,
+    "modelo_drive": true
+  },
+  "drupal_status": "imported",
+  "product_id": 67,
+  "content": {
+    "product_title": "Machu Picchu Express 3D/2N",
+    "description_file": "drupal-paste/00-description.html",
+    "tabs_raw_status": {
+      "description": {
+        "file": "00-description.html",
+        "bytes": 1240,
+        "ok": true,
+        "empty": false
+      },
+      "itinerary": {
+        "file": "01-tab-itinerary.html",
+        "bytes": 6849,
+        "ok": true,
+        "empty": false
+      },
+      "includes": {
+        "file": "02-tab-includes-all.html",
+        "bytes": 3462,
+        "ok": true,
+        "empty": false
+      },
+      "included_only": {
+        "file": "02a-included-only.html",
+        "bytes": 1091,
+        "ok": true,
+        "empty": false
+      },
+      "not_included": {
+        "file": "02b-not-included.html",
+        "bytes": 588,
+        "ok": true,
+        "empty": false
+      },
+      "what_to_bring": {
+        "file": "02c-what-to-bring.html",
+        "bytes": 1164,
+        "ok": true,
+        "empty": false
+      },
+      "pricing": {
+        "file": "03-tab-pricing.html",
+        "bytes": 33197,
+        "ok": true,
+        "empty": false
+      }
+    },
+    "tabs_master_order": [
+      "Overview",
+      "Itinerary",
+      "Included",
+      "Pricing",
+      "What to Bring"
+    ],
+    "itinerary_days_wp": [
+      "Day 1: Airport - Hotel Cusco (Schedule your flight to arrive in Cusco no longer than 10 am) - Cusco City Tour (Cathedral, Qoricancha, Sacsayhuaman, Qenqo, Puka Pukara and Tambomachay) - 05 hrs tour",
+      "Day 2: Machu Picchu - Cusco 02:30h Tour",
+      "Day 3: Hotel - Cusco Airport (Buy return flights at the time of your choice)"
+    ]
+  },
+  "commerce": {
+    "price_usd": "598",
+    "price_source": "catalogo",
+    "price_verified": true,
+    "price_note": "",
+    "compare_at_usd": null,
+    "currency": "USD",
+    "sku": "machu-picchu-express-3d",
+    "price_display_note": "per person (double)",
+    "active": true
+  },
+  "classification": {
+    "taxonomies": [
+      "Peru",
+      "Machu Picchu"
+    ],
+    "trip_details": [
+      {
+        "detail": "Duration",
+        "value": "3 Days / 2 Nights"
+      },
+      {
+        "detail": "Difficulty",
+        "value": "Easy"
+      },
+      {
+        "detail": "Tour type",
+        "value": "Shared Group"
+      },
+      {
+        "detail": "Best season",
+        "value": "Apr – Oct (dry season best)"
+      },
+      {
+        "detail": "Language",
+        "value": "English / Spanish"
+      }
+    ],
+    "duration_days": 3,
+    "wp_category": "Tours in Machu Picchu",
+    "wp_style": "Traditional",
+    "wp_tags": "Machu Picchu Tours"
+  },
+  "media": {
+    "featured": {
+      "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-3d.webp",
+      "filename": "machu-picchu-tour-3d.webp",
+      "local_file": "assets/machu-picchu-tour-3d.webp",
+      "bytes": 199870,
+      "alt": "Machu Picchu Tour 3D — Machu Picchu Express 3D/2N | Peru Grand Travel",
+      "title": "Machu Picchu Express 3D/2N",
+      "role": "featured",
+      "relevance": 1000
+    },
+    "gallery": [
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-3d.webp",
+        "filename": "machu-picchu-tour-3d.webp",
+        "local_file": "assets/machu-picchu-tour-3d.webp",
+        "bytes": 199870,
+        "alt": "Machu Picchu Tour 3D — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "title": "Machu Picchu Express 3D/2N",
+        "role": "featured",
+        "relevance": 1000
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-express.webp",
+        "filename": "machu-picchu-express.webp",
+        "local_file": "assets/machu-picchu-express.webp",
+        "bytes": 47080,
+        "alt": "Machu Picchu Express — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "title": "Machu Picchu Express — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 200
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-friends.webp",
+        "filename": "machu-picchu-friends.webp",
+        "local_file": "assets/machu-picchu-friends.webp",
+        "bytes": 47314,
+        "alt": "Machu Picchu Friends — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "title": "Machu Picchu Friends — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 200
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-full-day-700x500.webp",
+        "filename": "machu-picchu-full-day-700x500.webp",
+        "local_file": "assets/machu-picchu-full-day-700x500.webp",
+        "bytes": 102568,
+        "alt": "Machu Picchu Full Day 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "title": "Machu Picchu Full Day 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 130
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-2d-700x500.webp",
+        "filename": "machu-picchu-tour-2d-700x500.webp",
+        "local_file": "assets/machu-picchu-tour-2d-700x500.webp",
+        "bytes": 69936,
+        "alt": "Machu Picchu Tour 2D 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "title": "Machu Picchu Tour 2D 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 130
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-4d-700x500.webp",
+        "filename": "machu-picchu-tour-4d-700x500.webp",
+        "local_file": "assets/machu-picchu-tour-4d-700x500.webp",
+        "bytes": 135442,
+        "alt": "Machu Picchu Tour 4D 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "title": "Machu Picchu Tour 4D 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 130
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-5d-700x500.webp",
+        "filename": "machu-picchu-tour-5d-700x500.webp",
+        "local_file": "assets/machu-picchu-tour-5d-700x500.webp",
+        "bytes": 76928,
+        "alt": "Machu Picchu Tour 5D 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "title": "Machu Picchu Tour 5D 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 130
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-7d-700x500.webp",
+        "filename": "machu-picchu-tour-7d-700x500.webp",
+        "local_file": "assets/machu-picchu-tour-7d-700x500.webp",
+        "bytes": 83158,
+        "alt": "Machu Picchu Tour 7D 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "title": "Machu Picchu Tour 7D 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 130
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/machu-picchu-tour-8d-700x500.webp",
+        "filename": "machu-picchu-tour-8d-700x500.webp",
+        "local_file": "assets/machu-picchu-tour-8d-700x500.webp",
+        "bytes": 100620,
+        "alt": "Machu Picchu Tour 8D 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "title": "Machu Picchu Tour 8D 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 130
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2023/03/machu-picchu-packages-6d-700x500.webp",
+        "filename": "machu-picchu-packages-6d-700x500.webp",
+        "local_file": "assets/machu-picchu-packages-6d-700x500.webp",
+        "bytes": 73554,
+        "alt": "Machu Picchu Packages 6D 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "title": "Machu Picchu Packages 6D 700X500 — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "role": "gallery",
+        "relevance": 130
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/main-square-cusco-peru.webp",
+        "filename": "main-square-cusco-peru.webp",
+        "local_file": "assets/main-square-cusco-peru.webp",
+        "bytes": 58230,
+        "alt": "main square cusco peru — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "title": "Machu Picchu Express 3D/2N",
+        "role": "gallery",
+        "relevance": 200
+      },
+      {
+        "url": "https://www.perugrandtravel.com/wp-content/uploads/2022/04/sacsayhuaman.webp",
+        "filename": "sacsayhuaman.webp",
+        "local_file": "assets/sacsayhuaman.webp",
+        "bytes": 78976,
+        "alt": "sacsayhuaman — Machu Picchu Express 3D/2N | Peru Grand Travel",
+        "title": "Machu Picchu Express 3D/2N",
+        "role": "gallery",
+        "relevance": 200
+      }
+    ],
+    "gallery_count": 12,
+    "local_count": 12
+  },
+  "meta": {
+    "basic": {
+      "title": "3-Day Machu Picchu Express Tour from Cusco",
+      "description": "Perfect for those on limited time, this 3-day Machu Picchu tour includes the main Cusco highlights, train travel and guided visits.",
+      "abstract": "Perfect for those on limited time, this 3-day Machu Picchu tour includes the main Cusco highlights, train travel and guided visits.",
+      "keywords": "machu picchu 3 days"
+    },
+    "advanced": {
+      "geo_region": "PE-CUS",
+      "geo_placename": "Cusco, Peru",
+      "geo_position": "-13.5319;-71.9675",
+      "icbm": "-13.5319, -71.9675",
+      "canonical": "[anymerce_product:url]",
+      "robots": {
+        "index": true,
+        "follow": true,
+        "noindex": false,
+        "nofollow": false,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      },
+      "max_snippet": -1,
+      "max_video_preview": -1,
+      "max_image_preview": "large"
+    }
+  },
+  "path": {
+    "alias": "/tour/machu-picchu-express-3d",
+    "pathauto": false
+  },
+  "authoring": {
+    "by": "Jairo Saul",
+    "uid": 6,
+    "on": "2026-09-03"
+  },
+  "modelo": {
+    "has_modelo": true,
+    "canonical_key": "3d-mp-express",
+    "folder_en": "3D Machu Picchu Express",
+    "langs": "en,es,pt",
+    "web_price_from": "598",
+    "on_web": "yes",
+    "price_categories": [
+      {
+        "category": "TURISTICO",
+        "single": "387",
+        "double": "428",
+        "triple": "388"
+      },
+      {
+        "category": "ECONOMICO",
+        "single": "387",
+        "double": "428",
+        "triple": "388"
+      },
+      {
+        "category": "ECONOMICO",
+        "single": "387",
+        "double": "428",
+        "triple": "388"
+      },
+      {
+        "category": "PRIMERA",
+        "single": "387",
+        "double": "428",
+        "triple": "388"
+      }
+    ],
+    "itinerary_titles": []
+  },
+  "gsc": {
+    "clics": "1",
+    "impresiones": "528",
+    "posicion": "29.78"
+  },
+  "readiness": {
+    "score": 100,
+    "gaps": []
+  }
+}

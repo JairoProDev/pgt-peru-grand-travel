@@ -23,6 +23,10 @@ pgt-poc/
 *accesos*
 *.xlsx
 *.xls
+*.pptx
+*.ppt
+# Binarios Drive PAQUETES MODELO (fuente extraída vive en extracted/ + informes)
+04-producto/datos/paquetes-modelo-2026/raw/
 *password*
 *credencial*
 *2fa*
@@ -30,3 +34,7 @@ pgt-poc/
 *.pem
 *.key
 id_rsa*
+
+.tools/
+.venv-tracker/
+node_modules/

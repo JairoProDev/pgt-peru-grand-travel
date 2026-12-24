@@ -1,0 +1,92 @@
+{
+  "slug": "qeswachaka-bridge-full-day",
+  "title": "Inca Bridge of Q&#8217;eswachaka Full Day",
+  "place": "Cusco, Peru",
+  "generated": "2026-09-03",
+  "target": 6,
+  "count": 5,
+  "featured": {
+    "role": "featured",
+    "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/qeswachaka-bridge-full-day/assets/ready/qeswachaka-bridge-full-day-hero-qeswachaca-inca-bridge.jpg",
+    "relative": "assets/ready/qeswachaka-bridge-full-day-hero-qeswachaca-inca-bridge.jpg",
+    "filename": "qeswachaka-bridge-full-day-hero-qeswachaca-inca-bridge.jpg",
+    "name": "Inca Bridge of Q&#8217;eswachaka Full Day — hero",
+    "alt": "Inca Bridge of Q&#8217;eswachaka Full Day — scenic view in Cusco, Peru | Peru Grand Travel",
+    "title": "Inca Bridge of Q&#8217;eswachaka Full Day",
+    "bytes": 391526,
+    "width": 1550,
+    "height": 700
+  },
+  "gallery": [
+    {
+      "role": "featured",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/qeswachaka-bridge-full-day/assets/ready/qeswachaka-bridge-full-day-hero-qeswachaca-inca-bridge.jpg",
+      "relative": "assets/ready/qeswachaka-bridge-full-day-hero-qeswachaca-inca-bridge.jpg",
+      "filename": "qeswachaka-bridge-full-day-hero-qeswachaca-inca-bridge.jpg",
+      "name": "Inca Bridge of Q&#8217;eswachaka Full Day — hero",
+      "alt": "Inca Bridge of Q&#8217;eswachaka Full Day — scenic view in Cusco, Peru | Peru Grand Travel",
+      "title": "Inca Bridge of Q&#8217;eswachaka Full Day",
+      "bytes": 391526,
+      "width": 1550,
+      "height": 700
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/qeswachaka-bridge-full-day/assets/ready/qeswachaka-bridge-full-day-gallery-1-qeswachaka-bridge-1-day.jpg",
+      "relative": "assets/ready/qeswachaka-bridge-full-day-gallery-1-qeswachaka-bridge-1-day.jpg",
+      "filename": "qeswachaka-bridge-full-day-gallery-1-qeswachaka-bridge-1-day.jpg",
+      "name": "Inca Bridge of Q&#8217;eswachaka Full Day — Qeswachaka-bridge-1-Day",
+      "alt": "Qeswachaka bridge 1 Day on the Inca Bridge of Q&#8217;eswachaka Full Day experience in Cusco, Peru",
+      "title": "Inca Bridge of Q&#8217;eswachaka Full Day — photo 1",
+      "bytes": 108428,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/qeswachaka-bridge-full-day/assets/ready/qeswachaka-bridge-full-day-gallery-2-qeswachaka-bridge-full-day.jpg",
+      "relative": "assets/ready/qeswachaka-bridge-full-day-gallery-2-qeswachaka-bridge-full-day.jpg",
+      "filename": "qeswachaka-bridge-full-day-gallery-2-qeswachaka-bridge-full-day.jpg",
+      "name": "Inca Bridge of Q&#8217;eswachaka Full Day — Qeswachaka-bridge-Full-Day",
+      "alt": "Qeswachaka bridge Full Day on the Inca Bridge of Q&#8217;eswachaka Full Day experience in Cusco, Peru",
+      "title": "Inca Bridge of Q&#8217;eswachaka Full Day — photo 2",
+      "bytes": 100227,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/qeswachaka-bridge-full-day/assets/ready/qeswachaka-bridge-full-day-gallery-3-qeswachaka-inca-bridge-tour.jpg",
+      "relative": "assets/ready/qeswachaka-bridge-full-day-gallery-3-qeswachaka-inca-bridge-tour.jpg",
+      "filename": "qeswachaka-bridge-full-day-gallery-3-qeswachaka-inca-bridge-tour.jpg",
+      "name": "Inca Bridge of Q&#8217;eswachaka Full Day — Qeswachaka-inca-bridge-tour",
+      "alt": "Qeswachaka inca bridge tour on the Inca Bridge of Q&#8217;eswachaka Full Day experience in Cusco, Peru",
+      "title": "Inca Bridge of Q&#8217;eswachaka Full Day — photo 3",
+      "bytes": 105372,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/qeswachaka-bridge-full-day/assets/ready/qeswachaka-bridge-full-day-gallery-4-inca-bridge-of-qeswachaka-full-day.jpg",
+      "relative": "assets/ready/qeswachaka-bridge-full-day-gallery-4-inca-bridge-of-qeswachaka-full-day.jpg",
+      "filename": "qeswachaka-bridge-full-day-gallery-4-inca-bridge-of-qeswachaka-full-day.jpg",
+      "name": "Inca Bridge of Q&#8217;eswachaka Full Day — Inca-Bridge-of-Qeswachaka-Full-Day",
+      "alt": "Inca Bridge of Qeswachaka Full Day on the Inca Bridge of Q&#8217;eswachaka Full Day experience in Cusco, Peru",
+      "title": "Inca Bridge of Q&#8217;eswachaka Full Day — photo 4",
+      "bytes": 24733,
+      "width": 400,
+      "height": 267
+    }
+  ],
+  "drupal_fields": {
+    "featured": "field_anymerce_media",
+    "slider": "field_prod_slid_med",
+    "brochure": "field_prod_broch_med",
+    "media_entity": [
+      "name",
+      "alt",
+      "title"
+    ]
+  }
+}

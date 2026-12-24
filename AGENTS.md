@@ -16,7 +16,16 @@ Mapa de tools (falta guardar contraseñas): `02-empresa/MAPA-HERRAMIENTAS.md`.
 Drive/exports: `mi-carrera/COMO-COMPARTIR-DRIVE.md`.  
 Onboarding semana 1 (si está abrumado): `01-situacion/PRIMERA-SEMANA-ONBOARDING.md`.
 
-## Zonas del repo
+## Cursor + Google (agente)
+
+Abre esta carpeta `pgt` como workspace en Cursor para contexto de negocio + datos.
+
+- MCPs: `.cursor/mcp.json` (GA4, GSC, Drive atendimento@, Drive marketing@)
+- Secretos: `.secrets/` (service account + OAuth tokens — no Git)
+- Variables: `../pgt-web/.env.mcp`
+- Guía paso a paso: `../pgt-web/docs/GUIA-CONEXION-GOOGLE.md`
+- Drive ventas (estructura real): `04-producto/DRIVE-PAQUETES-MODELO.md`
+
 
 - Trabajo empresa: `01-situacion`, `02-empresa`, `03-seo`…
 - Migración: `08-investigacion/MIGRACION-WP-DRUPAL-PLAYBOOK.md`

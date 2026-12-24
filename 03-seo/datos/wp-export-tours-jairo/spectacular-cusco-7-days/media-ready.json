@@ -1,0 +1,104 @@
+{
+  "slug": "spectacular-cusco-7-days",
+  "title": "Spectacular Cusco 7 days",
+  "place": "Cusco, Peru",
+  "generated": "2026-09-03",
+  "target": 6,
+  "count": 6,
+  "featured": {
+    "role": "featured",
+    "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/spectacular-cusco-7-days/assets/ready/spectacular-cusco-7-days-hero-moray-cusco-1.jpg",
+    "relative": "assets/ready/spectacular-cusco-7-days-hero-moray-cusco-1.jpg",
+    "filename": "spectacular-cusco-7-days-hero-moray-cusco-1.jpg",
+    "name": "Spectacular Cusco 7 days — hero",
+    "alt": "Spectacular Cusco 7 days — scenic view in Cusco, Peru | Peru Grand Travel",
+    "title": "Spectacular Cusco 7 days",
+    "bytes": 93063,
+    "width": 700,
+    "height": 500
+  },
+  "gallery": [
+    {
+      "role": "featured",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/spectacular-cusco-7-days/assets/ready/spectacular-cusco-7-days-hero-moray-cusco-1.jpg",
+      "relative": "assets/ready/spectacular-cusco-7-days-hero-moray-cusco-1.jpg",
+      "filename": "spectacular-cusco-7-days-hero-moray-cusco-1.jpg",
+      "name": "Spectacular Cusco 7 days — hero",
+      "alt": "Spectacular Cusco 7 days — scenic view in Cusco, Peru | Peru Grand Travel",
+      "title": "Spectacular Cusco 7 days",
+      "bytes": 93063,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/spectacular-cusco-7-days/assets/ready/spectacular-cusco-7-days-gallery-1-laguna-humantay-cusco.jpg",
+      "relative": "assets/ready/spectacular-cusco-7-days-gallery-1-laguna-humantay-cusco.jpg",
+      "filename": "spectacular-cusco-7-days-gallery-1-laguna-humantay-cusco.jpg",
+      "name": "Spectacular Cusco 7 days — laguna-humantay-cusco",
+      "alt": "laguna humantay cusco on the Spectacular Cusco 7 days experience in Cusco, Peru",
+      "title": "Spectacular Cusco 7 days — photo 1",
+      "bytes": 49381,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/spectacular-cusco-7-days/assets/ready/spectacular-cusco-7-days-gallery-2-machu-picchu-cusco-1.jpg",
+      "relative": "assets/ready/spectacular-cusco-7-days-gallery-2-machu-picchu-cusco-1.jpg",
+      "filename": "spectacular-cusco-7-days-gallery-2-machu-picchu-cusco-1.jpg",
+      "name": "Spectacular Cusco 7 days — machu-picchu-cusco-1",
+      "alt": "machu picchu cusco 1 on the Spectacular Cusco 7 days experience in Cusco, Peru",
+      "title": "Spectacular Cusco 7 days — photo 2",
+      "bytes": 114124,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/spectacular-cusco-7-days/assets/ready/spectacular-cusco-7-days-gallery-3-salinas-de-maras-cusco-1.jpg",
+      "relative": "assets/ready/spectacular-cusco-7-days-gallery-3-salinas-de-maras-cusco-1.jpg",
+      "filename": "spectacular-cusco-7-days-gallery-3-salinas-de-maras-cusco-1.jpg",
+      "name": "Spectacular Cusco 7 days — salinas-de-maras-cusco-1",
+      "alt": "salinas de maras cusco 1 on the Spectacular Cusco 7 days experience in Cusco, Peru",
+      "title": "Spectacular Cusco 7 days — photo 3",
+      "bytes": 98947,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/spectacular-cusco-7-days/assets/ready/spectacular-cusco-7-days-gallery-4-vale-sagrado-cusco.jpg",
+      "relative": "assets/ready/spectacular-cusco-7-days-gallery-4-vale-sagrado-cusco.jpg",
+      "filename": "spectacular-cusco-7-days-gallery-4-vale-sagrado-cusco.jpg",
+      "name": "Spectacular Cusco 7 days — vale-sagrado-cusco",
+      "alt": "vale sagrado cusco on the Spectacular Cusco 7 days experience in Cusco, Peru",
+      "title": "Spectacular Cusco 7 days — photo 4",
+      "bytes": 102352,
+      "width": 700,
+      "height": 500
+    },
+    {
+      "role": "gallery",
+      "path": "/home/jairoprodev/proyectos/pgt/03-seo/datos/wp-export-tours-jairo/spectacular-cusco-7-days/assets/ready/spectacular-cusco-7-days-gallery-5-economic-hotel-inca-wasi-plaza-cusco.jpg",
+      "relative": "assets/ready/spectacular-cusco-7-days-gallery-5-economic-hotel-inca-wasi-plaza-cusco.jpg",
+      "filename": "spectacular-cusco-7-days-gallery-5-economic-hotel-inca-wasi-plaza-cusco.jpg",
+      "name": "Spectacular Cusco 7 days — economic-hotel-inca-wasi-plaza-cusco",
+      "alt": "economic hotel inca wasi plaza cusco on the Spectacular Cusco 7 days experience in Cusco, Peru",
+      "title": "Spectacular Cusco 7 days — photo 5",
+      "bytes": 136840,
+      "width": 1200,
+      "height": 800
+    }
+  ],
+  "drupal_fields": {
+    "featured": "field_anymerce_media",
+    "slider": "field_prod_slid_med",
+    "brochure": "field_prod_broch_med",
+    "media_entity": [
+      "name",
+      "alt",
+      "title"
+    ]
+  }
+}

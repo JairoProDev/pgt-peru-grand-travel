@@ -16,7 +16,7 @@ Verificado el 25 ago 2026 desde pantallas de Jairo. Sin contraseñas en este arc
 | RAM | ~15 GiB (uso bajo el día 1) |
 | Disco | /dev/sda1 ~2.74 TiB, ~860 GiB usados |
 | Uptime visto | ~10 días |
-| Servicios | SMB/CIFS, SSH, File Browser |
+| Servicios | SMB/CIFS, SSH, File Browser, **Vaultwarden https://192.168.1.87** (11 sep) |
 | Alertas | Updates disponibles + **restart required** |
 
 Panel web: `http://192.168.1.87` (HTTP, “Not secure” — normal en LAN).

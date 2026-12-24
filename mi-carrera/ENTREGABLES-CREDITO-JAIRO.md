@@ -7,6 +7,7 @@ Marca `[x]` cuando esté **entregado o mostrado** a alguien de PGT (no solo hech
 
 **Informe acumulado semana 1:** `mi-carrera/INFORME-MAESTRO-SEMANA1-JAIRO.md`  
 **Versión 1 pág. para jefe:** `mi-carrera/INFORME-EXTERNO-SEMANA1-JAIRO.md`  
+**Tracker tareas (todas las pistas):** `mi-carrera/tracker/TAREAS-MAESTRO.csv` · sync Sheet → `sync-to-sheets.py`  
 **Código / POC:** informe separado en repo `pgt-web`
 
 ---
