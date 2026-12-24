@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "status:tours": "python3 03-seo/scripts/status-tours-jairo.py",
+    "status:tours:live": "python3 03-seo/scripts/status-tours-jairo.py --live"
+  },
+  "devDependencies": {
+    "playwright": "^1.62.1"
+  }
+}
